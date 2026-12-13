@@ -6,7 +6,8 @@ missed activities, coaching recommendations, structured output and **actual proc
 Before recording: `.env` filled in. The 10-call results, the stage-6 simulation and the benchmarks are already in `outputs/`.
 Do not re-run all 10 calls on a free-tier Gemini key: it allows 20 requests per model per day, which is 10 visits, and the live
 demo needs 2 requests. If Gemini returns 429 or 503 mid-recording, pick `sarvam` in the LLM selector and carry on.
-Windows: Win+Alt+R (Xbox Game Bar) or OBS.
+Windows: Win+Alt+R (Xbox Game Bar) or OBS. Automated alternative: `python docs/record_demo.py --llm sarvam` records a
+captioned walk-through of every step below to `demo/sales_coach_demo.mp4`.
 
 | Time | Show | Say (one line) |
 |---|---|---|

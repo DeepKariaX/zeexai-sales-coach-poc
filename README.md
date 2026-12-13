@@ -60,6 +60,9 @@ python -m eval.make_reference_drafts
 
 # Architecture PDF (needs Microsoft Edge or Chrome)
 python docs/build_pdf.py
+
+# Demo video: drives the app in Edge with captions and writes demo/sales_coach_demo.mp4 (git-ignored)
+python -m playwright install ffmpeg && python docs/record_demo.py --llm sarvam
 ```
 
 Each run writes `outputs/<call>/result_<stt>_<llm>[_<tag>].json` (the full structured output) and caches

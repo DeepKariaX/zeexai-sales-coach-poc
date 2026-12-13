@@ -10,9 +10,12 @@ from .config import GEMINI_API_KEY, S, token_cost
 @cache  # one long-lived client: the SDK closes its HTTP connection when a Client object is garbage-collected
 def _gemini_client():
     from google import genai
+    from google.genai import types
     if not GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is not set (.env)")
-    return genai.Client(api_key=GEMINI_API_KEY)
+    c = S["llm"]["gemini"]  # bounded wait: an overloaded model must fail the run, not hang it
+    return genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(
+        timeout=int(c["timeout_s"] * 1000), retry_options=types.HttpRetryOptions(attempts=c["retry_attempts"])))
 
 
 def gemini_generate(contents, schema: type[BaseModel], system: str, model: str | None = None,

@@ -1283,7 +1283,7 @@ reps), and correlation of adoption with order conversion.</p>
 <li>In an earlier run, 2 of 10 calls failed schema validation: missing fields and an invented fact category. The catalog run had 1 failure, a missing <code>next_visit_focus</code> field.</li>
 <li>The fixes: conservative defaults for omitted fields, per-item salvage of invalid list items, and one corrective retry.</li>
 <li>In the final runs all 20 Sarvam 105B calls returned valid output. 7 of 20 (baseline) and 5 of 20 (catalog) needed the corrective retry, which adds latency.</li>
-<li>Gemini uses constrained decoding: 0 of 20 calls needed a retry and none were invalid. Its only failures were service-side (<code>503 high demand</code>, <code>429 quota exhausted</code>), which the pipeline reports per file and does not retry.</li>
+<li>Gemini uses constrained decoding: 0 of 20 calls needed a retry and none were invalid. Its only failures were service-side (<code>503 high demand</code>, <code>429 quota exhausted</code>). Each Gemini request now has a 120 s timeout and two attempts (<code>llm.gemini.timeout_s</code>, <code>retry_attempts</code>). An overloaded model fails the run with a clear error instead of hanging it, and the provider can then be switched.</li>
 </ul>
 </li>
 </ul>
