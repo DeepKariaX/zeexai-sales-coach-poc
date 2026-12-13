@@ -35,8 +35,11 @@ day, which is 10 visits; enable billing on the Google project for anything more.
 ## Run
 
 ```bash
-# Web demo (analyse a visit, supervisor view, benchmarks)
+# Web demo (analyse a visit, live call, supervisor view, benchmarks)
 streamlit run app.py
+
+# Live call mode: in-call checklist coverage, open high-priority gaps and "ask now" prompts, feedback at hang-up
+python -m sales_coach.cli live "Mock call recordings/Mock_Call_08.m4a"      # --pace 2 for twice real time
 
 # CLI: one or many recordings
 python -m sales_coach.cli analyze "Mock call recordings/Mock_Call_01.m4a"
@@ -88,6 +91,7 @@ sales_coach/
   grounding.py   anti-fabrication: quote verification, status downgrades, review flags, deterministic score
   llm.py         structured-output adapter (Sarvam | Gemini | Claude), validation, retry, salvage, token usage and cost
   pipeline.py    orchestration, per-stage timing, RTF, cost, JSON output
+  live.py        live call mode: Sarvam realtime WebSocket STT, checklist re-assessed and verified as the call runs
   store.py       stage 6  SQLite: recommendations per rep, follow-up evaluation, repeated gaps, alerts
   schemas.py     pydantic contracts for every LLM output
   cli.py         command line

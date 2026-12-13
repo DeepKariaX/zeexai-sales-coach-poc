@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from sales_coach import llm as llm_mod, pipeline, store, stt as stt_mod
+from sales_coach import live, llm as llm_mod, pipeline, store, stt as stt_mod
 from sales_coach.config import S, path
 
 st.set_page_config(page_title="AI Sales Coach", layout="wide")
@@ -155,6 +155,64 @@ def page_analyze():
         show_result(st.session_state["result"])
 
 
+LIVE_ICON = {"covered": "✅", "in_progress": "🟡", "not_yet": "⬜"}
+
+
+def page_live():
+    st.header("Live call: in-call coaching")
+    st.caption("Simulated live call: the recording is streamed at real-time pace to Sarvam's realtime WebSocket "
+               f"({S['live']['stt_model']}), as the rep's phone would send it. Each utterance is transcribed as soon "
+               "as the speaker pauses, and the checklist is re-assessed and verified on the conversation so far.")
+    samples = sorted(path("samples").glob("*.*")) if path("samples").exists() else []
+    a, b, c = st.columns([2, 1, 1])
+    audio_path = a.selectbox("Recording", samples, format_func=lambda p: p.name) if samples else None
+    providers = list(llm_mod.PROVIDERS)
+    prov = b.selectbox("Live LLM", providers, index=providers.index(S["live"]["llm_provider"]))
+    pace = c.selectbox("Speed", [1.0, 2.0], format_func=lambda x: "real time" if x == 1 else f"{x:g}x")
+    if audio_path:
+        st.audio(str(audio_path))
+    if not st.button("📞 Start call", type="primary", disabled=audio_path is None):
+        return
+    m = [col.empty() for col in st.columns(4)]  # empty() slots: each update replaces the metric, not appends
+    prog = st.progress(0.0, text="Call started…")
+    left, right = st.columns([3, 2])
+    tr_box, cl_box = left.empty(), right.empty()
+    ask_box = st.empty()
+
+    def on_update(u):
+        prog.progress(min(1.0, u["call_time_s"] / u["duration_s"]),
+                      text=f"In call: {fmt_t(u['call_time_s'])} / {fmt_t(u['duration_s'])} · update lag {u['lag_s']:.1f}s")
+        m[0].metric("Questions covered", f"{u['covered']} / {u['total']}")
+        m[1].metric("Not yet covered", u["total"] - u["covered"])
+        m[2].metric("Conversation quality so far", "n/a" if u["score_so_far"] is None else f"{u['score_so_far']:.0f}%")
+        m[3].metric("High-priority gaps open", len(u["open_high_priority"]))
+        tr_box.markdown("**Live transcript**\n\n" + "\n\n".join(
+            f"`{fmt_t(s['start'])}` {s['text']}" for s in u["segments"][-6:]))
+        cl_box.markdown("**AI analysis (live)**\n\n" + "\n".join(
+            f"{LIVE_ICON[r['state']]} {r['label']} · _{r['priority']}_" for r in u["checklist"]))
+        if u["ask_now"]:
+            ask_box.info(f"💡 **Ask now** ({u['ask_now']['item']}): {u['ask_now']['question']}")
+
+    try:
+        r = live.run_live(audio_path, prov, None, pace, on_update=on_update)
+    except Exception as e:
+        st.exception(e)
+        return
+    mt = r["metrics"]
+    prog.progress(1.0, text="Call ended")
+    st.success(f"📋 Feedback ready **{mt['feedback_after_hang_up_s']:.1f} s** after the call ended · transcript "
+               f"{mt['stt_lag_s_mean']:.1f} s behind speech · checklist lag mean {mt['lag_s_mean']:.1f} s, "
+               f"max {mt['lag_s_max']:.1f} s · ${mt['cost_usd']['per_audio_minute']:.4f} per audio-minute")
+    for w in mt["warnings"]:
+        st.warning(w)
+    gaps = [c["label"] for c in r["checklist"] if c["status"] in ("missed", "incomplete") and c["priority"] == "high"]
+    if gaps:
+        st.error("You missed (high priority): " + ", ".join(gaps))
+    for rec in r["coaching"]["recommendations"]:
+        st.markdown(f"- **[{rec['priority'].upper()}] {rec['recommendation']}**  \n  Ask next: {rec['suggested_question']}"
+                    + (" · ⚠️ needs review" if rec["needs_review"] else ""))
+
+
 def page_supervisor():
     st.header("Supervisor view: follow-up tracking and alerts")
     con = store.connect()
@@ -195,5 +253,6 @@ def page_benchmarks():
         st.info("Run `python -m eval.evaluate` to produce benchmark results.")
 
 
-PAGES = {"Analyse visit": page_analyze, "Supervisor (stage 6)": page_supervisor, "Benchmarks": page_benchmarks}
+PAGES = {"Analyse visit": page_analyze, "Live call": page_live, "Supervisor (stage 6)": page_supervisor,
+         "Benchmarks": page_benchmarks}
 PAGES[st.sidebar.radio("AI Sales Coach", list(PAGES))]()

@@ -1,0 +1,1394 @@
+{
+ "visit_id": "Mock_Call_08",
+ "mode": "live",
+ "audio": {
+  "file": "Mock_Call_08.m4a",
+  "sha256": "a71c67a39154dc7e63e985bba6b1a64553e101134ce0a24861b1895060d7673c",
+  "duration_s": 66.94,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1088056
+ },
+ "updates": [
+  {
+   "call_time_s": 14.6,
+   "duration_s": 66.94,
+   "utterances": 1,
+   "analysis_s": 2.69,
+   "lag_s": 3.2,
+   "segments": [
+    {
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "text": "Hello sir, how are you? Yeah, I am fine. So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+     "flags": [],
+     "id": "S01"
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "business_performance",
+     "label": "Business performance",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "current_demand",
+     "label": "Current demand",
+     "priority": "high",
+     "state": "in_progress"
+    },
+    {
+     "item_id": "stock_availability",
+     "label": "Stock availability",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "competitor_activity",
+     "label": "Competitor activity",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "pricing_concerns",
+     "label": "Pricing concerns",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_requirements",
+     "label": "Product requirements",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "promotional_schemes",
+     "label": "Promotional schemes",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_movement",
+     "label": "Product movement",
+     "priority": "medium",
+     "state": "in_progress"
+    },
+    {
+     "item_id": "objection_handling",
+     "label": "Objections",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "order_opportunity",
+     "label": "Order / replenishment opportunity",
+     "priority": "high",
+     "state": "not_yet"
+    }
+   ],
+   "covered": 0,
+   "total": 10,
+   "open_high_priority": [
+    "Business performance",
+    "Current demand",
+    "Stock availability",
+    "Competitor activity",
+    "Order / replenishment opportunity"
+   ],
+   "score_so_far": 16.7,
+   "ask_now": {
+    "item": "Business performance",
+    "question": "How has business been this month compared to last month?"
+   }
+  },
+  {
+   "call_time_s": 22.9,
+   "duration_s": 66.94,
+   "utterances": 2,
+   "analysis_s": 3.56,
+   "lag_s": 4.1,
+   "segments": [
+    {
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "text": "Hello sir, how are you? Yeah, I am fine. So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+     "flags": [],
+     "id": "S01"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "text": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks. Hicks okay okay.",
+     "flags": [],
+     "id": "S02"
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "business_performance",
+     "label": "Business performance",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "current_demand",
+     "label": "Current demand",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "stock_availability",
+     "label": "Stock availability",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "competitor_activity",
+     "label": "Competitor activity",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "pricing_concerns",
+     "label": "Pricing concerns",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_requirements",
+     "label": "Product requirements",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "promotional_schemes",
+     "label": "Promotional schemes",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_movement",
+     "label": "Product movement",
+     "priority": "medium",
+     "state": "covered"
+    },
+    {
+     "item_id": "objection_handling",
+     "label": "Objections",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "order_opportunity",
+     "label": "Order / replenishment opportunity",
+     "priority": "high",
+     "state": "not_yet"
+    }
+   ],
+   "covered": 1,
+   "total": 10,
+   "open_high_priority": [
+    "Business performance",
+    "Current demand",
+    "Stock availability",
+    "Competitor activity",
+    "Order / replenishment opportunity"
+   ],
+   "score_so_far": 8.7,
+   "ask_now": {
+    "item": "Business performance",
+    "question": "How has business been this month compared to last month?"
+   }
+  },
+  {
+   "call_time_s": 35.2,
+   "duration_s": 66.94,
+   "utterances": 3,
+   "analysis_s": 5.37,
+   "lag_s": 5.83,
+   "segments": [
+    {
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "text": "Hello sir, how are you? Yeah, I am fine. So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+     "flags": [],
+     "id": "S01"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "text": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks. Hicks okay okay.",
+     "flags": [],
+     "id": "S02"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "text": "But which major brands are you stocking right now? I am talking about Amran Digital which the people trust mostly. Okay, got it, got it.",
+     "flags": [],
+     "id": "S03"
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "business_performance",
+     "label": "Business performance",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "current_demand",
+     "label": "Current demand",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "stock_availability",
+     "label": "Stock availability",
+     "priority": "high",
+     "state": "in_progress"
+    },
+    {
+     "item_id": "competitor_activity",
+     "label": "Competitor activity",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "pricing_concerns",
+     "label": "Pricing concerns",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_requirements",
+     "label": "Product requirements",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "promotional_schemes",
+     "label": "Promotional schemes",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_movement",
+     "label": "Product movement",
+     "priority": "medium",
+     "state": "covered"
+    },
+    {
+     "item_id": "objection_handling",
+     "label": "Objections",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "order_opportunity",
+     "label": "Order / replenishment opportunity",
+     "priority": "high",
+     "state": "not_yet"
+    }
+   ],
+   "covered": 2,
+   "total": 10,
+   "open_high_priority": [
+    "Business performance",
+    "Stock availability",
+    "Competitor activity",
+    "Order / replenishment opportunity"
+   ],
+   "score_so_far": 31.0,
+   "ask_now": {
+    "item": "Business performance",
+    "question": "How has business been this month compared to last month?"
+   }
+  },
+  {
+   "call_time_s": 44.5,
+   "duration_s": 66.94,
+   "utterances": 4,
+   "analysis_s": 4.41,
+   "lag_s": 4.86,
+   "segments": [
+    {
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "text": "Hello sir, how are you? Yeah, I am fine. So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+     "flags": [],
+     "id": "S01"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "text": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks. Hicks okay okay.",
+     "flags": [],
+     "id": "S02"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "text": "But which major brands are you stocking right now? I am talking about Amran Digital which the people trust mostly. Okay, got it, got it.",
+     "flags": [],
+     "id": "S03"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 29.4,
+     "end": 39.6,
+     "text": "So roughly how many units do you have in current stock right now? I need around 14 units total sitting in the drawer.",
+     "flags": [],
+     "id": "S04"
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "business_performance",
+     "label": "Business performance",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "current_demand",
+     "label": "Current demand",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "stock_availability",
+     "label": "Stock availability",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "competitor_activity",
+     "label": "Competitor activity",
+     "priority": "high",
+     "state": "in_progress"
+    },
+    {
+     "item_id": "pricing_concerns",
+     "label": "Pricing concerns",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_requirements",
+     "label": "Product requirements",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "promotional_schemes",
+     "label": "Promotional schemes",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_movement",
+     "label": "Product movement",
+     "priority": "medium",
+     "state": "covered"
+    },
+    {
+     "item_id": "objection_handling",
+     "label": "Objections",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "order_opportunity",
+     "label": "Order / replenishment opportunity",
+     "priority": "high",
+     "state": "not_yet"
+    }
+   ],
+   "covered": 3,
+   "total": 10,
+   "open_high_priority": [
+    "Business performance",
+    "Competitor activity",
+    "Order / replenishment opportunity"
+   ],
+   "score_so_far": 41.3,
+   "ask_now": {
+    "item": "Business performance",
+    "question": "How has business been this month compared to last month?"
+   }
+  },
+  {
+   "call_time_s": 58.2,
+   "duration_s": 66.94,
+   "utterances": 5,
+   "analysis_s": 5.36,
+   "lag_s": 5.8,
+   "segments": [
+    {
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "text": "Hello sir, how are you? Yeah, I am fine. So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+     "flags": [],
+     "id": "S01"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "text": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks. Hicks okay okay.",
+     "flags": [],
+     "id": "S02"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "text": "But which major brands are you stocking right now? I am talking about Amran Digital which the people trust mostly. Okay, got it, got it.",
+     "flags": [],
+     "id": "S03"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 29.4,
+     "end": 39.6,
+     "text": "So roughly how many units do you have in current stock right now? I need around 14 units total sitting in the drawer.",
+     "flags": [],
+     "id": "S04"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 39.6,
+     "end": 52.4,
+     "text": "Okay and how many pieces do you sell in a month on average? I roughly sell around 25 pieces in a month. Okay. During fever season it crosses nearly 30 easily.",
+     "flags": [],
+     "id": "S05"
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "business_performance",
+     "label": "Business performance",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "current_demand",
+     "label": "Current demand",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "stock_availability",
+     "label": "Stock availability",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "competitor_activity",
+     "label": "Competitor activity",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "pricing_concerns",
+     "label": "Pricing concerns",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_requirements",
+     "label": "Product requirements",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "promotional_schemes",
+     "label": "Promotional schemes",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_movement",
+     "label": "Product movement",
+     "priority": "medium",
+     "state": "covered"
+    },
+    {
+     "item_id": "objection_handling",
+     "label": "Objections",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "order_opportunity",
+     "label": "Order / replenishment opportunity",
+     "priority": "high",
+     "state": "not_yet"
+    }
+   ],
+   "covered": 4,
+   "total": 10,
+   "open_high_priority": [
+    "Business performance",
+    "Order / replenishment opportunity"
+   ],
+   "score_so_far": 47.8,
+   "ask_now": {
+    "item": "Business performance",
+    "question": "How has business been this month compared to last month?"
+   }
+  },
+  {
+   "call_time_s": 66.9,
+   "duration_s": 66.94,
+   "utterances": 7,
+   "analysis_s": 5.35,
+   "lag_s": 6.11,
+   "segments": [
+    {
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "text": "Hello sir, how are you? Yeah, I am fine. So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+     "flags": [],
+     "id": "S01"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "text": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks. Hicks okay okay.",
+     "flags": [],
+     "id": "S02"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "text": "But which major brands are you stocking right now? I am talking about Amran Digital which the people trust mostly. Okay, got it, got it.",
+     "flags": [],
+     "id": "S03"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 29.4,
+     "end": 39.6,
+     "text": "So roughly how many units do you have in current stock right now? I need around 14 units total sitting in the drawer.",
+     "flags": [],
+     "id": "S04"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 39.6,
+     "end": 52.4,
+     "text": "Okay and how many pieces do you sell in a month on average? I roughly sell around 25 pieces in a month. Okay. During fever season it crosses nearly 30 easily.",
+     "flags": [],
+     "id": "S05"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "text": "Okay okay makes sense. So when you restock next week let me know. Because we have a pharmacy combo offer running. Okay thanks thanks sir.",
+     "flags": [],
+     "id": "S06"
+    },
+    {
+     "speaker": "SPK_?",
+     "start": 64.2,
+     "end": 66.4,
+     "text": "Yeah okay thank you sir.",
+     "flags": [],
+     "id": "S07"
+    }
+   ],
+   "checklist": [
+    {
+     "item_id": "business_performance",
+     "label": "Business performance",
+     "priority": "high",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "current_demand",
+     "label": "Current demand",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "stock_availability",
+     "label": "Stock availability",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "competitor_activity",
+     "label": "Competitor activity",
+     "priority": "high",
+     "state": "covered"
+    },
+    {
+     "item_id": "pricing_concerns",
+     "label": "Pricing concerns",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "product_requirements",
+     "label": "Product requirements",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "promotional_schemes",
+     "label": "Promotional schemes",
+     "priority": "medium",
+     "state": "covered"
+    },
+    {
+     "item_id": "product_movement",
+     "label": "Product movement",
+     "priority": "medium",
+     "state": "covered"
+    },
+    {
+     "item_id": "objection_handling",
+     "label": "Objections",
+     "priority": "medium",
+     "state": "not_yet"
+    },
+    {
+     "item_id": "order_opportunity",
+     "label": "Order / replenishment opportunity",
+     "priority": "high",
+     "state": "covered"
+    }
+   ],
+   "covered": 6,
+   "total": 10,
+   "open_high_priority": [
+    "Business performance"
+   ],
+   "score_so_far": 76.2,
+   "ask_now": {
+    "item": "Business performance",
+    "question": "How has business been this month compared to last month?"
+   }
+  }
+ ],
+ "language": {
+  "code": "en-IN",
+  "source": "sarvam_realtime_auto"
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The rep did not ask about the store's overall business or sales performance, and the retailer did not raise it.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "covered",
+   "rationale": "The rep asked which major brands the retailer is stocking, and the retailer named Amran Digital and previously listed Umron, Doctor Morfin, and Hicks, indicating current demand/stock.",
+   "retailer_response": "Amran Digital and also Umron, Doctor Morfin, Hicks.",
+   "evidence": [
+    {
+     "segment_id": "S02",
+     "quote": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S03",
+     "quote": "I am talking about Amran Digital which the people trust mostly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "The rep asked for current stock levels and the retailer gave a concrete answer of around 14 units in the drawer.",
+   "retailer_response": "Around 14 units total sitting in the drawer.",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I need around 14 units total sitting in the drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 29.4,
+     "end": 39.6,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "covered",
+   "rationale": "The rep asked which major brands the retailer is stocking right now, and the retailer named at least one competitor/major brand (Amron Digital, Doctor Morfin, Hicks).",
+   "retailer_response": "I am talking about Amran Digital which the people trust mostly. Okay, got it, got it. Umron. Umron and then? Doctor Morfin. Okay. And Hicks.",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "But which major brands are you stocking right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S02",
+     "quote": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "not_applicable",
+   "rationale": "No discussion of price, margin, MRP, or discount occurred.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "The rep did not ask what new products, SKUs, or pack sizes the retailer needs or is being asked for.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "The rep communicated a current scheme (pharmacy combo offer running) and the retailer acknowledged it.",
+   "retailer_response": "Okay thanks thanks sir.",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Because we have a pharmacy combo offer running.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Okay thanks thanks sir.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "covered",
+   "rationale": "The representative explicitly asked how thermometers are moving this month, and the retailer gave a substantive answer naming three brands.",
+   "retailer_response": "Three brands of ointment are moving monthly: Umron, Doctor Morfin, and Hicks.",
+   "evidence": [
+    {
+     "segment_id": "S01",
+     "quote": "So, how are the thermometers moving this month?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S01",
+     "quote": "Monthly 3 brands of ointment.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S02",
+     "quote": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks. Hicks okay okay.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer raised no objections and nothing suggests an objection was present.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "The rep explicitly asked for an order/replenishment timing ('when you restock next week let me know') and the retailer committed to inform him.",
+   "retailer_response": "Okay thanks thanks sir (indicating agreement to inform on restock).",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "So when you restock next week let me know.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Okay thanks thanks sir.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "summary": {
+  "visit_score": 76.2,
+  "totals": {
+   "covered": 6,
+   "incomplete": 0,
+   "missed": 2,
+   "not_applicable": 2
+  },
+  "high_priority_gaps": [
+   "business_performance"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 5,
+  "talk_share": {
+   "retailer": 1.0
+  }
+ },
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "thermometers",
+   "detail": "Rep asked how thermometers are moving this month.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S01",
+     "quote": "So, how are the thermometers moving this month?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 0.56,
+     "end": 11.4,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Umron",
+   "detail": "Retailer mentioned Umron as one of the three brands of ointment moving monthly.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S02",
+     "quote": "Umron. Umron and then?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Doctor Morfin",
+   "detail": "Retailer mentioned Doctor Morfin as one of the three brands of ointment moving monthly.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S02",
+     "quote": "Doctor Morfin. Okay.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Hicks",
+   "detail": "Retailer mentioned Hicks as one of the three brands of ointment moving monthly.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S02",
+     "quote": "And Hicks. Hicks okay okay.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 11.4,
+     "end": 18.8,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Amran Digital",
+   "detail": "Retailer stated Amran Digital is the major brand people trust mostly.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "I am talking about Amran Digital which the people trust mostly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 18.8,
+     "end": 29.4,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "",
+   "detail": "Retailer has around 14 units of thermometers in current stock sitting in the drawer.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I need around 14 units total sitting in the drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 29.4,
+     "end": 39.6,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "",
+   "detail": "Retailer sells around 25 pieces per month on average, and during fever season it crosses nearly 30 easily.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "I roughly sell around 25 pieces in a month. Okay. During fever season it crosses nearly 30 easily.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 39.6,
+     "end": 52.4,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "",
+   "detail": "Rep mentioned a pharmacy combo offer is running.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Because we have a pharmacy combo offer running.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "",
+   "detail": "Retailer committed to letting the rep know when restocking next week.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Okay thanks thanks sir.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "follow_up",
+   "entity": "",
+   "detail": "Rep requested follow-up when retailer restocks next week.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "So when you restock next week let me know.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_?",
+     "start": 52.4,
+     "end": 64.2,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "coaching": {
+  "overall_feedback": "You did well uncovering stock levels and competitor brands, but you missed the opportunity to discuss the store's overall business performance and future product needs. Next time, focus on opening with a broader business check and probing for unmet product requirements before closing the visit.",
+  "strengths": [
+   {
+    "text": "You effectively explored product movement by asking how thermometers are moving this month and capturing the retailer's insight on three competing ointment brands (Umron, Doctor Morfin, Hicks).",
+    "evidence": [
+     {
+      "segment_id": "S01",
+      "quote": "So, how are the thermometers moving this month? Monthly 3 brands of ointment.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_?",
+      "start": 0.56,
+      "end": 11.4,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S02",
+      "quote": "Umron. Umron and then? Doctor Morfin. Okay. And Hicks.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_?",
+      "start": 11.4,
+      "end": 18.8,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "You successfully secured a follow-up commitment by asking the retailer to notify you when they restock next week and highlighting the running pharmacy combo offer.",
+    "evidence": [
+     {
+      "segment_id": "S06",
+      "quote": "So when you restock next week let me know. Because we have a pharmacy combo offer running.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_?",
+      "start": 52.4,
+      "end": 64.2,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "The rep did not ask about the store's overall business or sales performance, and the retailer did not raise it.",
+    "recommendation": "On the next visit, open by asking how the store's overall business has been performing this month compared to last month to understand broader retail health.",
+    "suggested_question": "Sir, overall business kaisa chal raha hai is month compared to last month?",
+    "suggested_question_en": "Sir, how has the overall business been this month compared to last month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "The rep did not ask what new products, SKUs, or pack sizes the retailer needs or is being asked for by patients.",
+    "recommendation": "Since the retailer mentioned that Amran Digital is trusted mostly and sells 25-30 pieces monthly, ask if they need any new pack sizes or additional SKUs of thermometers or other categories to meet that demand.",
+    "suggested_question": "Sir, since Amran Digital is trusted mostly and aap 25-30 pieces monthly bechte hain, kya aapko koi naya pack size ya SKU chahiye jo hum supply nahi kar rahe?",
+    "suggested_question_en": "Sir, since Amran Digital is trusted mostly and you sell 25-30 pieces monthly, do you need any new pack sizes or SKUs that we are not supplying?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S03",
+      "quote": "I am talking about Amran Digital which the people trust mostly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_?",
+      "start": 18.8,
+      "end": 29.4,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S05",
+      "quote": "I roughly sell around 25 pieces in a month. Okay. During fever season it crosses nearly 30 easily.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_?",
+      "start": 39.6,
+      "end": 52.4,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "product_requirements"
+  ],
+  "grounding": {
+   "recommendations": 2,
+   "recommendations_evidence_backed": 1,
+   "recommendations_needing_review": 0,
+   "evidence_total": 2,
+   "evidence_verified": 2
+  }
+ },
+ "metrics": {
+  "transport": "sarvam_realtime_websocket",
+  "stt_model": "saaras:v4",
+  "pace": 1.0,
+  "utterances": 7,
+  "updates": 6,
+  "warnings": [],
+  "stt_lag_s_mean": 0.18,
+  "stt_lag_s_max": 0.21,
+  "lag_s_mean": 4.98,
+  "lag_s_max": 6.11,
+  "feedback_after_hang_up_s": 8.33,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2114,
+    "output_tokens": 1399,
+    "cost_usd": 0.0006376704545454546,
+    "latency_s": 2.69,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2158,
+    "output_tokens": 1708,
+    "cost_usd": 0.0007304545454545455,
+    "latency_s": 3.56,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2212,
+    "output_tokens": 1954,
+    "cost_usd": 0.0008064772727272727,
+    "latency_s": 5.37,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2262,
+    "output_tokens": 2121,
+    "cost_usd": 0.0008596022727272727,
+    "latency_s": 4.41,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2324,
+    "output_tokens": 3092,
+    "cost_usd": 0.0011425,
+    "latency_s": 5.36,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2406,
+    "output_tokens": 3538,
+    "cost_usd": 0.0012785227272727275,
+    "latency_s": 5.35,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3026,
+    "output_tokens": 816,
+    "cost_usd": 0.0005756818181818183,
+    "latency_s": 2.59,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2377,
+    "output_tokens": 3266,
+    "cost_usd": 0.0011979545454545455,
+    "latency_s": 5.63,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.00621,
+   "llm": 0.00723,
+   "per_audio_minute": 0.01205
+  }
+ }
+}

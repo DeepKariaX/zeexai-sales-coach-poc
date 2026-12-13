@@ -44,6 +44,13 @@ llm:
     max_tokens: 16000
     fallbacks: default           # server-side refusal fallback; set null to disable
 
+live:                            # in-call mode (sales_coach/live.py): audio streamed to Sarvam's realtime WebSocket
+  llm_provider: sarvam           # sarvam-105b answers in ~4-8 s; gemini-3.6-flash ~14 s per analysis lags further behind
+  stt_model: saaras:v4           # realtime streaming endpoint; voice-activity detection ends each utterance (no diarization)
+  stt_mode: codemix
+  frame_ms: 200                  # audio per WebSocket frame (6.4 KB at 16 kHz; the server caps a frame at 16 KB)
+  finalize_timeout_s: 30         # after hang-up, give up if the server has not closed the session by then
+
 audio:
   allowed_ext: [.m4a, .wav, .mp3, .aac, .ogg, .opus, .flac, .webm, .mp4, .amr]
   min_duration_s: 3
@@ -80,7 +87,7 @@ pricing:                         # verify before budgeting; sources in docs/ARCH
   usd_inr: 88                    # assumption, only used to convert Sarvam INR prices
   sarvam_inr_per_min:            # pay-as-you-go, excl. GST (sarvam.ai/api-pricing, Dec 2026)
     batch_diarized: 0.59
-    rest: 0.49
+    realtime: 0.49               # REST, realtime streaming and batch share this price
   inr_per_million_tokens:        # [input, output]; converted with usd_inr (sarvam.ai/api-pricing, intro price to end-2026)
     sarvam-105b: [10.0, 25.0]
   usd_per_million_tokens:        # [input, output]

@@ -1,4 +1,4 @@
-# Demo video script (about 6–8 minutes, screen recording)
+# Demo video script (about 8–9 minutes, screen recording)
 
 The brief requires the video to show: audio input, transcript generation, conversation extraction, checklist results,
 missed activities, coaching recommendations, structured output and **actual processing time**.
@@ -21,6 +21,7 @@ captioned walk-through of every step below to `demo/sales_coach_demo.mp4`.
 | 4:15 | **Coaching** tab: high-priority recommendation with suggested question in Hinglish + English and its evidence | "Recommendations come only from verified gaps and are tied to what the retailer actually said." |
 | 5:00 | **JSON** tab → download | "The full structured output." |
 | 5:20 | **Timing & cost** tab | "Per-stage seconds, tokens and cost for this visit." |
-| 5:40 | Supervisor page → rep with alerts: score trend, item history, recommendation follow-up | "Stage 6, simulated reps and dates: earlier recommendations are checked against the next visit, and repeated high-priority gaps raise an alert." |
-| 6:30 | Benchmarks page → summary table at the top | "Every run measured on the same 10 calls. Gemini 3.6 Flash beat Sarvam 105B on checklist accuracy, 0.88 against 0.72, so it is the default, even though it is slower and costs more. Below: extraction F1, grounding, latency percentiles, RTF, and cost per minute projected to 1,000 and 10,000 hours." |
-| 7:15 | Terminal: `python -m sales_coach.cli analyze <file> --language hi-IN` | "Same pipeline from the CLI for batch processing." |
+| 5:30 | **Live call** page → pick a recording → Start call; wait for "Feedback ready" | "The same checks during the call: audio streams to Sarvam's realtime WebSocket, each utterance is transcribed as the speaker pauses, and the rep sees questions covered, open high-priority gaps and what to ask now. Feedback is ready 8–15 s after hang-up." |
+| 7:00 | Supervisor page → rep with alerts: score trend, item history, recommendation follow-up | "Stage 6, simulated reps and dates: earlier recommendations are checked against the next visit, and repeated high-priority gaps raise an alert." |
+| 7:50 | Benchmarks page → summary table at the top | "Every run measured on the same 10 calls. Gemini 3.6 Flash beat Sarvam 105B on checklist accuracy, 0.88 against 0.72, so it is the default, even though it is slower and costs more. Below: extraction F1, grounding, latency percentiles, RTF, and cost per minute projected to 1,000 and 10,000 hours." |
+| 8:35 | Terminal: `python -m sales_coach.cli analyze <file> --language hi-IN` | "Same pipeline from the CLI for batch processing." |

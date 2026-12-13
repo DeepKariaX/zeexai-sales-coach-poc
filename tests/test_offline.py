@@ -174,6 +174,82 @@ def test_pipeline_mocked():
     assert any("Visit score" == m.label for m in at.metric)
 
 
+class FakeRealtime:
+    """Stands in for Sarvam's realtime socket: replays SEGS as final transcripts. The second half is held back until
+    the first update has been drawn, so the test sees more than one update. error= makes the server fail."""
+    def __init__(self, error=None):
+        import threading
+        self.error, self.frames, self.ended, self.first_update = error, 0, threading.Event(), threading.Event()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        self.ended.set()
+        self.first_update.set()
+
+    def send_realtime_audio_input(self, m):
+        self.frames += 1
+
+    def send_realtime_end(self, m):
+        self.ended.set()
+
+    def __iter__(self):
+        from types import SimpleNamespace as NS
+        if self.error:
+            yield NS(event="error", is_fatal=True, code=self.error, message="rejected")
+            return
+        for i, s in enumerate(SEGS):
+            if i == len(SEGS) // 2:
+                self.first_update.wait(5)
+            yield NS(event="transcript.final", utterance_idx=i, text=s["text"], start_s=s["start"], end_s=s["end"],
+                     language="hi-IN")
+        self.ended.wait(5)
+        yield NS(event="session.end")
+
+
+def test_live_mocked():
+    """Live mode: utterances stream in, the checklist view updates while the call runs, coaching runs at hang-up,
+    and a fatal server error stops the call instead of returning a partial result."""
+    from sales_coach import live, llm
+    f = ROOT / "Mock call recordings" / "Mock_Call_08.m4a"
+    if not f.exists():
+        print("  (skip live test: mock recording not present)")
+        return
+    usage = {"provider": "mock", "model": "mock", "input_tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "latency_s": 0}
+    first = make_analysis([item("business_performance", "covered", [("S01", "business कैसा चल रहा है")]),
+                           item("current_demand", "incomplete", [("S02", "cough syrup की demand बढ़ी है")])])
+    # later re-assessments "forget" the covered item: it must stay covered, with its quote verified again
+    later = make_analysis([item("business_performance", "missed", []),
+                           item("current_demand", "incomplete", [("S02", "cough syrup की demand बढ़ी है")])])
+    co = Coaching(overall_feedback="f", recommendations=[])
+    ws, analyses = FakeRealtime(), iter([first])
+    orig = live.connect, llm.generate
+    live.connect = lambda language, keyterms, rate: ws
+    llm.generate = lambda user, schema, system, provider=None: (next(analyses, later) if schema is Analysis else co, usage)
+    seen = []
+    try:
+        r = live.run_live(f, "sarvam", pace=0, on_update=lambda u: (seen.append(u), ws.first_update.set()))
+        live.connect = lambda language, keyterms, rate: FakeRealtime(error="invalid_subscription_key")
+        try:
+            live.run_live(f, "sarvam", pace=0)
+            raise AssertionError("a fatal realtime error must raise")
+        except RuntimeError as e:
+            assert "invalid_subscription_key" in str(e), e
+    finally:
+        live.connect, llm.generate = orig
+    m = r["metrics"]
+    assert len(seen) == m["updates"] >= 2 and m["utterances"] == len(SEGS) and ws.frames > 0, m
+    assert seen[-1]["covered"] == 1 and seen[-1]["utterances"] == len(SEGS)
+    states = {x["item_id"]: x["state"] for x in seen[-1]["checklist"]}
+    assert states["business_performance"] == "covered" and states["current_demand"] == "in_progress"
+    assert seen[-1]["ask_now"]["item"] != "Business performance"  # never nudges a topic already covered
+    assert r["language"]["code"] == "hi-IN" and r["coaching"] is not None
+    final = {c["item_id"]: c for c in r["checklist"]}["business_performance"]
+    assert final["status"] == "covered" and final["evidence"][0]["verified"], final
+    assert "business_performance" not in r["summary"]["high_priority_gaps"]
+
+
 def test_salvage():
     import json
     from sales_coach.llm import _first_json_object, _salvage
@@ -193,4 +269,5 @@ if __name__ == "__main__":
     test_store()
     test_audio()
     test_pipeline_mocked()
+    test_live_mocked()
     print("all offline checks passed")

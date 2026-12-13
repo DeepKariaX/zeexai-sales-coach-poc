@@ -21,6 +21,9 @@ that checks whether coaching was applied in later visits and alerts a supervisor
 recommendation carries a transcript segment id and a verbatim quote. A deterministic verifier checks each quote
 against the transcript before anything is shown. Untraceable claims are downgraded or flagged for human review.
 Scores are computed in code, so they are reproducible and auditable.</p>
+<p>The same stages also run <strong>live during the call</strong>. The audio streams to Sarvam's realtime WebSocket, and each
+utterance is transcribed within a second of the speaker pausing. The checklist coverage, open high-priority gaps and
+the next question to ask update as the conversation goes, and feedback is ready 8–15 s after hang-up (section 11).</p>
 <h2>2. End-to-end data flow</h2>
 <p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
   <defs>
@@ -231,7 +234,7 @@ brief forbids inventing words, so the transcript should come from an engine that
 <code>codemix</code> output keeps brand and product names in Latin script, which helps both the LLM and entity matching.
 Gemini is the second engine behind the same interface, so the two can be benchmarked on identical audio and Gemini
 can serve as a fallback. Whisper was rejected for this POC: CPU-only hardware puts its real-time factor above 1,
-and it is weaker on code-mixed Indic speech.</p>
+and it is weaker on code-mixed Indic speech. Seven real-time speech APIs are compared for live mode in section 11.1.</p>
 <h3>3.2 Reasoning LLM: Gemini 3.6 Flash (default), pluggable (Sarvam 105B, Gemini 3.8 Flash, Claude Opus 5.5)</h3>
 <p>Every provider returns the same pydantic contract (<code>schemas.py</code>). <code>llm.py</code> is the only provider-specific code.</p>
 <table>
@@ -1347,6 +1350,77 @@ inference runs in the cloud.</p>
 </tbody>
 </table>
 <p>With Gemini, the two LLM calls take about 74% of the time. With Sarvam 105B, a corrective retry (7 of 20 calls) roughly doubles the time of the call it hits.</p>
+<p><strong>Live call mode</strong> (<code>sales_coach/live.py</code>, the <em>Live call</em> page, <code>python -m sales_coach.cli live</code>). This is the "AI Analysis (Live)" panel of the reference workflow:</p>
+<ul>
+<li><strong>How it works.</strong><ul>
+<li>The call audio streams to Sarvam's realtime WebSocket (<code>saaras:v4</code>, codemix, keyterms) in 200 ms frames at real-time pace, the way the rep's phone would send it.</li>
+<li>Sarvam's voice-activity detection closes each utterance and returns its final transcript with timestamps and the detected language.</li>
+<li>Whenever new utterances have arrived, the checklist is re-assessed <em>and verified</em> on the conversation so far, using the same verifier as the batch path.</li>
+</ul>
+</li>
+<li><strong>What the rep sees during the call:</strong><ul>
+<li>questions covered (for example 4/10) and the items not yet covered;</li>
+<li>the open high-priority gaps;</li>
+<li>an "ask now" prompt for the top open high-priority topic.</li>
+</ul>
+</li>
+<li><strong>Covered stays covered.</strong> Once an item is verified as covered, its assessment and quotes are carried into every later analysis and verified again on the full transcript. A re-assessment cannot undo words already said, and the display, the score, the gaps and the final coaching always agree.</li>
+<li><strong>Concurrency.</strong> A sender thread streams audio, a receiver thread collects transcripts, and one worker runs the mid-call analyses, one at a time. Utterances that arrive during an analysis join the next one, so the LLM is never queued up.</li>
+<li><strong>Hang-up.</strong> The final analysis starts as soon as the session closes, without waiting for an out-of-date analysis still running. Then the coaching call runs.</li>
+<li><strong>Failure handling.</strong><ul>
+<li>A fatal server error, or a session that ends before the call does, stops the call with an error rather than returning a partial result.</li>
+<li>A failed mid-call analysis is retried on the next utterance. The final analysis must succeed.</li>
+<li>If the server has not closed the session <code>live.finalize_timeout_s</code> after hang-up, the call stops with an error.</li>
+</ul>
+</li>
+<li><strong>Measured on Mock_Call_08</strong> (67 s, Sarvam 105B, real-time pace, three runs: two from the CLI, one recorded in the demo video):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>WebSocket (current)</th>
+<th>Earlier 15 s REST chunks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Transcript delay after an utterance ends</td>
+<td>mean 0.17–0.2 s</td>
+<td>up to 15 s waiting for the chunk to fill, then about 1 s of STT</td>
+</tr>
+<tr>
+<td>Checklist lag behind the last utterance it covers</td>
+<td>mean 5.0–7.1 s, max 6.1–11.9 s</td>
+<td>mean 4.6 s, max 5.7 s, but measured from the chunk end</td>
+</tr>
+<tr>
+<td>Feedback ready after the call ends</td>
+<td>8.3–14.6 s</td>
+<td>9.2 s</td>
+</tr>
+<tr>
+<td>Cost per audio-minute</td>
+<td>$0.0118–0.0120</td>
+<td>$0.0102</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Reading the numbers.</strong><ul>
+<li>With chunks, words spoken at the start of a chunk waited up to 15 s before transcription even began. With the WebSocket, every utterance reaches the checklist 5–7 s after it ends on average, with no chunk wait.</li>
+<li>Feedback after hang-up is the final analysis plus coaching, so it follows the LLM's latency. Before the hang-up change, one run waited for an out-of-date analysis and took 20.1 s. The batch pipeline needs 18–30 s end to end.</li>
+<li>The cost is slightly higher because there are more, smaller updates (one per batch of utterances). STT is ₹0.49/min, the same price as REST.</li>
+</ul>
+</li>
+<li><strong>Limitations.</strong><ul>
+<li>The realtime API has no diarization, so live segments have no speaker labels. The roles are inferred from content, and the post-call batch run adds diarization. Section 11.1 covers how to get live speaker labels.</li>
+<li>The demo replays recordings rather than a microphone.</li>
+<li>The whole conversation is re-analysed on every update. That is fine for visits of a few minutes; for long calls, only new segments would be analysed and merged.</li>
+</ul>
+</li>
+<li><strong>Model choice.</strong> Gemini 3.6 Flash takes about 14 s per analysis, so the checklist would trail the call by more than twice as much. Live mode uses Sarvam 105B (<code>live.llm_provider</code>).</li>
+</ul>
 <p><strong>Production design:</strong></p>
 <ul>
 <li><strong>Queue-based workers.</strong> Upload → object storage → queue (SQS/PubSub) → stateless workers. Each stage is idempotent and keyed by visit id. Transcripts are cached, so re-analysis (new checklist or prompt) never pays for ASR again (<code>--reuse-transcript</code> today).</li>
@@ -1354,7 +1428,7 @@ inference runs in the cloud.</p>
 <li><strong>Latency levers.</strong><ul>
 <li>Lower Gemini's <code>thinking_level</code> to <code>minimal</code>, or switch to Sarvam 105B (18.3 s), and measure the accuracy cost with <code>eval/evaluate.py</code>.</li>
 <li>Use a smaller LLM tier for coaching.</li>
-<li>Use the Sarvam streaming API (sub-second partials) for near-real-time in-visit feedback.</li>
+<li>Live mode already streams over Sarvam's realtime WebSocket; the next lever there is a faster analysis model.</li>
 <li>Use regional endpoints.</li>
 <li>Coaching depends on the verified analysis, so the two LLM calls cannot simply run in parallel.</li>
 </ul>
@@ -1362,10 +1436,196 @@ inference runs in the cloud.</p>
 <li><strong>The "feedback within 30 seconds" goal</strong> in the reference workflow:<ul>
 <li>The default meets it on average (mean 28.8 s) but not at the tail (p95 33.7 s) for these 1–3 minute calls.</li>
 <li>Sarvam 105B meets it with margin (p95 20.5 s), at lower accuracy.</li>
-<li>Streaming ASR and a lower thinking level are the levers to close the gap without giving up accuracy.</li>
+<li>Live mode meets it with margin: feedback 8.3–14.6 s after hang-up, because the transcript and most of the analysis are done during the call.</li>
+<li>A lower thinking level is the lever for the batch path without giving up accuracy.</li>
 </ul>
 </li>
 </ul>
+<h3>11.1 Real-time speech API comparison and selection</h3>
+<p>Desk research on 13 Dec 2026. Only Sarvam was run in this POC; the selected option is implemented in live mode.</p>
+<p><strong>How the choice was made.</strong></p>
+<ol>
+<li><strong>Gate.</strong> All seven target languages and code-mixed speech must be confirmed. Speech in a language the engine cannot transcribe cannot be coached, so this comes before any ranking.</li>
+<li><strong>Rank</strong> by the brief's order: accuracy on Indian, code-mixed field audio, then speed (streaming latency, live speaker labels), then cost.</li>
+</ol>
+<p>Evidence labels: <strong>D</strong> vendor documentation, <strong>V</strong> vendor claim (press or marketing), <strong>T</strong> third party, <strong>M</strong> measured in this POC. Sources disagree in places, so treat every non-<strong>M</strong> number as a claim to verify.</p>
+<p><strong>Table A: what each API offers</strong></p>
+<table>
+<thead>
+<tr>
+<th>API (streaming)</th>
+<th>All 7 languages (ta, te, mr, gu, en, hi, bn)</th>
+<th>Code-mixing</th>
+<th>Streaming latency (claimed)</th>
+<th>Live speaker labels</th>
+<th>Price (listed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sarvam <code>saaras:v4</code>, realtime WebSocket</strong></td>
+<td>Yes, all 7, plus auto-detect (D) [1]</td>
+<td><code>codemix</code> mode; keyterms, up to 50 (D) [1]</td>
+<td>Under 150 ms (V) [2]</td>
+<td>Not documented; diarization is batch only (D)</td>
+<td>₹0.49/min (about ₹29/h); diarization ₹0.59/min, batch only (D) [18]</td>
+</tr>
+<tr>
+<td><strong>Gnani Prisma v3.0</strong></td>
+<td>Yes, all 7 (V) [3]</td>
+<td>Hinglish, Tanglish; trained on Indian phone calls (V) [3]</td>
+<td>Under 200 ms (V, v2.5) [4]</td>
+<td>Not found</td>
+<td>Not published</td>
+</tr>
+<tr>
+<td><strong>Gemini Transcribe Live</strong></td>
+<td>Partly: Telugu and Gujarati confirmed, Tamil not confirmed (D) [5]</td>
+<td>Automatic (D) [6]</td>
+<td>Sub-second (D) [6]</td>
+<td>No, not supported live (D) [5]</td>
+<td>About $0.38/h (T) [7]</td>
+</tr>
+<tr>
+<td><strong>ElevenLabs Scribe v3 Live</strong></td>
+<td>Partly: 90+ languages; Hindi, Tamil, Telugu, Gujarati named for v2; Marathi, Bengali not confirmed (T) [8]</td>
+<td>Not stated</td>
+<td>Not stated</td>
+<td>Yes (V) [9]</td>
+<td>$0.22–0.39/h (T, conflicting) [10]</td>
+</tr>
+<tr>
+<td><strong>Soniox real-time v6</strong></td>
+<td>Not confirmed: 60+ languages, no Indian list (V) [11]</td>
+<td>One multilingual model (V)</td>
+<td>Not stated</td>
+<td>Yes (D) [11]</td>
+<td>About $0.12/h (D) [12]</td>
+</tr>
+<tr>
+<td><strong>Deepgram Nova-3</strong></td>
+<td>No: Hindi only of the 7 (D) [13]</td>
+<td>Hinglish with <code>language=multi</code> (D) [13]</td>
+<td>Not stated</td>
+<td>Paid add-on (T) [10]</td>
+<td>$0.29–0.75/h (T) [10]</td>
+</tr>
+<tr>
+<td><strong>AI4Bharat IndicConformer 600M</strong> (open source)</td>
+<td>Yes, 22 languages, MIT licence (D) [14]</td>
+<td>Not stated</td>
+<td>No official streaming; community wrappers only (T) [15]</td>
+<td>No, needs a separate model</td>
+<td>GPU hosting; this POC machine has no GPU</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Table B: decision</strong></p>
+<table>
+<thead>
+<tr>
+<th>API</th>
+<th>Language gate</th>
+<th>Accuracy evidence on Indian speech</th>
+<th>Speed</th>
+<th>Cost</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sarvam <code>saaras:v4</code></strong></td>
+<td>Pass</td>
+<td>Best Hinglish WER in one 100-sample test: 8.4% vs Whisper 11.2%, Google 13.5% (T, older model) [16]. Our whole pipeline is evaluated on it (M).</td>
+<td>Under 150 ms claimed; we measured a 0.17–0.2 s mean transcript delay over the WebSocket (M).</td>
+<td>₹0.49/min, lowest known price that passes the gate</td>
+<td><strong>Selected and implemented</strong></td>
+</tr>
+<tr>
+<td><strong>Gnani Prisma v3.0</strong></td>
+<td>Pass</td>
+<td>9% WER on noisy 8 kHz Hinglish calls vs 14–16% for global providers, from Gnani's own test (V) [17]</td>
+<td>Under 200 ms claimed</td>
+<td>Unknown</td>
+<td><strong>Runner-up: benchmark first</strong></td>
+</tr>
+<tr>
+<td><strong>ElevenLabs Scribe v3 Live</strong></td>
+<td>Not confirmed</td>
+<td>Hindi 36% better than its previous realtime model (V) [9]</td>
+<td>Live speaker labels</td>
+<td>Mid</td>
+<td>Benchmark if live speaker labels become a must</td>
+</tr>
+<tr>
+<td><strong>Gemini Transcribe Live</strong></td>
+<td>Not confirmed</td>
+<td>No independent Indian benchmark found</td>
+<td>Sub-second; no live speaker labels</td>
+<td>Low</td>
+<td>Benchmark; same vendor as the default LLM</td>
+</tr>
+<tr>
+<td><strong>Soniox v6</strong></td>
+<td>Not confirmed</td>
+<td>None found</td>
+<td>Live speaker labels</td>
+<td>Lowest</td>
+<td>Watch list</td>
+</tr>
+<tr>
+<td><strong>AI4Bharat IndicConformer</strong></td>
+<td>Pass</td>
+<td>Research model trained on IndicVoices</td>
+<td>No official streaming</td>
+<td>GPU cost</td>
+<td>Rejected for live: no official streaming</td>
+</tr>
+<tr>
+<td><strong>Deepgram Nova-3</strong></td>
+<td>Fail</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>Rejected</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Selection: Sarvam <code>saaras:v4</code> through Sarvam's realtime WebSocket.</strong></p>
+<ul>
+<li><strong>Why.</strong> It is the only option that passes the language gate with official documentation, a published price and independent accuracy evidence.<ul>
+<li>It is the model this POC was measured on, with the same key and the same <code>codemix</code> and keyterm settings, so moving to streaming changes the transport, not the model.</li>
+<li><code>codemix</code> keeps brand and product names in Latin script. Keyterms bias recognition toward SKU names. Both directly feed product and competitor extraction.</li>
+</ul>
+</li>
+<li><strong>Implemented.</strong> Live mode now uses this WebSocket instead of 15 s REST chunks. Voice-activity detection lets the analysis run at the end of each utterance instead of on a fixed 15 s clock. The measured effect is in the live-mode table above.</li>
+<li><strong>Live speaker labels.</strong> No API here confirms both live diarization and all seven languages.<ul>
+<li>On phone calls, record the rep and the retailer as two channels. Each channel is then one speaker, with no diarization needed.</li>
+<li>For in-person visits, keep the current design: roles inferred live, then batch diarization at hang-up.</li>
+</ul>
+</li>
+<li><strong>Before any switch.</strong> Run Gnani Prisma v3.0 and ElevenLabs Scribe v3 Live through <code>eval/evaluate.py</code> against human reference transcripts. Accuracy comes first in the brief, so vendor claims alone do not justify a change.</li>
+<li><strong>No change to the reasoning LLM.</strong> Live native-audio models are built for voice agents that speak back. The coach listens silently and must return verified, structured JSON, so a text LLM over the transcript remains the right fit.</li>
+</ul>
+<p>Sources:
+[1] <a href="https://docs.sarvam.ai/api/api-guides-tutorials/speech-to-text/realtime-streaming">Sarvam realtime streaming docs</a> ·
+[2] <a href="https://www.marktechpost.com/2026/09/26/sarvam-ai-releases-saaras-v4-a-speech-to-text-model-for-all-22-indian-languages-and-global-english/">MarkTechPost on Saaras v4</a> ·
+[3] <a href="https://techenclave.com/news/items/gnani-launches-prisma-v3-0-for-calls-that-switch-between-indian-languages">Gnani Prisma v3.0 launch</a> ·
+[4] <a href="https://www.gnani.ai/speech-to-text-api">Gnani speech-to-text API</a> ·
+[5] <a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-transcribe">Gemini 3.5 Transcribe docs</a> ·
+[6] <a href="https://cloud.google.com/model-garden/pricing">Google model pricing</a> ·
+[7] <a href="https://i10x.ai/news/gemini-transcribe-1-live-1-price-per-hour-benchmarks-vs-mai-transcribe">i10x on Transcribe pricing</a> ·
+[8] <a href="https://analyticsindiamag.com/ai-news-updates/from-kannada-to-hindi-elevenlabs-scribe-v2-transcribes-in-real-time">AIM on Scribe v2 languages</a> ·
+[9] <a href="https://elevenlabs.io/blog/scribe-v3">ElevenLabs Scribe v3</a> ·
+[10] <a href="https://resources.rework.com/tools/ai-data-infra/best-speech-to-text-apis-2026">Rework STT comparison 2026</a> ·
+[11] <a href="https://soniox.com/speech-to-text/features/diarization">Soniox diarization</a> ·
+[12] <a href="https://soniox.com/compare/stt/pricing">Soniox pricing comparison</a> ·
+[13] <a href="https://developers.deepgram.com/docs/multilingual-code-switching">Deepgram code-switching docs</a> ·
+[14] <a href="https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual">IndicConformer 600M</a> ·
+[15] <a href="https://medium.com/@anilmathewm/vexyl-stt-free-self-hosted-indian-language-speech-to-text-server-f2909003aaf6">VEXYL-STT write-up</a> ·
+[16] <a href="https://agent-rush.com/blog/speech-to-text-indian-languages-comparison-2026">Agent Rush comparison</a> ·
+[17] <a href="https://www.gnani.ai/resources/research/how-to-benchmark-stt-api-indian-languages">Gnani benchmarking guide</a> ·
+[18] <a href="https://docs.sarvam.ai/api/getting-started/pricing">Sarvam pricing</a></p>
 <h2>12. Cost</h2>
 <p>Measured cost per audio minute and the projections are in section 10. Structural notes:</p>
 <ul>

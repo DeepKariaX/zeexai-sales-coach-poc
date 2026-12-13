@@ -2,6 +2,7 @@
   analyze <audio files or folders> [--stt ENGINE] [--llm PROVIDER] [--language hi-IN] [--reuse-transcript]
           [--rep REP [--date 2026-12-13T10:30]] [--tag LABEL]
   simulate [--stt ENGINE] [--llm PROVIDER] [--tag LABEL]   # stage-6 demo from config/simulation.yaml
+  live <audio> [--llm PROVIDER] [--pace 1]                  # in-call mode: live checklist while the call runs
   report [--rep REP]                                        # supervisor view in the terminal
 """
 import argparse
@@ -12,7 +13,7 @@ from pathlib import Path
 
 import yaml
 
-from . import llm, pipeline, store, stt
+from . import live, llm, pipeline, store, stt
 from .config import S, path
 
 
@@ -93,6 +94,28 @@ def cmd_simulate(a) -> int:
     return 0
 
 
+def cmd_live(a) -> int:
+    def show(u):
+        print(f"[{u['call_time_s']:6.1f}s / {u['duration_s']:.0f}s] covered {u['covered']}/{u['total']}  "
+              f"open high-priority: {', '.join(u['open_high_priority']) or 'none'}  (lag {u['lag_s']}s)", flush=True)
+        if u["ask_now"]:
+            print(f"    ask now -> {u['ask_now']['item']}: {u['ask_now']['question']}", flush=True)
+    r = live.run_live(a.audio, a.llm, a.language, a.pace, on_update=show)
+    m = r["metrics"]
+    print(f"\nFeedback ready {m['feedback_after_hang_up_s']}s after the call ended. Transcript delay mean "
+          f"{m['stt_lag_s_mean']}s; checklist lag mean {m['lag_s_mean']}s, max {m['lag_s_max']}s ({m['utterances']} "
+          f"utterances, {m['updates']} updates). Cost ${m['cost_usd']['per_audio_minute']:.4f}/audio-min")
+    for w in m["warnings"]:
+        print(f"  warning: {w}")
+    for rec in r["coaching"]["recommendations"]:
+        print(f"  - ({rec['priority']}) {rec['recommendation']}\n      ask: {rec['suggested_question']}")
+    out = path("outputs") / r["visit_id"]
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"live_{r['metrics']['llm_usage'][0]['provider']}.json").write_text(
+        json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
 def cmd_report(a) -> int:
     con = store.connect()
     for rep in [a.rep] if a.rep else store.reps(con):
@@ -124,10 +147,15 @@ def main(argv=None) -> int:
     sm.add_argument("--stt", choices=list(stt.ENGINES))
     sm.add_argument("--llm", choices=list(llm.PROVIDERS))
     sm.add_argument("--tag", help="use the results of a tagged analyze run")
+    lv = sub.add_parser("live", help="simulate a live call: streaming transcription (Sarvam realtime WebSocket) and in-call checklist")
+    lv.add_argument("audio", type=Path)
+    lv.add_argument("--llm", choices=list(llm.PROVIDERS))
+    lv.add_argument("--language")
+    lv.add_argument("--pace", type=float, default=1.0, help="1 = real time, 2 = twice as fast, 0 = no waiting")
     rp = sub.add_parser("report")
     rp.add_argument("--rep")
     a = p.parse_args(argv)
-    return {"analyze": cmd_analyze, "simulate": cmd_simulate, "report": cmd_report}[a.cmd](a)
+    return {"analyze": cmd_analyze, "simulate": cmd_simulate, "live": cmd_live, "report": cmd_report}[a.cmd](a)
 
 
 if __name__ == "__main__":
