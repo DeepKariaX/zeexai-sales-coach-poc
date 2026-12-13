@@ -1,0 +1,291 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 1.0,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.73,
+   "end": 1.85,
+   "text": "Hello sir, how are you?",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.31,
+   "end": 3.47,
+   "text": "Yeah, I'm fine.",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.17,
+   "end": 7.41,
+   "text": "So how are the thermometers moving this month?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 7.75,
+   "end": 11.97,
+   "text": "Monthly three brands of hormone brand.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 11.57,
+   "end": 13.05,
+   "text": "Okay, Umron and then.",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 13.29,
+   "end": 14.43,
+   "text": "Doctor Mofin.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 14.57,
+   "end": 15.11,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 15.11,
+   "end": 16.11,
+   "text": "and X.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 16.45,
+   "end": 21.61,
+   "text": "Okay okay. But which major brands are you stocking right now?",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 22.23,
+   "end": 26.67,
+   "text": "I am talking about Amran Digital which the people trust mostly.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 27.19,
+   "end": 34.71,
+   "text": "Okay, got it, got it. So, roughly how many units do you have in current stock right now?",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 35.13,
+   "end": 38.83,
+   "text": "I need around forty units total sitting in the drawer.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 39.83,
+   "end": 44.23,
+   "text": "Okay and how many pieces do you sell in a month on average?",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 44.41,
+   "end": 48.17,
+   "text": "I roughly sell around 25 pieces in a month.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 48.35,
+   "end": 48.83,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 48.51,
+   "end": 51.85,
+   "text": "During fever season it crosses nearly 30 easily.",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 52.67,
+   "end": 62.03,
+   "text": "Okay okay makes sense. So when you restock next week let me know. uh Because we have a pharmacy combo offer running.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 62.41,
+   "end": 63.63,
+   "text": "Okay, thanks, thanks sir.",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 64.09,
+   "end": 65.15,
+   "text": "Yeah okay thank you sir.",
+   "flags": [],
+   "id": "S19"
+  }
+ ],
+ "latency_s": 6.28,
+ "raw": {
+  "request_id": "20261212_c7cb8e6a-1824-4594-b1fd-817658108111",
+  "transcript": "Hello sir, how are you? Yeah, I'm fine. So how are the thermometers moving this month? Monthly three brands of hormone brand. Okay, Umron and then. Doctor Mofin. Okay. and X. Okay okay. But which major brands are you stocking right now? I am talking about Amran Digital which the people trust mostly. Okay, got it, got it. So, roughly how many units do you have in current stock right now? I need around forty units total sitting in the drawer. Okay and how many pieces do you sell in a month on average? I roughly sell around 25 pieces in a month. Okay. During fever season it crosses nearly 30 easily. Okay okay makes sense. So when you restock next week let me know. uh Because we have a pharmacy combo offer running. Okay, thanks, thanks sir. Yeah okay thank you sir.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hello sir, how are you?",
+     "start_time_seconds": 0.73,
+     "end_time_seconds": 1.85,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I'm fine.",
+     "start_time_seconds": 2.31,
+     "end_time_seconds": 3.47,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "So how are the thermometers moving this month?",
+     "start_time_seconds": 4.17,
+     "end_time_seconds": 7.41,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Monthly three brands of hormone brand.",
+     "start_time_seconds": 7.75,
+     "end_time_seconds": 11.97,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, Umron and then.",
+     "start_time_seconds": 11.57,
+     "end_time_seconds": 13.05,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Doctor Mofin.",
+     "start_time_seconds": 13.29,
+     "end_time_seconds": 14.43,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 14.57,
+     "end_time_seconds": 15.11,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "and X.",
+     "start_time_seconds": 15.11,
+     "end_time_seconds": 16.11,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay. But which major brands are you stocking right now?",
+     "start_time_seconds": 16.45,
+     "end_time_seconds": 21.61,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I am talking about Amran Digital which the people trust mostly.",
+     "start_time_seconds": 22.23,
+     "end_time_seconds": 26.67,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, got it, got it. So, roughly how many units do you have in current stock right now?",
+     "start_time_seconds": 27.19,
+     "end_time_seconds": 34.71,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I need around forty units total sitting in the drawer.",
+     "start_time_seconds": 35.13,
+     "end_time_seconds": 38.83,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay and how many pieces do you sell in a month on average?",
+     "start_time_seconds": 39.83,
+     "end_time_seconds": 44.23,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I roughly sell around 25 pieces in a month.",
+     "start_time_seconds": 44.41,
+     "end_time_seconds": 48.17,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 48.35,
+     "end_time_seconds": 48.83,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "During fever season it crosses nearly 30 easily.",
+     "start_time_seconds": 48.51,
+     "end_time_seconds": 51.85,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay makes sense. So when you restock next week let me know. uh Because we have a pharmacy combo offer running.",
+     "start_time_seconds": 52.67,
+     "end_time_seconds": 62.03,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay, thanks, thanks sir.",
+     "start_time_seconds": 62.41,
+     "end_time_seconds": 63.63,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah okay thank you sir.",
+     "start_time_seconds": 64.09,
+     "end_time_seconds": 65.15,
+     "speaker_id": "0"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 1.0,
+  "audio_hash": "972e2fc03d44f6561ada3202073c8640",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.007480037878787878,
+ "audio_sha256": "a71c67a39154dc7e63e985bba6b1a64553e101134ce0a24861b1895060d7673c"
+}

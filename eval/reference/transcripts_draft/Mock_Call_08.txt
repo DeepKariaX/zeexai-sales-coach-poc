@@ -1,0 +1,22 @@
+# Reference transcript DRAFT for Mock_Call_08, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_08.txt
+SPK_0: Hello sir, how are you?
+SPK_1: Yeah, I'm fine.
+SPK_0: So how are the thermometers moving this month?
+SPK_1: Monthly three brands of hormone brand.
+SPK_0: Okay, Umron and then.
+SPK_1: Doctor Mofin.
+SPK_0: Okay.
+SPK_1: and X.
+SPK_0: Okay okay. But which major brands are you stocking right now?
+SPK_1: I am talking about Amran Digital which the people trust mostly.
+SPK_0: Okay, got it, got it. So, roughly how many units do you have in current stock right now?
+SPK_1: I need around forty units total sitting in the drawer.
+SPK_0: Okay and how many pieces do you sell in a month on average?
+SPK_1: I roughly sell around 25 pieces in a month.
+SPK_0: Okay.
+SPK_1: During fever season it crosses nearly 30 easily.
+SPK_0: Okay okay makes sense. So when you restock next week let me know. uh Because we have a pharmacy combo offer running.
+SPK_1: Okay, thanks, thanks sir.
+SPK_0: Yeah okay thank you sir.

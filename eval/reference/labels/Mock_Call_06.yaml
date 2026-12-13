@@ -1,0 +1,28 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_06
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: Endura Mass banana stock; asked primary hair-removal seller -> Veet, 8/10 customers ask for it; 3 jars added.
+checklist:
+  business_performance: missed
+  current_demand: covered
+  stock_availability: covered
+  competitor_activity: covered
+  pricing_concerns: missed
+  product_requirements: missed
+  promotional_schemes: missed
+  product_movement: missed
+  objection_handling: not_applicable
+  order_opportunity: covered
+entities:
+  products:
+  - Endura Mass
+  - Veet
+  competitors:
+  - Veet
+fact_categories:
+- stock_info
+- commitment
+- demand_signal
+- competitor_mention

@@ -1,0 +1,31 @@
+# Reference transcript DRAFT for Mock_Call_01, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_01.txt
+SPK_0: Hey hi Satya, good morning.
+SPK_1: Hi Rajdeep, good morning. How are you?
+SPK_0: Hey, I'm doing good. How are you?
+SPK_1: I am fine.
+SPK_0: Okay. So today I have very tight schedule. I have to go to thirty stores. And let's quickly do a checkup. So how much Paracetamol six fifty and Paracetamol five hundred is there in stock right now?
+SPK_1: Okay.
+SPK_1: Yeah, I think Paracetamol six fifty I having eighteen strips left. And coming to Paracetamol five hundred, I think twenty five strips is left.
+SPK_0: Yeah, I think uh Paras.
+SPK_0: safety I have having eighteen strips left and coming to Paracetamol five hundred I think twenty five strips is left. Okay, eighteen and twenty five is it? Okay.
+SPK_1: Okay.
+SPK_1: Okay.
+SPK_0: And what about this Omni spray? How many bottles of fifty five ml are there? Omni spray.
+SPK_1: Omni spray, how many bottles of 55 ml are there? Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.
+SPK_0: 50 ml.
+SPK_0: Four bottles are left. Okay, 35 ml four bottle then better.
+SPK_1: Okay, thirty five ml four bottles. Then better send me ten more for fifty ml and.
+SPK_0: 10.
+SPK_0: of 50 ml and.
+SPK_0: Moving to the pen strip.
+SPK_1: Moving to the pen spray.
+SPK_0: Hmm.
+SPK_1: I also need fastly in this week.
+SPK_0: Okay, okay. Okay, then I will add ten bottles of fifty five ml. uh So roughly how many pieces will you sell in a month?
+SPK_1: I think around one hundred twenty pieces a month I'll be selling.
+SPK_0: Oh.
+SPK_0: Okay then I'll order that in the app and thank you Satya, thank you. Thank you Rajat, thank you.
+SPK_1: And thank you Satya. Thank you.
+SPK_1: Haan thank you Raj thank you.

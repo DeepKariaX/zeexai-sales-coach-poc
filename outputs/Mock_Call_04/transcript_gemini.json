@@ -1,0 +1,180 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "language_code": "en-IN",
+ "language_probability": null,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.58,
+   "end": 1.48,
+   "text": "Hey, hi, Satya.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.14,
+   "end": 3.0,
+   "text": "Hi, Rajdeep.",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 3.66,
+   "end": 4.54,
+   "text": "Yeah, how are you?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 4.88,
+   "end": 6.06,
+   "text": "Fine. And what about you?",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 6.32,
+   "end": 7.82,
+   "text": "I'm doing good. Thank you.",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 8.52,
+   "end": 13.78,
+   "text": "Actually, I wanted to ask whether you need Nicotex refill for this week?",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 14.86,
+   "end": 22.3,
+   "text": "Not today, yaar. I have already enough Nicotex stock inside from the last week bills. So, I don't need now.",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 22.92,
+   "end": 24.3,
+   "text": "Okay. Okay, no worries.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 24.9,
+   "end": 30.12,
+   "text": "Since you already have stock for the brand, we'll skip billing today.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 30.82,
+   "end": 40.82,
+   "text": "Also, I wanted to tell you that I see a brand new display stand of NicoSure right next to your billing machine.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 42.16,
+   "end": 43.66,
+   "text": "Did did you start selling that?",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 44.92,
+   "end": 53.64,
+   "text": "Yeah, I started selling NicoSure. But I think NicoSure I was last week only. I saw that I think last week.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 54.54,
+   "end": 60.08,
+   "text": "Okay. Okay. No, I was just curious like why did you pick it up?",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 60.52,
+   "end": 67.24,
+   "text": "Means did the customer ask for a new brand or did their guy give you that placement stand?",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 68.22,
+   "end": 76.54,
+   "text": "No, not like that. Both actually their representative gave a nice counter placement. And so, by and plus that a couple of regular customers were asking for new brand to try. So, for that only I stood the placement stand.",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 76.54,
+   "end": 89.14,
+   "text": "Okay. Okay, that makes sense. Okay, whatever sits in front of the customer sells. Okay, okay, that is done. Then, Friday, when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do? Will that work?",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 89.14,
+   "end": 97.4,
+   "text": "Ah, okay. If you're telling to bring the Friday, okay, it's done. You can bring on Friday and we'll check out with things. Anything else?",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 97.48,
+   "end": 99.18,
+   "text": "Okay. No, that's it from my side. Thank you.",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 99.64,
+   "end": 100.94,
+   "text": "Okay, then. Thank you.",
+   "flags": [],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 101.08,
+   "end": 102.04,
+   "text": "Yeah, thank you.",
+   "flags": [],
+   "id": "S20"
+  }
+ ],
+ "latency_s": 25.59,
+ "usage": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "input_tokens": 3359,
+  "output_tokens": 1171,
+  "cost_usd": 0.0069105,
+  "latency_s": 25.59
+ },
+ "cost_usd": 0.0069105,
+ "audio_sha256": "158243cb3d29561cfafc14d40b5af4593e9facf7cfc77c23f44fa3b9460be635"
+}

@@ -1,0 +1,429 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 0.999,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.65,
+   "end": 1.95,
+   "text": "Hey hi Satya, how are you?",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.41,
+   "end": 3.99,
+   "text": "Yeah, I am fine and what about you?",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.47,
+   "end": 10.23,
+   "text": "Yeah, I'm doing good. Do you mind if we take two minutes at your nutrition rack?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 10.53,
+   "end": 11.65,
+   "text": "Yeah yeah, you can take.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 12.27,
+   "end": 29.17,
+   "text": "Okay, because I just wanted to check uh if Endura Mass dates uh no old batch gets stuck for those Endura Mass dates. So, all your jars are the five hundred gram pack size, if I'm right.",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 29.29,
+   "end": 42.23,
+   "text": "Yeah, we only keep the five hundred gram packs for gym boys. Don't buy bigger one here. Only up to five hundred gram packs only those customer buys the things.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 42.23,
+   "end": 54.55,
+   "text": "Okay okay cool cool. Five hundred grams okay. Okay then let's check vanilla five hundred grams first. So can you tell how many jars are left?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 55.43,
+   "end": 58.93,
+   "text": "Yeah, I think four jars are left of vanilla five hundred gram.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 59.17,
+   "end": 62.47,
+   "text": "Okay okay, and what's the manufacturing date?",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 62.47,
+   "end": 63.43,
+   "text": "On the.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 63.05,
+   "end": 64.01,
+   "text": "On the bottom.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 64.15,
+   "end": 69.33,
+   "text": "I think the manufacturing date is around eight two zero two six.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 69.73,
+   "end": 73.95,
+   "text": "Okay, 82026 in the sense August. August. Yeah, yeah, August.",
+   "flags": [
+    "overlap",
+    "possible_duplicate"
+   ],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 72.43,
+   "end": 74.43,
+   "text": "August. Yeah yeah, August 2022.",
+   "flags": [
+    "overlap",
+    "possible_duplicate"
+   ],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 74.29,
+   "end": 81.21,
+   "text": "Okay, nice, nice. Then it must be fresh, okay. And what about chocolate five hundred grams?",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 81.13,
+   "end": 89.13,
+   "text": "Chocolate five hundred gram has six jars available. So the manufacturing date is around September nine, two zero two six.",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 84.95,
+   "end": 85.39,
+   "text": "So the.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 89.61,
+   "end": 90.15,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 89.77,
+   "end": 95.85,
+   "text": "And four more chocolate jars. I'll take I'll give you order.",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 94.73,
+   "end": 97.91,
+   "text": "You want me to add four more Yeah, yeah, yeah.",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S20"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 96.67,
+   "end": 105.59,
+   "text": "Yeah yeah yeah yeah. I'm thinking that so you can take the order of four more chocolates there and moving fast. It's moving fast.",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S21"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 98.13,
+   "end": 98.77,
+   "text": "I'm thinking that.",
+   "flags": [],
+   "id": "S22"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 103.09,
+   "end": 103.59,
+   "text": "Moving.",
+   "flags": [],
+   "id": "S23"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 105.93,
+   "end": 106.59,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S24"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 106.51,
+   "end": 106.89,
+   "text": "Yeah.",
+   "flags": [],
+   "id": "S25"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 107.19,
+   "end": 112.03,
+   "text": "Fine then I will add four chocolate five hundred grams. Anything else?",
+   "flags": [],
+   "id": "S26"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 112.05,
+   "end": 113.23,
+   "text": "No no, thank you, thank you.",
+   "flags": [],
+   "id": "S27"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 113.37,
+   "end": 114.35,
+   "text": "Okay, thank you.",
+   "flags": [],
+   "id": "S28"
+  }
+ ],
+ "latency_s": 6.57,
+ "raw": {
+  "request_id": "20261212_b3b54647-1f23-4356-8794-bae2d7267d24",
+  "transcript": "Hey hi Satya, how are you? Yeah, I am fine and what about you? Yeah, I'm doing good. Do you mind if we take two minutes at your nutrition rack? Yeah yeah, you can take. Okay, because I just wanted to check uh if Endura Mass dates uh no old batch gets stuck for those Endura Mass dates. So, all your jars are the five hundred gram pack size, if I'm right. Yeah, we only keep the five hundred gram packs for gym boys. Don't buy bigger one here. Only up to five hundred gram packs only those customer buys the things. Okay okay cool cool. Five hundred grams okay. Okay then let's check vanilla five hundred grams first. So can you tell how many jars are left? Yeah, I think four jars are left of vanilla five hundred gram. Okay okay, and what's the manufacturing date? On the. On the bottom. I think the manufacturing date is around eight two zero two six. Okay, 82026 in the sense August. August. Yeah, yeah, August. August. Yeah yeah, August 2022. Okay, nice, nice. Then it must be fresh, okay. And what about chocolate five hundred grams? Chocolate five hundred gram has six jars available. So the manufacturing date is around September nine, two zero two six. So the. Okay. And four more chocolate jars. I'll take I'll give you order. You want me to add four more Yeah, yeah, yeah. Yeah yeah yeah yeah. I'm thinking that so you can take the order of four more chocolates there and moving fast. It's moving fast. I'm thinking that. Moving. Okay. Yeah. Fine then I will add four chocolate five hundred grams. Anything else? No no, thank you, thank you. Okay, thank you.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hey hi Satya, how are you?",
+     "start_time_seconds": 0.65,
+     "end_time_seconds": 1.95,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I am fine and what about you?",
+     "start_time_seconds": 2.41,
+     "end_time_seconds": 3.99,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah, I'm doing good. Do you mind if we take two minutes at your nutrition rack?",
+     "start_time_seconds": 4.47,
+     "end_time_seconds": 10.23,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah yeah, you can take.",
+     "start_time_seconds": 10.53,
+     "end_time_seconds": 11.65,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, because I just wanted to check uh if Endura Mass dates uh no old batch gets stuck for those Endura Mass dates. So, all your jars are the five hundred gram pack size, if I'm right.",
+     "start_time_seconds": 12.27,
+     "end_time_seconds": 29.17,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, we only keep the five hundred gram packs for gym boys. Don't buy bigger one here. Only up to five hundred gram packs only those customer buys the things.",
+     "start_time_seconds": 29.29,
+     "end_time_seconds": 42.23,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay cool cool. Five hundred grams okay. Okay then let's check vanilla five hundred grams first. So can you tell how many jars are left?",
+     "start_time_seconds": 42.23,
+     "end_time_seconds": 54.55,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I think four jars are left of vanilla five hundred gram.",
+     "start_time_seconds": 55.43,
+     "end_time_seconds": 58.93,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay, and what's the manufacturing date?",
+     "start_time_seconds": 59.17,
+     "end_time_seconds": 62.47,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "On the.",
+     "start_time_seconds": 62.47,
+     "end_time_seconds": 63.43,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "On the bottom.",
+     "start_time_seconds": 63.05,
+     "end_time_seconds": 64.01,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I think the manufacturing date is around eight two zero two six.",
+     "start_time_seconds": 64.15,
+     "end_time_seconds": 69.33,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, 82026 in the sense August. August. Yeah, yeah, August.",
+     "start_time_seconds": 69.73,
+     "end_time_seconds": 73.95,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "August. Yeah yeah, August 2022.",
+     "start_time_seconds": 72.43,
+     "end_time_seconds": 74.43,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, nice, nice. Then it must be fresh, okay. And what about chocolate five hundred grams?",
+     "start_time_seconds": 74.29,
+     "end_time_seconds": 81.21,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Chocolate five hundred gram has six jars available. So the manufacturing date is around September nine, two zero two six.",
+     "start_time_seconds": 81.13,
+     "end_time_seconds": 89.13,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "So the.",
+     "start_time_seconds": 84.95,
+     "end_time_seconds": 85.39,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 89.61,
+     "end_time_seconds": 90.15,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "And four more chocolate jars. I'll take I'll give you order.",
+     "start_time_seconds": 89.77,
+     "end_time_seconds": 95.85,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "You want me to add four more Yeah, yeah, yeah.",
+     "start_time_seconds": 94.73,
+     "end_time_seconds": 97.91,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah yeah yeah yeah. I'm thinking that so you can take the order of four more chocolates there and moving fast. It's moving fast.",
+     "start_time_seconds": 96.67,
+     "end_time_seconds": 105.59,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "I'm thinking that.",
+     "start_time_seconds": 98.13,
+     "end_time_seconds": 98.77,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Moving.",
+     "start_time_seconds": 103.09,
+     "end_time_seconds": 103.59,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 105.93,
+     "end_time_seconds": 106.59,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah.",
+     "start_time_seconds": 106.51,
+     "end_time_seconds": 106.89,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Fine then I will add four chocolate five hundred grams. Anything else?",
+     "start_time_seconds": 107.19,
+     "end_time_seconds": 112.03,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "No no, thank you, thank you.",
+     "start_time_seconds": 112.05,
+     "end_time_seconds": 113.23,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, thank you.",
+     "start_time_seconds": 113.37,
+     "end_time_seconds": 114.35,
+     "speaker_id": "0"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 0.999,
+  "audio_hash": "a77f171e957be6c186500e68c5f37481",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.012929715909090908,
+ "audio_sha256": "c06e9147847a062814539c78b0bef8c85fa8a936d56d7a864f2616dec5d11b6a"
+}

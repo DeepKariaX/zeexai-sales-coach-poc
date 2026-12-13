@@ -1,0 +1,17 @@
+# Reference transcript DRAFT for Mock_Call_09, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_09.txt
+SPK_0: Hey hi Anna, how are you?
+SPK_1: Yeah, no, I'm fine.
+SPK_0: The traffic is really crazy today, outside.
+SPK_1: Oh, is it?
+SPK_0: Yeah yeah, it took me one hour to come.
+SPK_1: Okay okay fine fine.
+SPK_0: Okay so I have to get running. So do you have a V Z cooler here?
+SPK_1: No, visual, where's the space in this tiny shop?
+SPK_0: Oh okay okay got it. So no VC cooler. Then how much of Paracip six fifty is left?
+SPK_1: I think around five strips here and send ten boxes first.
+SPK_0: Okay then I will send ten boxes of Paracetamol six fifty. And also why you didn't buy Nicotex? Why you didn't buy?
+SPK_1: Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.
+SPK_0: Okay, all right, all right. Fine then I'll add Paracetamol. Also, I got to run, I'm in a rush. I'll see you next week, okay? Bye-bye.
+SPK_1: Okay, bye bye.

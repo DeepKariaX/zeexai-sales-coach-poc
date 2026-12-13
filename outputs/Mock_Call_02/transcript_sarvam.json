@@ -1,0 +1,333 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 0.999,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 1.07,
+   "end": 2.71,
+   "text": "Hey hi Lokesh, good afternoon.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 5.45,
+   "end": 7.33,
+   "text": "Yeah, hi, good afternoon. How are you?",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 7.71,
+   "end": 8.81,
+   "text": "I'm doing it. How are you?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 9.41,
+   "end": 10.51,
+   "text": "Yeah, I am also great.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 10.83,
+   "end": 14.17,
+   "text": "Okay. I think the counter seems busy today, right?",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 14.95,
+   "end": 16.65,
+   "text": "um Yeah, not much.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 17.17,
+   "end": 31.11,
+   "text": "Okay okay. So I'll before I put your order in, uh let's quickly check your Omni gel tubes. So how many thirty grams, twenty grams and ten grams packs are left?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 31.97,
+   "end": 34.83,
+   "text": "um, let me check. Just a second.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 34.95,
+   "end": 35.37,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 37.47,
+   "end": 48.25,
+   "text": "Okay, so I just checked. So Omnigel thirty grams I have twelve tubes left and twenty grams twenty grams wala I have eight tubes left and ten grams I have fifteen tubes left.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 48.91,
+   "end": 68.13,
+   "text": "Okay, all right, all right. So twelve out of thirty grams, then eight out of twenty grams, and fifteen out of ten grams. So if I calculate, it puts your total current stock quantity.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 68.55,
+   "end": 71.95,
+   "text": "Around at 35 units in the store right now.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 72.77,
+   "end": 79.83,
+   "text": "Yeah, so there are thirty five units, all of the products, yeah.",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 80.33,
+   "end": 90.41,
+   "text": "Okay, nice, nice. uh Also roughly how many pieces do you sell in a month for Omni Gel I'm asking. How many pieces do you sell in a month roughly?",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 90.77,
+   "end": 94.03,
+   "text": "Uh maybe around 90 to 100 pieces a month.",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 95.41,
+   "end": 98.93,
+   "text": "Okay, okay. So do you do you want any pieces?",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 100.25,
+   "end": 107.57,
+   "text": "Okay, uh maybe you can send two boxes of thirty grams uh today. Is there any scheme uh right now on Omnigel?",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 108.21,
+   "end": 121.75,
+   "text": "Uh yeah, yes Lokesh. There is a ten plus one free scheme active on Omnigel. Uh I mean Omnigel thirty gram this week. Uh shall I apply it to your order?",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 122.93,
+   "end": 127.55,
+   "text": "Um yeah sure definitely and can you send it by tomorrow morning?",
+   "flags": [],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 128.55,
+   "end": 133.21,
+   "text": "Yeah, I will I I will make sure that I will send it by tomorrow morning.",
+   "flags": [],
+   "id": "S20"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 133.69,
+   "end": 135.17,
+   "text": "Yeah, that's great. Thank you.",
+   "flags": [],
+   "id": "S21"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 135.43,
+   "end": 136.11,
+   "text": "Thank you.",
+   "flags": [],
+   "id": "S22"
+  }
+ ],
+ "latency_s": 6.65,
+ "raw": {
+  "request_id": "20261212_2b4dd6df-e767-4fdd-af90-888bbf42e5ac",
+  "transcript": "Hey hi Lokesh, good afternoon. Yeah, hi, good afternoon. How are you? I'm doing it. How are you? Yeah, I am also great. Okay. I think the counter seems busy today, right? um Yeah, not much. Okay okay. So I'll before I put your order in, uh let's quickly check your Omni gel tubes. So how many thirty grams, twenty grams and ten grams packs are left? um, let me check. Just a second. Okay. Okay, so I just checked. So Omnigel thirty grams I have twelve tubes left and twenty grams twenty grams wala I have eight tubes left and ten grams I have fifteen tubes left. Okay, all right, all right. So twelve out of thirty grams, then eight out of twenty grams, and fifteen out of ten grams. So if I calculate, it puts your total current stock quantity. Around at 35 units in the store right now. Yeah, so there are thirty five units, all of the products, yeah. Okay, nice, nice. uh Also roughly how many pieces do you sell in a month for Omni Gel I'm asking. How many pieces do you sell in a month roughly? Uh maybe around 90 to 100 pieces a month. Okay, okay. So do you do you want any pieces? Okay, uh maybe you can send two boxes of thirty grams uh today. Is there any scheme uh right now on Omnigel? Uh yeah, yes Lokesh. There is a ten plus one free scheme active on Omnigel. Uh I mean Omnigel thirty gram this week. Uh shall I apply it to your order? Um yeah sure definitely and can you send it by tomorrow morning? Yeah, I will I I will make sure that I will send it by tomorrow morning. Yeah, that's great. Thank you. Thank you.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hey hi Lokesh, good afternoon.",
+     "start_time_seconds": 1.07,
+     "end_time_seconds": 2.71,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, hi, good afternoon. How are you?",
+     "start_time_seconds": 5.45,
+     "end_time_seconds": 7.33,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "I'm doing it. How are you?",
+     "start_time_seconds": 7.71,
+     "end_time_seconds": 8.81,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I am also great.",
+     "start_time_seconds": 9.41,
+     "end_time_seconds": 10.51,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. I think the counter seems busy today, right?",
+     "start_time_seconds": 10.83,
+     "end_time_seconds": 14.17,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "um Yeah, not much.",
+     "start_time_seconds": 14.95,
+     "end_time_seconds": 16.65,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay. So I'll before I put your order in, uh let's quickly check your Omni gel tubes. So how many thirty grams, twenty grams and ten grams packs are left?",
+     "start_time_seconds": 17.17,
+     "end_time_seconds": 31.11,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "um, let me check. Just a second.",
+     "start_time_seconds": 31.97,
+     "end_time_seconds": 34.83,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 34.95,
+     "end_time_seconds": 35.37,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay, so I just checked. So Omnigel thirty grams I have twelve tubes left and twenty grams twenty grams wala I have eight tubes left and ten grams I have fifteen tubes left.",
+     "start_time_seconds": 37.47,
+     "end_time_seconds": 48.25,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, all right, all right. So twelve out of thirty grams, then eight out of twenty grams, and fifteen out of ten grams. So if I calculate, it puts your total current stock quantity.",
+     "start_time_seconds": 48.91,
+     "end_time_seconds": 68.13,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Around at 35 units in the store right now.",
+     "start_time_seconds": 68.55,
+     "end_time_seconds": 71.95,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, so there are thirty five units, all of the products, yeah.",
+     "start_time_seconds": 72.77,
+     "end_time_seconds": 79.83,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, nice, nice. uh Also roughly how many pieces do you sell in a month for Omni Gel I'm asking. How many pieces do you sell in a month roughly?",
+     "start_time_seconds": 80.33,
+     "end_time_seconds": 90.41,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Uh maybe around 90 to 100 pieces a month.",
+     "start_time_seconds": 90.77,
+     "end_time_seconds": 94.03,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, okay. So do you do you want any pieces?",
+     "start_time_seconds": 95.41,
+     "end_time_seconds": 98.93,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay, uh maybe you can send two boxes of thirty grams uh today. Is there any scheme uh right now on Omnigel?",
+     "start_time_seconds": 100.25,
+     "end_time_seconds": 107.57,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Uh yeah, yes Lokesh. There is a ten plus one free scheme active on Omnigel. Uh I mean Omnigel thirty gram this week. Uh shall I apply it to your order?",
+     "start_time_seconds": 108.21,
+     "end_time_seconds": 121.75,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Um yeah sure definitely and can you send it by tomorrow morning?",
+     "start_time_seconds": 122.93,
+     "end_time_seconds": 127.55,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah, I will I I will make sure that I will send it by tomorrow morning.",
+     "start_time_seconds": 128.55,
+     "end_time_seconds": 133.21,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, that's great. Thank you.",
+     "start_time_seconds": 133.69,
+     "end_time_seconds": 135.17,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Thank you.",
+     "start_time_seconds": 135.43,
+     "end_time_seconds": 136.11,
+     "speaker_id": "0"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 0.999,
+  "audio_hash": "78c0eeb4944814c80ec6e97ca9b307f0",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.015731098484848483,
+ "audio_sha256": "d4c7006eccb41de4ea68e5bc19c2ded00d3d39df7c0a9f4ba280a80c853ef3c7"
+}

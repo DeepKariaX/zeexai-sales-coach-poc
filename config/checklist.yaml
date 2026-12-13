@@ -1,0 +1,70 @@
+# Configurable sales-visit checklist. Edit freely: ids must be unique snake_case.
+# priority -> weight used by the visit score (high=3, medium=2, low=1).
+# covered_when: what "covered and answered" means; the LLM must cite transcript evidence for it.
+name: Pharma retail visit checklist v1
+priority_weights: {high: 3, medium: 2, low: 1}
+# Generic domain vocabulary passed to the STT engine as recognition hints (Sarvam keyterms, max 50).
+# Add your own product / brand names here; keep it generic to avoid tuning to test audio.
+stt_keyterms: [scheme, stock, stockist, distributor, MRP, PTR, margin, discount, strip, syrup, tablet,
+               capsule, injection, ointment, generic, prescription, replenishment, order, expiry, cough,
+               fever, antibiotic, pharmacy, medical store, company, brand, offer, free goods, credit]
+items:
+  - id: business_performance
+    label: Business performance
+    priority: high
+    covered_when: Rep asks how the store's overall business / sales are going and the retailer gives a substantive answer.
+    example_question: "How has business been this month compared to last month?"
+
+  - id: current_demand
+    label: Current demand
+    priority: high
+    covered_when: Rep asks which products or categories patients/customers are currently asking for, and the retailer names products, categories or trends.
+    example_question: "Which products are patients asking for most these days?"
+
+  - id: stock_availability
+    label: Stock availability
+    priority: high
+    covered_when: Rep checks current stock levels of the company's products (shortages, overstock, expiry) and gets a concrete answer.
+    example_question: "How much stock of our range do you have right now? Anything running low?"
+
+  - id: competitor_activity
+    label: Competitor activity
+    priority: high
+    covered_when: Rep asks which competing brands are selling, gaining share or running offers, and the retailer names at least one competitor or activity.
+    example_question: "Which competing brands are performing better in this category, and why?"
+
+  - id: pricing_concerns
+    label: Pricing concerns
+    priority: medium
+    covered_when: Price, margin, MRP or discount concerns are explored (raised by either side) and the retailer's position is captured.
+    example_question: "Are you facing any pricing or margin issues with our products?"
+
+  - id: product_requirements
+    label: Product requirements
+    priority: medium
+    covered_when: Rep asks what new products, SKUs or pack sizes the retailer needs or is being asked for.
+    example_question: "Is there any product or pack size you need that we are not supplying?"
+
+  - id: promotional_schemes
+    label: Promotional schemes
+    priority: medium
+    covered_when: Rep communicates a current scheme/offer or asks about the retailer's response to schemes, with a clear outcome.
+    example_question: "Have you seen our current scheme? Would it help you stock more?"
+
+  - id: product_movement
+    label: Product movement
+    priority: medium
+    covered_when: Rep asks which of the company's products are moving fast or slow at this store and gets specifics.
+    example_question: "Which of our products are moving fast, and which are slow?"
+
+  - id: objection_handling
+    label: Objections
+    priority: medium
+    covered_when: Rep surfaces the retailer's objections/concerns and responds to them. Not applicable if the retailer raised no objection and nothing suggests one.
+    example_question: "Is anything stopping you from ordering more of our range?"
+
+  - id: order_opportunity
+    label: Order / replenishment opportunity
+    priority: high
+    covered_when: Rep explicitly asks for an order or replenishment (quantities, timing) and gets a commitment or a clear answer.
+    example_question: "Shall we plan a replenishment order today? How many units should I book?"

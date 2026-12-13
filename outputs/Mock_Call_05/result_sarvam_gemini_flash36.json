@@ -1,0 +1,1129 @@
+{
+ "visit_id": "Mock_Call_05",
+ "processed_at": "2026-12-12T21:44:27+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.6-flash",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "flash36",
+  "settings_overrides": "llm.gemini.model=gemini-3.6-flash"
+ },
+ "audio": {
+  "file": "Mock_Call_05.m4a",
+  "duration_s": 115.71,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1877513,
+  "quality": {
+   "mean_volume_db": -27.8,
+   "peak_volume_db": -5.3,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "c06e9147847a062814539c78b0bef8c85fa8a936d56d7a864f2616dec5d11b6a"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.65,
+    "end": 1.95,
+    "text": "Hey hi Satya, how are you?",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.41,
+    "end": 3.99,
+    "text": "Yeah, I am fine and what about you?",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.47,
+    "end": 10.23,
+    "text": "Yeah, I'm doing good. Do you mind if we take two minutes at your nutrition rack?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 10.53,
+    "end": 11.65,
+    "text": "Yeah yeah, you can take.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 12.27,
+    "end": 29.17,
+    "text": "Okay, because I just wanted to check uh if Indira mass dates uh no old batch gets stuck for those Indira mass dates. So, all your jars are the five hundred gram pack size, if I'm right.",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 29.29,
+    "end": 42.23,
+    "text": "Yeah, we only keep the five hundred gram packs for gym boys. Don't buy bigger one here. Only up to five hundred gram packs only those customer buys the things.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 42.23,
+    "end": 54.55,
+    "text": "Okay okay cool cool. Five hundred grams okay. Okay then let's check vanilla five hundred grams first. So can you tell how many jars are left?",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 55.43,
+    "end": 58.93,
+    "text": "Yeah, I think four jars are left of vanilla five hundred gram.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 59.17,
+    "end": 62.47,
+    "text": "Okay okay, and what's the manufacturing date?",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 62.47,
+    "end": 63.43,
+    "text": "On the.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 63.05,
+    "end": 64.01,
+    "text": "On the bottom.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 64.15,
+    "end": 69.33,
+    "text": "I think the manufacturing date is around 82026.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 69.73,
+    "end": 73.95,
+    "text": "Okay, 82026 in the sense August. August. Yeah, yeah, August.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 72.43,
+    "end": 74.43,
+    "text": "August. Yeah yeah, August 2023.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 74.29,
+    "end": 81.21,
+    "text": "Okay, nice, nice. Then it must be fresh, okay. And what about chocolate five hundred grams?",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 81.13,
+    "end": 89.13,
+    "text": "Chocolate five hundred gram has six jars available. So the manufacturing date is around September nine, two zero two six.",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 84.95,
+    "end": 85.39,
+    "text": "So the.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 89.61,
+    "end": 90.15,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 89.77,
+    "end": 95.85,
+    "text": "And four more chocolate jars. I'll take I'll give you order.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 94.73,
+    "end": 97.91,
+    "text": "You want me to add the four more Yeah, yeah, yeah.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 96.67,
+    "end": 105.59,
+    "text": "Yeah yeah yeah yeah. I'm thinking that so you can take the order of four more chocolate jar and moving fast. It's moving fast.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S21"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 98.13,
+    "end": 98.77,
+    "text": "I'm thinking that.",
+    "flags": [],
+    "id": "S22"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 103.09,
+    "end": 103.59,
+    "text": "Moving.",
+    "flags": [],
+    "id": "S23"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 105.93,
+    "end": 106.59,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S24"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 106.51,
+    "end": 106.89,
+    "text": "Yeah.",
+    "flags": [],
+    "id": "S25"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 107.19,
+    "end": 112.03,
+    "text": "Fine then I will add four chocolate five hundred grams. Anything else?",
+    "flags": [],
+    "id": "S26"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 112.05,
+    "end": 113.23,
+    "text": "No no, thank you, thank you.",
+    "flags": [],
+    "id": "S27"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 113.37,
+    "end": 114.35,
+    "text": "Okay, thank you.",
+    "flags": [],
+    "id": "S28"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduced products, checked inventory/stock levels, verified manufacturing dates, and booked an order."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Answered queries regarding stock, pack preferences, and placed an order for additional inventory."
+  }
+ ],
+ "visit_summary": "The sales representative checked the stock and manufacturing dates of Endura Mass 500g jars (Vanilla and Chocolate flavours). The retailer reported 4 jars of Vanilla (Aug 2023 mfg) and 6 jars of Chocolate (Sep 2023 mfg) remaining, noting that Chocolate is moving fast. The retailer placed an order for 4 additional 500g Chocolate jars.",
+ "summary": {
+  "visit_score": 56.5,
+  "totals": {
+   "covered": 5,
+   "incomplete": 0,
+   "missed": 4,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "competitor_activity"
+  ],
+  "items_needing_review": [
+   "product_movement"
+  ],
+  "rep_questions": 6,
+  "talk_share": {
+   "sales_rep": 0.55,
+   "retailer": 0.45
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The sales representative did not ask about overall business performance or general sales at the store.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "covered",
+   "rationale": "The sales representative inquired about pack size preferences, and the retailer explained customer demand trends (gym-goers buy only 500g packs).",
+   "retailer_response": "Retailer explained that gym customers only buy 500g packs and do not purchase bigger ones.",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Only up to five hundred gram packs only those customer buys the things.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 29.29,
+     "end": 42.23,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "The rep thoroughly checked stock counts and expiry/manufacturing dates for Vanilla 500g (4 jars, Aug 2023) and Chocolate 500g (6 jars, Sep 2023).",
+   "retailer_response": "Retailer confirmed 4 jars of Vanilla (Aug 2023) and 6 jars of Chocolate (Sep 2023).",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Yeah, I think four jars are left of vanilla five hundred gram.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 55.43,
+     "end": 58.93,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "Chocolate five hundred gram has six jars available.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 81.13,
+     "end": 89.13,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "The sales representative did not ask about competitor brands or activities.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "missed",
+   "rationale": "Pricing, margins, MRP, and discounts were not discussed during the visit.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "covered",
+   "rationale": "The rep checked pack size requirements (500g vs larger packs), and the retailer confirmed only 500g packs are required.",
+   "retailer_response": "Retailer confirmed only 500g packs are needed as customers don't buy bigger ones.",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "So, all your jars are the five hundred gram pack size, if I'm right.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 12.27,
+     "end": 29.17,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Yeah, we only keep the five hundred gram packs for gym boys.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 29.29,
+     "end": 42.23,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "missed",
+   "rationale": "No schemes or offers were discussed during the conversation.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "covered",
+   "rationale": "Product movement was addressed when checking stock, and the retailer explicitly stated that Chocolate 500g is moving fast.",
+   "retailer_response": "Retailer shared that the Chocolate flavor is moving fast.",
+   "evidence": [
+    {
+     "segment_id": "S21",
+     "quote": "It's moving fast.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 96.67,
+     "end": 105.59,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": true,
+   "review_reason": "only evidence comes from low-confidence segments",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer raised no objections or concerns during the visit.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "The rep confirmed and took an order for 4 jars of Chocolate 500g after the retailer initiated the request.",
+   "retailer_response": "Retailer committed to an order of 4 more chocolate jars.",
+   "evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "And four more chocolate jars. I'll take I'll give you order.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 89.77,
+     "end": 95.85,
+     "segment_flags": [
+      "overlap"
+     ]
+    },
+    {
+     "segment_id": "S26",
+     "quote": "Fine then I will add four chocolate five hundred grams. Anything else?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 107.19,
+     "end": 112.03,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Can I check the nutrition rack to ensure no old stock is stuck?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S03",
+    "quote": "Do you mind if we take two minutes at your nutrition rack?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 4.47,
+    "end": 10.23,
+    "segment_flags": []
+   },
+   "answer": "The retailer agreed.",
+   "answer_evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "Yeah yeah, you can take.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 10.53,
+     "end": 11.65,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "",
+   "verified": true
+  },
+  {
+   "question": "Are all your Endura Mass jars the 500 gram pack size?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S05",
+    "quote": "So, all your jars are the five hundred gram pack size, if I'm right.",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 12.27,
+    "end": 29.17,
+    "segment_flags": []
+   },
+   "answer": "Yes, the retailer only keeps 500 gram packs as gym-goers do not buy larger ones.",
+   "answer_evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Yeah, we only keep the five hundred gram packs for gym boys.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 29.29,
+     "end": 42.23,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "product_requirements",
+   "verified": true
+  },
+  {
+   "question": "How many jars of Vanilla 500 grams are left?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S07",
+    "quote": "So can you tell how many jars are left?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 42.23,
+    "end": 54.55,
+    "segment_flags": []
+   },
+   "answer": "There are 4 jars left.",
+   "answer_evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Yeah, I think four jars are left of vanilla five hundred gram.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 55.43,
+     "end": 58.93,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "What is the manufacturing date for the Vanilla 500 gram jars?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S09",
+    "quote": "Okay okay, and what's the manufacturing date?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 59.17,
+    "end": 62.47,
+    "segment_flags": []
+   },
+   "answer": "The manufacturing date is August 2023.",
+   "answer_evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "August 2023.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 72.43,
+     "end": 74.43,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "What about Chocolate 500 grams?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S15",
+    "quote": "And what about chocolate five hundred grams?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 74.29,
+    "end": 81.21,
+    "segment_flags": []
+   },
+   "answer": "There are 6 jars available with a manufacturing date of September 2023, and the retailer wants to order 4 more.",
+   "answer_evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "Chocolate five hundred gram has six jars available.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 81.13,
+     "end": 89.13,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S19",
+     "quote": "And four more chocolate jars. I'll take I'll give you order.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 89.77,
+     "end": 95.85,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Should I add four Chocolate 500g jars and is there anything else needed?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S26",
+    "quote": "Fine then I will add four chocolate five hundred grams. Anything else?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 107.19,
+    "end": 112.03,
+    "segment_flags": []
+   },
+   "answer": "No further products needed.",
+   "answer_evidence": [
+    {
+     "segment_id": "S27",
+     "quote": "No no, thank you, thank you.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 112.05,
+     "end": 113.23,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Endura Mass",
+   "detail": "Rep checked the rack stock of Endura Mass dates.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "if Indira mass dates uh no old batch gets stuck",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 12.27,
+     "end": 29.17,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Endura Mass Vanilla 500g",
+   "detail": "Rep checked stock of Vanilla 500g jars.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "let's check vanilla five hundred grams first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 42.23,
+     "end": 54.55,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Endura Mass Chocolate 500g",
+   "detail": "Rep checked stock and took an order for Chocolate 500g jars.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "And what about chocolate five hundred grams?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 74.29,
+     "end": 81.21,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Endura Mass Vanilla 500g",
+   "detail": "4 jars of Vanilla 500g are left with manufacturing date August 2023.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "four jars are left of vanilla five hundred gram.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 55.43,
+     "end": 58.93,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "August 2023.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 72.43,
+     "end": 74.43,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Endura Mass Chocolate 500g",
+   "detail": "6 jars of Chocolate 500g are available with manufacturing date September 2023.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "Chocolate five hundred gram has six jars available.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 81.13,
+     "end": 89.13,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Endura Mass Chocolate 500g",
+   "detail": "Retailer noted that Chocolate 500g is moving fast.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S21",
+     "quote": "It's moving fast.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 96.67,
+     "end": 105.59,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Endura Mass 500g",
+   "detail": "Gym-goers prefer 500g packs and do not buy larger packs at this store.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Don't buy bigger one here. Only up to five hundred gram packs only those customer buys",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 29.29,
+     "end": 42.23,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Endura Mass Chocolate 500g",
+   "detail": "Retailer ordered 4 jars of Chocolate 500g and the rep added them to the order.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "And four more chocolate jars. I'll take I'll give you order.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 89.77,
+     "end": 95.85,
+     "segment_flags": [
+      "overlap"
+     ]
+    },
+    {
+     "segment_id": "S26",
+     "quote": "Fine then I will add four chocolate five hundred grams.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 107.19,
+     "end": 112.03,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 24,
+  "evidence_verified": 24,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did a good job auditing the nutrition rack for Endura Mass batch dates and successfully booked an order for 4 jars of Chocolate 500g. To improve future visits, explore broader business performance and competitor presence, especially given the high footfall of gym customers in this outlet.",
+  "strengths": [
+   {
+    "text": "Thoroughly audited stock levels and verified batch manufacturing dates to ensure freshness.",
+    "evidence": [
+     {
+      "segment_id": "S05",
+      "quote": "Okay, because I just wanted to check uh if Indira mass dates uh no old batch gets stuck for those Indira mass dates.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 12.27,
+      "end": 29.17,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S09",
+      "quote": "Okay okay, and what's the manufacturing date?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 59.17,
+      "end": 62.47,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Promptly captured the replenishment order when the retailer indicated fast movement for Chocolate 500g.",
+    "evidence": [
+     {
+      "segment_id": "S21",
+      "quote": "Yeah yeah yeah yeah. I'm thinking that so you can take the order of four more chocolate jar and moving fast. It's moving fast.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 96.67,
+      "end": 105.59,
+      "segment_flags": [
+       "overlap"
+      ]
+     },
+     {
+      "segment_id": "S26",
+      "quote": "Fine then I will add four chocolate five hundred grams. Anything else?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 107.19,
+      "end": 112.03,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "You did not ask about overall store sales or general category growth.",
+    "recommendation": "Inquire about overall nutrition category sales to understand if overall footfall is increasing.",
+    "suggested_question": "Satya, overall nutrition category me business kaisa chal raha hai is month?",
+    "suggested_question_en": "Satya, how has overall business in the nutrition category been performing this month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "The retailer mentioned gym customers frequent the store, but you did not ask which competitor weight-gainer brands they buy.",
+    "recommendation": "Ask about competitor brands stocked for gym-goers to assess market share on their nutrition rack.",
+    "suggested_question": "Gym boys Endura Mass ke ilawa aur kaunse competing weight gainer brands zyada maangte hain?",
+    "suggested_question_en": "Besides Endura Mass, which competing weight gainer brands are gym customers asking for most?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S06",
+      "quote": "Yeah, we only keep the five hundred gram packs for gym boys.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 29.29,
+      "end": 42.23,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "pricing_concerns",
+    "priority": "medium",
+    "observation": "Pricing and margins were not discussed during the conversation.",
+    "recommendation": "Check if the retailer or gym customers have any feedback regarding the pricing or margins on Endura Mass 500g jars.",
+    "suggested_question": "Endura Mass 500g ki pricing ya margins ko lekar customer ya aapka koi feedback hai?",
+    "suggested_question_en": "Do you or your customers have any feedback regarding the pricing or margins of Endura Mass 500g?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "promotional_schemes",
+    "priority": "medium",
+    "observation": "No promotional offers or bulk schemes were introduced while closing the order.",
+    "recommendation": "Introduce current scheme discounts to encourage larger replenishment orders, especially on fast-moving variants like Chocolate 500g.",
+    "suggested_question": "Chocolate 500g fast move ho raha hai, toh kya main aapko 12 jars par running scheme offer apply karke book kar doon?",
+    "suggested_question_en": "Since Chocolate 500g is moving fast, should I apply our current scheme offer and book 12 jars for you?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S21",
+      "quote": "I'm thinking that so you can take the order of four more chocolate jar and moving fast. It's moving fast.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 96.67,
+      "end": 105.59,
+      "segment_flags": [
+       "overlap"
+      ]
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "competitor_activity",
+   "business_performance",
+   "promotional_schemes"
+  ],
+  "grounding": {
+   "recommendations": 4,
+   "recommendations_evidence_backed": 2,
+   "recommendations_needing_review": 0,
+   "evidence_total": 2,
+   "evidence_verified": 2
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.16,
+   "preprocess": 0.3,
+   "speech_to_text": 6.78,
+   "analysis": 14.08,
+   "evidence_verification": 0.01,
+   "coaching": 7.6
+  },
+  "audio_to_transcript_s": 7.08,
+  "end_to_end_s": 28.98,
+  "rtf_end_to_end": 0.25,
+  "rtf_stt": 0.059,
+  "llm_usage": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 2078,
+    "output_tokens": 3374,
+    "cost_usd": 0.014211,
+    "latency_s": 14.08
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 3066,
+    "output_tokens": 1090,
+    "cost_usd": 0.006387,
+    "latency_s": 7.6
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.01293,
+   "llm": 0.0206,
+   "total": 0.03353,
+   "per_audio_minute": 0.01739
+  }
+ }
+}

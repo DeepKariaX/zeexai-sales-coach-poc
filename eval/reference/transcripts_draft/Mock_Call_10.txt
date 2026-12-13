@@ -1,0 +1,28 @@
+# Reference transcript DRAFT for Mock_Call_10, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_10.txt
+SPK_0: Hello sir, good morning.
+SPK_1: Yeah, good morning, good morning.
+SPK_0: So how was the week? Hope it started well.
+SPK_1: Yeah, I'm earning chill.
+SPK_0: Okay, nice, nice. So, I wanted to know if VC Cooler is running fine for beverages?
+SPK_1: Viscous. Yes, it is running chill.
+SPK_0: Okay okay. So great. I think that is fine. Then let me check for ORSL first. So how much stock is available right now for ORSL?
+SPK_1: ORSL stock is around 45 pegs right now.
+SPK_0: Okay okay. And what was your net PTR with GST?
+SPK_1: My net BTR GST is thirty five rupees or thirty five rupees.
+SPK_0: 35 rupees okay okay.
+SPK_1: Yeah yeah.
+SPK_0: Okay noted. And what about Parasil 650 and Omni gel 30 gram?
+SPK_1: Parasil 650 is having 30 strips left.
+SPK_0: Yeah.
+SPK_1: And Omnigel 30 gram has 10 tubes.
+SPK_0: S T N tubes okay.
+SPK_0: So, let's add one box of Omni Gel thirty grams today because there is a ten plus one scheme on it. Also, lastly, which thermometer brands are you actively selling right now?
+SPK_1: Mainly doctor Morphine and Acusure.
+SPK_0: Okay, Doctor Morfin and Accuser, that's perfect.
+SPK_1: That's more.
+SPK_0: Okay then I've added Omni Gel order with the scheme. That's good and do you need anything else?
+SPK_1: No no no no, fine.
+SPK_0: Okay, thank you. Have a great day.
+SPK_1: Okay, thank you.

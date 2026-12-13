@@ -1,0 +1,1091 @@
+{
+ "visit_id": "Mock_Call_01",
+ "processed_at": "2026-12-12T21:42:38+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.6-flash",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "flash36",
+  "settings_overrides": "llm.gemini.model=gemini-3.6-flash"
+ },
+ "audio": {
+  "file": "Mock_Call_01.m4a",
+  "duration_s": 83.09,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1349478,
+  "quality": {
+   "mean_volume_db": -26.4,
+   "peak_volume_db": -4.3,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "a1d07182a471cf7499b4baabc50ab35f89267c906a9f76f47387064628a36fa6"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.79,
+    "end": 2.17,
+    "text": "Hey hi Satya, good morning.",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.37,
+    "end": 4.21,
+    "text": "Hi Rajdeep, good morning. How are you?",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.53,
+    "end": 5.77,
+    "text": "Hey, I'm doing good. How are you?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 5.77,
+    "end": 6.49,
+    "text": "I am fine.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 6.77,
+    "end": 22.29,
+    "text": "Okay. So today I have very tight schedule. I have to go to thirty stores. And let's quickly do a checkup. So how much Paracetamol six fifty and Paracetamol five hundred is there in stock right now?",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 17.15,
+    "end": 17.49,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 22.01,
+    "end": 31.67,
+    "text": "Yeah, I think Paracetamol six fifty I having eighteen strips left. And coming to Paracetamol five hundred, I think twenty five strips is left.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.43,
+    "end": 23.99,
+    "text": "Yeah, I think uh Paras.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 24.43,
+    "end": 34.91,
+    "text": "safety I have having eighteen strips left and coming to Paracetamol five hundred I think twenty five strips is left. Okay, eighteen and twenty five is it? Okay.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 32.31,
+    "end": 32.63,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 34.31,
+    "end": 34.79,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 35.23,
+    "end": 41.03,
+    "text": "And what about this Omni spray? How many bottles of fifty five ml are there? Omni spray.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 36.45,
+    "end": 46.09,
+    "text": "Omni spray, how many bottles of 55 ml are there? Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 41.49,
+    "end": 42.25,
+    "text": "50 ml.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 44.87,
+    "end": 48.85,
+    "text": "Four bottles are left. Okay, 35 ml four bottle then better.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 46.61,
+    "end": 53.67,
+    "text": "Okay, thirty five ml four bottles. Then better send me ten more for fifty ml and.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 49.93,
+    "end": 50.33,
+    "text": "10.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 50.71,
+    "end": 53.51,
+    "text": "of 50 ml and.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 54.27,
+    "end": 56.13,
+    "text": "Moving to the pen strip.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 54.61,
+    "end": 56.65,
+    "text": "Moving to the pen spray.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 56.53,
+    "end": 56.93,
+    "text": "Hmm.",
+    "flags": [],
+    "id": "S21"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 56.87,
+    "end": 58.91,
+    "text": "I also need fastly in this week.",
+    "flags": [],
+    "id": "S22"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 59.49,
+    "end": 69.95,
+    "text": "Okay, okay. Okay, then I will add ten bottles of fifty five ml. uh So roughly how many pieces will you sell in a month?",
+    "flags": [],
+    "id": "S23"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 69.95,
+    "end": 75.07,
+    "text": "I think around one hundred twenty pieces a month I'll be selling.",
+    "flags": [],
+    "id": "S24"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 72.37,
+    "end": 72.85,
+    "text": "Oh.",
+    "flags": [],
+    "id": "S25"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 75.89,
+    "end": 83.19,
+    "text": "Okay then I'll order that in the app and thank you Satya, thank you. Thank you Rajat, thank you.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S26"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 78.01,
+    "end": 80.89,
+    "text": "And thank you Satya. Thank you.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S27"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 80.99,
+    "end": 82.15,
+    "text": "Haan thank you Raj thank you.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S28"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces himself as Rajdeep, asks about stock levels for Paracetamol and Omni spray, and places orders."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Addresses the rep as Rajdeep, shares current stock counts, and requests new replenishment."
+  }
+ ],
+ "visit_summary": "The sales representative (Rajdeep) conducted a quick stock check with the retailer (Satya). Stock levels for Paracetamol 650, Paracetamol 500, and Omni spray (55 ml and 35 ml) were recorded. The retailer requested an order of 10 additional 55 ml bottles of Omni spray, mentioning sales of around 120 pieces per month. The sales rep promised to place the order via the mobile app.",
+ "summary": {
+  "visit_score": 34.8,
+  "totals": {
+   "covered": 3,
+   "incomplete": 0,
+   "missed": 6,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 3,
+  "talk_share": {
+   "sales_rep": 0.6,
+   "retailer": 0.4
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The sales representative did not ask about overall business or sales performance.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "missed",
+   "rationale": "The rep did not ask about broad patient demand or product category trends.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "The sales rep checked stock for Paracetamol 650, Paracetamol 500, and Omni spray, receiving exact remaining quantities.",
+   "retailer_response": "18 strips of Paracetamol 650, 25 strips of Paracetamol 500, 6 bottles of Omni spray 55ml, and 4 bottles of Omni spray 35ml.",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "how much Paracetamol six fifty and Paracetamol five hundred is there in stock right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.77,
+     "end": 22.29,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S07",
+     "quote": "Paracetamol six fifty I having eighteen strips left. And coming to Paracetamol five hundred, I think twenty five strips is left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    },
+    {
+     "segment_id": "S13",
+     "quote": "Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.45,
+     "end": 46.09,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "No discussion took place regarding competitor products or market activity.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "missed",
+   "rationale": "Pricing, margins, MRP, and discounts were not mentioned.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "The sales rep did not ask what new products, SKUs, or pack sizes are needed.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "missed",
+   "rationale": "No promotional schemes or offers were mentioned during the conversation.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "covered",
+   "rationale": "The rep asked about the monthly movement of the product, and the retailer gave a specific estimate of around 120 pieces a month.",
+   "retailer_response": "Sells around 120 pieces per month.",
+   "evidence": [
+    {
+     "segment_id": "S23",
+     "quote": "uh So roughly how many pieces will you sell in a month?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 59.49,
+     "end": 69.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S24",
+     "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 69.95,
+     "end": 75.07,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer did not raise any objections or concerns during the visit.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "The retailer requested an order of 10 bottles of 55 ml Omni spray, and the sales rep confirmed ordering it via the app.",
+   "retailer_response": "Requested 10 bottles of 55 ml Omni spray.",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "Then better send me ten more for fifty ml and.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 46.61,
+     "end": 53.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    },
+    {
+     "segment_id": "S23",
+     "quote": "I will add ten bottles of fifty five ml.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 59.49,
+     "end": 69.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S26",
+     "quote": "I'll order that in the app",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 75.89,
+     "end": 83.19,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How much Paracetamol 650 and Paracetamol 500 is in stock right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S05",
+    "quote": "how much Paracetamol six fifty and Paracetamol five hundred is there in stock right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 6.77,
+    "end": 22.29,
+    "segment_flags": []
+   },
+   "answer": "18 strips of Paracetamol 650 and 25 strips of Paracetamol 500 left.",
+   "answer_evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Paracetamol six fifty I having eighteen strips left. And coming to Paracetamol five hundred, I think twenty five strips is left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "How many bottles of 55 ml Omni spray are in stock?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S12",
+    "quote": "How many bottles of fifty five ml are there? Omni spray.",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 35.23,
+    "end": 41.03,
+    "segment_flags": [
+     "overlap"
+    ]
+   },
+   "answer": "6 bottles of 55 ml and 4 bottles of 35 ml.",
+   "answer_evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.45,
+     "end": 46.09,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Roughly how many pieces will you sell in a month?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S23",
+    "quote": "uh So roughly how many pieces will you sell in a month?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 59.49,
+    "end": 69.95,
+    "segment_flags": []
+   },
+   "answer": "Around 120 pieces a month.",
+   "answer_evidence": [
+    {
+     "segment_id": "S24",
+     "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 69.95,
+     "end": 75.07,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "product_movement",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Paracetamol 650",
+   "detail": "Paracetamol 650 was discussed during stock check.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "Paracetamol six fifty",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.77,
+     "end": 22.29,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Paracetamol 500",
+   "detail": "Paracetamol 500 was discussed during stock check.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "Paracetamol five hundred",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.77,
+     "end": 22.29,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Omni spray",
+   "detail": "Omni spray (55 ml and 35 ml) was discussed.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "Omni spray.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 35.23,
+     "end": 41.03,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Paracetamol 650",
+   "detail": " Retailer has 18 strips left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Paracetamol six fifty I having eighteen strips left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Paracetamol 500",
+   "detail": "Retailer has 25 strips left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Paracetamol five hundred, I think twenty five strips is left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Omni spray",
+   "detail": "Retailer has 6 bottles of 55 ml and 4 bottles of 35 ml left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.45,
+     "end": 46.09,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Omni spray",
+   "detail": "Retailer sells around 120 pieces a month.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S24",
+     "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 69.95,
+     "end": 75.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Omni spray",
+   "detail": "Rep committed to ordering 10 bottles of 55 ml Omni spray in the app.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S23",
+     "quote": "I will add ten bottles of fifty five ml.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 59.49,
+     "end": 69.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S26",
+     "quote": "I'll order that in the app",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 75.89,
+     "end": 83.19,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 20,
+  "evidence_verified": 20,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You conducted a quick and efficient stock check for key products like Paracetamol and Omni spray, securing a replenishment order for 10 bottles of Omni spray. However, rushing through the visit due to a tight schedule led to missed opportunities in exploring broader market demand, competitor activity, and promotional schemes. Taking a few extra moments to inquire about market trends and competitors will help drive higher order volumes.",
+  "strengths": [
+   {
+    "text": "Effectively conducted an audit of current stock across multiple SKUs.",
+    "evidence": [
+     {
+      "segment_id": "S05",
+      "quote": "So how much Paracetamol six fifty and Paracetamol five hundred is there in stock right now?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 6.77,
+      "end": 22.29,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S12",
+      "quote": "And what about this Omni spray? How many bottles of fifty five ml are there?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 35.23,
+      "end": 41.03,
+      "segment_flags": [
+       "overlap"
+      ]
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Successfully captured product movement data and secured a replenishment order.",
+    "evidence": [
+     {
+      "segment_id": "S23",
+      "quote": "Okay, okay. Okay, then I will add ten bottles of fifty five ml. uh So roughly how many pieces will you sell in a month?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 59.49,
+      "end": 69.95,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S26",
+      "quote": "Okay then I'll order that in the app",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 75.89,
+      "end": 83.19,
+      "segment_flags": [
+       "overlap",
+       "possible_duplicate"
+      ]
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "Did not ask about competing pain relief sprays or tablets, despite discussing high movement in the pain relief category.",
+    "recommendation": "Inquire about competitor brand performance and patient preferences in the pain relief segment to identify market share growth opportunities.",
+    "suggested_question": "Satya, since pain sprays sell around 120 pieces a month here, which other pain relief spray brands are moving fast compared to Omni spray?",
+    "suggested_question_en": "Satya, since pain sprays sell around 120 pieces a month here, which other pain relief spray brands are moving fast compared to Omni spray?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S24",
+      "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 69.95,
+      "end": 75.07,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "Missed asking about overall patient footfall or general category demand trends.",
+    "recommendation": "Ask broad questions about current patient footfall and seasonal demand patterns to anticipate stock needs better.",
+    "suggested_question": "Apart from pain relief sprays, what kind of products or categories are seeing increased demand from patients this week?",
+    "suggested_question_en": "Apart from pain relief sprays, what kind of products or categories are seeing increased demand from patients this week?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "Did not check overall store sales performance or business trends.",
+    "recommendation": "Ask the retailer how overall store sales are performing this month to build rapport and gauge business health.",
+    "suggested_question": "How has store sales and patient footfall been this month compared to last month?",
+    "suggested_question_en": "How has store sales and patient footfall been this month compared to last month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "promotional_schemes",
+    "priority": "medium",
+    "observation": "Did not introduce schemes or discounts when taking the order for Omni spray.",
+    "recommendation": "Pitch bulk purchase schemes or trade offers to incentivise larger order quantities when replenishing fast-moving stock.",
+    "suggested_question": "Since you move 120 pieces of pain spray monthly, if I offer you our bulk scheme on Omni spray 55ml today, would you like to stock a larger quantity?",
+    "suggested_question_en": "Since you move 120 pieces of pain spray monthly, if I offer you our bulk scheme on Omni spray 55ml today, would you like to stock a larger quantity?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S16",
+      "quote": "Then better send me ten more for fifty ml and.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 46.61,
+      "end": 53.67,
+      "segment_flags": [
+       "overlap"
+      ]
+     },
+     {
+      "segment_id": "S24",
+      "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 69.95,
+      "end": 75.07,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "pricing_concerns",
+    "priority": "medium",
+    "observation": "Did not discuss retailer margins or customer price feedback for key products.",
+    "recommendation": "Check if the retailer or consumers have any pricing concerns on Paracetamol or Omni spray.",
+    "suggested_question": "Are you or your customers facing any margin or pricing issues with Omni spray or Paracetamol?",
+    "suggested_question_en": "Are you or your customers facing any margin or pricing issues with Omni spray or Paracetamol?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "Did not check if additional pack sizes or new SKUs are needed.",
+    "recommendation": "Ask if the retailer requires any other pack sizes or unstocked SKUs to meet patient requirements.",
+    "suggested_question": "Besides 35ml and 55ml Omni spray, is there any other pack size or variant that customers are asking for?",
+    "suggested_question_en": "Besides 35ml and 55ml Omni spray, is there any other pack size or variant that customers are asking for?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S13",
+      "quote": "Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 36.45,
+      "end": 46.09,
+      "segment_flags": [
+       "overlap"
+      ]
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "competitor_activity",
+   "current_demand",
+   "promotional_schemes"
+  ],
+  "grounding": {
+   "recommendations": 6,
+   "recommendations_evidence_backed": 3,
+   "recommendations_needing_review": 0,
+   "evidence_total": 4,
+   "evidence_verified": 4
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.07,
+   "quality_check": 0.24,
+   "preprocess": 0.39,
+   "speech_to_text": 7.51,
+   "analysis": 14.4,
+   "evidence_verification": 0.02,
+   "coaching": 8.17
+  },
+  "audio_to_transcript_s": 7.8999999999999995,
+  "end_to_end_s": 30.81,
+  "rtf_end_to_end": 0.371,
+  "rtf_stt": 0.09,
+  "llm_usage": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 2123,
+    "output_tokens": 2790,
+    "cost_usd": 0.01205475,
+    "latency_s": 13.93
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 2992,
+    "output_tokens": 1498,
+    "cost_usd": 0.0078615,
+    "latency_s": 8.17
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.00928,
+   "llm": 0.01992,
+   "total": 0.0292,
+   "per_audio_minute": 0.02109
+  }
+ }
+}

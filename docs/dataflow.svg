@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334"/></marker>
+    <style>
+      .box{fill:#f4f7fb;stroke:#1f3a68;stroke-width:1.4;rx:8}
+      .llm{fill:#eef6ee;stroke:#2e6b34}
+      .det{fill:#fff6e8;stroke:#a25f00}
+      .store{fill:#f3eefa;stroke:#5b3c88}
+      .t{font-weight:600;fill:#14213d}
+      .s{fill:#444;font-size:11.5px}
+      .lane{font-size:12px;fill:#777;font-weight:600;letter-spacing:.5px}
+      line,path.c{stroke:#334;stroke-width:1.4;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+
+  <text x="20" y="24" class="lane">STAGE 1 · AUDIO &amp; SPEECH</text>
+  <rect class="box" x="20" y="36" width="170" height="78"/><text x="34" y="60" class="t">Recording</text>
+  <text x="34" y="80" class="s">.m4a / .wav / .mp3 …</text><text x="34" y="97" class="s">upload or CLI batch</text>
+
+  <rect class="box det" x="220" y="36" width="210" height="78"/><text x="234" y="60" class="t">Validate + quality check</text>
+  <text x="234" y="80" class="s">ffprobe: codec, duration, size</text><text x="234" y="97" class="s">silence / volume / clipping flags</text>
+
+  <rect class="box det" x="460" y="36" width="200" height="78"/><text x="474" y="60" class="t">Preprocess</text>
+  <text x="474" y="80" class="s">16 kHz mono PCM, high-pass,</text><text x="474" y="97" class="s">speech loudness normalise</text>
+
+  <rect class="box" x="690" y="36" width="290" height="78"/><text x="704" y="60" class="t">Speech-to-text + diarization</text>
+  <text x="704" y="80" class="s">Sarvam saaras:v4 batch, codemix, auto-LID,</text><text x="704" y="97" class="s">keyterms · alt engine: Gemini audio</text>
+
+  <line x1="190" y1="75" x2="218" y2="75"/><line x1="430" y1="75" x2="458" y2="75"/><line x1="660" y1="75" x2="688" y2="75"/>
+
+  <rect class="box det" x="690" y="140" width="290" height="62"/><text x="704" y="164" class="t">Segment normaliser</text>
+  <text x="704" y="184" class="s">S01…Sn · speaker · start/end · low-confidence flags</text>
+  <line x1="835" y1="114" x2="835" y2="138"/>
+
+  <text x="20" y="236" class="lane">STAGES 2–5</text>
+  <rect class="box llm" x="20" y="248" width="300" height="104"/><text x="34" y="272" class="t">LLM call 1: analysis (structured)</text>
+  <text x="34" y="292" class="s">speaker roles · Q&amp;A pairs · facts (products,</text><text x="34" y="309" class="s">competitors, stock, price, schemes, objections,</text>
+  <text x="34" y="326" class="s">commitments, follow-ups) · checklist status</text><text x="34" y="343" class="s">every claim = segment id + verbatim quote</text>
+
+  <rect class="box det" x="350" y="248" width="300" height="104"/><text x="364" y="272" class="t">Evidence verifier + scorer (code)</text>
+  <text x="364" y="292" class="s">fuzzy-match each quote to the transcript,</text><text x="364" y="309" class="s">re-anchor ids · downgrade untraceable status</text>
+  <text x="364" y="326" class="s">needs_review flags · weighted visit score,</text><text x="364" y="343" class="s">totals, high-priority gaps, talk share</text>
+
+  <rect class="box llm" x="680" y="248" width="300" height="104"/><text x="694" y="272" class="t">LLM call 2: coaching (structured)</text>
+  <text x="694" y="292" class="s">one action per verified gap, tied to what</text><text x="694" y="309" class="s">the retailer said · suggested question in the</text>
+  <text x="694" y="326" class="s">conversation's language · basis: evidence /</text><text x="694" y="343" class="s">omission / inference → verified again</text>
+
+  <path class="c" d="M835,202 L835,222 L170,222 L170,246"/>
+  <line x1="320" y1="300" x2="348" y2="300"/><line x1="650" y1="300" x2="678" y2="300"/>
+
+  <text x="20" y="386" class="lane">OUTPUT</text>
+  <rect class="box" x="350" y="398" width="300" height="70"/><text x="364" y="422" class="t">Structured visit report (JSON)</text>
+  <text x="364" y="442" class="s">transcript · intelligence · checklist · score</text><text x="364" y="458" class="s">coaching · grounding stats · timings · cost</text>
+  <path class="c" d="M830,352 L830,433 L652,433"/>
+  <rect class="box" x="20" y="398" width="300" height="70"/><text x="34" y="422" class="t">Streamlit UI · CLI · eval harness</text>
+  <text x="34" y="442" class="s">demo, batch runs, WER/CER, P/R/F1,</text><text x="34" y="458" class="s">latency percentiles, RTF, cost</text>
+  <line x1="350" y1="433" x2="322" y2="433"/>
+
+  <text x="20" y="500" class="lane">STAGE 6 · CLOSED LOOP</text>
+  <rect class="box store" x="350" y="490" width="630" height="62"/><text x="364" y="514" class="t">Follow-up store (SQLite → Postgres in production)</text>
+  <text x="364" y="534" class="s">recommendations per rep → checked in next visit (implemented / partial / not / unknown) → repeated gaps, adoption, alerts</text>
+  <line x1="500" y1="468" x2="500" y2="488"/>
+</svg>

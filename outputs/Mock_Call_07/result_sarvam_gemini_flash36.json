@@ -1,0 +1,1022 @@
+{
+ "visit_id": "Mock_Call_07",
+ "processed_at": "2026-12-12T21:45:30+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.6-flash",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "flash36",
+  "settings_overrides": "llm.gemini.model=gemini-3.6-flash"
+ },
+ "audio": {
+  "file": "Mock_Call_07.m4a",
+  "duration_s": 116.89,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1896598,
+  "quality": {
+   "mean_volume_db": -27.9,
+   "peak_volume_db": -5.6,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "2d8e058021113d5bb24c1b4a16aa12acaf68462f70d64b3470155049768615a3"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.99,
+    "end": 2.19,
+    "text": "Hey hi sir, good afternoon.",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.55,
+    "end": 4.23,
+    "text": "Yeah, hi, how are you?",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.51,
+    "end": 5.55,
+    "text": "I'm doing at Havana.",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 5.71,
+    "end": 6.17,
+    "text": "Fine.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 6.97,
+    "end": 9.47,
+    "text": "Yeah, it is crazy heat outside today na.",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 10.57,
+    "end": 11.43,
+    "text": "Yeah man.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 11.77,
+    "end": 12.29,
+    "text": "Hmm.",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 13.37,
+    "end": 18.23,
+    "text": "Also, it's nice to see that you got a VC cooler for beverages.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 19.23,
+    "end": 22.55,
+    "text": "Yeah, Visicooler is a lifesaver in this heat.",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.55,
+    "end": 23.13,
+    "text": "Hmm.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 23.27,
+    "end": 26.67,
+    "text": "So cold drinks fly off to the rack.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 27.29,
+    "end": 45.39,
+    "text": "Nice, nice, totally. Then let's check your Oera ORSL and Rebence stock. So, how many packs left and what net PTR with GST did you get billed at last time?",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 45.59,
+    "end": 51.33,
+    "text": "Hey, hold on, hold on. Let me flip my bill book of ORSL.",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 51.63,
+    "end": 51.79,
+    "text": "Yes.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 51.71,
+    "end": 59.09,
+    "text": "I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise.",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 60.01,
+    "end": 68.43,
+    "text": "Okay. Thirty pack set thirty four point five zero net PTR. Okay. And what about Rebalance?",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 68.93,
+    "end": 75.69,
+    "text": "I think Reblance stock is twenty packs and the net BTR with GST was twenty rupees.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 76.55,
+    "end": 78.69,
+    "text": "Okay, 20 or 28?",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 79.05,
+    "end": 81.89,
+    "text": "I think 28.",
+    "flags": [],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 82.27,
+    "end": 102.07,
+    "text": "Okay awesome awesome. Actually we have got a summer scheme on ORSL right now. uh which is which is order two cases. If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.",
+    "flags": [],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 102.99,
+    "end": 104.77,
+    "text": "Would you like to lock it in?",
+    "flags": [],
+    "id": "S21"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 105.17,
+    "end": 108.05,
+    "text": "Is it you are giving that offer?",
+    "flags": [],
+    "id": "S22"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 108.37,
+    "end": 109.79,
+    "text": "Yes, yes. Oh, wow!",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S23"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 109.03,
+    "end": 113.05,
+    "text": "Oh wow, good good. Okay, then you can send me two strip with schemes.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S24"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 113.23,
+    "end": 114.85,
+    "text": "Sure sure sir. Thank you.",
+    "flags": [],
+    "id": "S25"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 114.85,
+    "end": 115.75,
+    "text": "Thank you, thank you.",
+    "flags": [],
+    "id": "S26"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Greets the retailer, checks stock levels, asks about pricing/PTR, pitches summer schemes, and asks for orders."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Answers questions regarding store stock, past bill PTRs, and agrees to place an order."
+  }
+ ],
+ "visit_summary": "The sales representative visited the retailer to review stock levels and pricing for ORSL and Reblance. The representative presented a summer scheme for ORSL offering 2 free packs with an order of 2 cases, along with a branding strip for the cooler. The retailer accepted the offer and placed an order.",
+ "summary": {
+  "visit_score": 43.5,
+  "totals": {
+   "covered": 4,
+   "incomplete": 0,
+   "missed": 5,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 3,
+  "talk_share": {
+   "sales_rep": 0.61,
+   "retailer": 0.39
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The representative did not ask about the retailer's overall business or sales performance.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "missed",
+   "rationale": "The representative did not ask about patient or customer demand trends or requested categories.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "The representative checked stock levels of ORSL and Reblance and received concrete figures (30 packs of ORSL and 28 packs of Reblance).",
+   "retailer_response": "Retailer confirmed having 30 packs of ORSL and 28 packs of Reblance.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "I have thirty piece packs left",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 51.71,
+     "end": 59.09,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S19",
+     "quote": "I think 28.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 79.05,
+     "end": 81.89,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "The representative did not ask about competitor brands, shares, or promotional activities.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "covered",
+   "rationale": "The representative inquired about previous net PTR billed prices with GST for both products and captured the exact figures.",
+   "retailer_response": "Retailer confirmed last PTR was 34.50 rupees for ORSL and 20 rupees for Reblance.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "the last bill net PTR with GST was thirty four rupees and fifty paise.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 51.71,
+     "end": 59.09,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S17",
+     "quote": "net BTR with GST was twenty rupees.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.93,
+     "end": 75.69,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "The representative did not ask the retailer about any requirement for new products, SKUs, or pack sizes.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "The representative explained the summer scheme for ORSL (order 2 cases, get 2 packs free plus a branding strip) and got the retailer to accept.",
+   "retailer_response": "Retailer agreed and placed an order under the scheme.",
+   "evidence": [
+    {
+     "segment_id": "S20",
+     "quote": "If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 82.27,
+     "end": 102.07,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S24",
+     "quote": "Okay, then you can send me two strip with schemes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 109.03,
+     "end": 113.05,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "missed",
+   "rationale": "The representative did not ask which of the company's products are moving fast or slow at the store.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer did not raise any objections during the conversation.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "The representative explicitly asked to lock in an order for 2 cases of ORSL under the scheme, and the retailer agreed.",
+   "retailer_response": "Retailer agreed to order 2 cases with the scheme.",
+   "evidence": [
+    {
+     "segment_id": "S21",
+     "quote": "Would you like to lock it in?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 102.99,
+     "end": 104.77,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S24",
+     "quote": "Okay, then you can send me two strip with schemes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 109.03,
+     "end": 113.05,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How many packs are left and what was the net PTR with GST billed last time?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S12",
+    "quote": "how many packs left and what net PTR with GST did you get billed at last time?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 27.29,
+    "end": 45.39,
+    "segment_flags": []
+   },
+   "answer": "The retailer has 30 packs of ORSL left billed at 34.50 rupees net PTR, and 28 packs of Reblance left billed at 20 rupees net PTR.",
+   "answer_evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 51.71,
+     "end": 59.09,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S17",
+     "quote": "I think Reblance stock is twenty packs and the net BTR with GST was twenty rupees.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.93,
+     "end": 75.69,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S19",
+     "quote": "I think 28.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 79.05,
+     "end": 81.89,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Did the retailer mean 20 or 28 packs of Reblance?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S18",
+    "quote": "Okay, 20 or 28?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 76.55,
+    "end": 78.69,
+    "segment_flags": []
+   },
+   "answer": "The retailer clarified that it is 28 packs.",
+   "answer_evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "I think 28.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 79.05,
+     "end": 81.89,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Would the retailer like to lock in the ORSL summer scheme order?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S21",
+    "quote": "Would you like to lock it in?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 102.99,
+    "end": 104.77,
+    "segment_flags": []
+   },
+   "answer": "The retailer agreed and instructed the rep to send two strips/cases with schemes.",
+   "answer_evidence": [
+    {
+     "segment_id": "S24",
+     "quote": "Okay, then you can send me two strip with schemes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 109.03,
+     "end": 113.05,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  },
+  {
+   "question": "Is the sales representative giving that offer directly?",
+   "asked_by": "retailer",
+   "question_evidence": {
+    "segment_id": "S22",
+    "quote": "Is it you are giving that offer?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_1",
+    "start": 105.17,
+    "end": 108.05,
+    "segment_flags": []
+   },
+   "answer": "The sales representative confirmed yes.",
+   "answer_evidence": [
+    {
+     "segment_id": "S23",
+     "quote": "Yes, yes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 108.37,
+     "end": 109.79,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "checklist_item_id": "promotional_schemes",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "ORSL",
+   "detail": "ORSL product mentioned during stock and scheme check.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "check your Oera ORSL and Rebence stock.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 27.29,
+     "end": 45.39,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Reblance",
+   "detail": "Reblance product mentioned during stock check.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "check your Oera ORSL and Rebence stock.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 27.29,
+     "end": 45.39,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "ORSL",
+   "detail": "30 piece packs of ORSL left in stock.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "I have thirty piece packs left",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 51.71,
+     "end": 59.09,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "pricing",
+   "entity": "ORSL",
+   "detail": "Last bill net PTR with GST for ORSL was 34.50 rupees.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "the last bill net PTR with GST was thirty four rupees and fifty paise.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 51.71,
+     "end": 59.09,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Reblance",
+   "detail": "28 packs of Reblance remaining in stock.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "I think 28.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 79.05,
+     "end": 81.89,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "pricing",
+   "entity": "Reblance",
+   "detail": "Net PTR with GST for Reblance was 20 rupees.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "net BTR with GST was twenty rupees.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.93,
+     "end": 75.69,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "ORSL",
+   "detail": "Summer scheme: Order 2 cases, get 2 packs free plus a branding strip on the VC cooler.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S20",
+     "quote": "If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 82.27,
+     "end": 102.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "ORSL",
+   "detail": "Retailer agreed to order 2 cases under the scheme.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S24",
+     "quote": "Okay, then you can send me two strip with schemes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 109.03,
+     "end": 113.05,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 20,
+  "evidence_verified": 20,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did a good job establishing rapport, checking existing stock, and successfully closing an order for ORSL using the summer scheme and VC cooler branding leverage. However, you jumped straight into inventory checks without exploring overall business performance, general hydration/summer demand, or competitor activity. Expanding your inquiry into customer demand trends will help you discover broader sales opportunities.",
+  "strengths": [
+   {
+    "text": "Effective check of stock levels and net PTR pricing for ORSL and Reblance.",
+    "evidence": [
+     {
+      "segment_id": "S12",
+      "quote": "Then let's check your Oera ORSL and Rebence stock. So, how many packs left and what net PTR with GST did you get billed at last time?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 27.29,
+      "end": 45.39,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Successfully pitched the ORSL summer scheme tied to the retailer's VC cooler display to secure an order.",
+    "evidence": [
+     {
+      "segment_id": "S20",
+      "quote": "Actually we have got a summer scheme on ORSL right now. uh which is which is order two cases. If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 82.27,
+      "end": 102.07,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "You did not ask about the retailer's overall store business performance before transitioning into stock checks.",
+    "recommendation": "Begin the conversation with a broader inquiry into how overall store sales and footfall are performing this season.",
+    "suggested_question": "Sir, overall dukaan ki sales kaisi chal rahi hai is garmi ke season me?",
+    "suggested_question_en": "Sir, how is the overall store sales performing this summer season?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "The retailer noted that cold drinks fly off the rack due to heat, but you didn't ask about patient or customer demand for hydration/ORS products.",
+    "recommendation": "Ask about customer demand trends for electrolyte and hydration products during peak heat.",
+    "suggested_question": "Jise aapne bataya ki cold drinks achhi bik rahi hain, waise hi patient ya customer demand ORS aur hydration range me kaisi aa rahi hai?",
+    "suggested_question_en": "Like you mentioned cold drinks are selling fast, how is customer demand for ORS and hydration products during this heat?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S11",
+      "quote": "So cold drinks fly off to the rack.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 23.27,
+      "end": 26.67,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "You missed checking which competing ORS or electrolyte brands are performing well in the store.",
+    "recommendation": "Inquire about competitor brands in the hydration category and their promotional schemes or margins.",
+    "suggested_question": "ORS aur hydration category me aur kaunse brands aapke paas fast move ho rahe hain, aur unke kya schemes chal rahe hain?",
+    "suggested_question_en": "Which other brands in the ORS and hydration category are moving fast for you, and what schemes are they offering?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "You did not ask if the retailer requires any additional SKUs, flavors, or pack sizes.",
+    "recommendation": "Ask if customers are demanding different pack sizes or flavours in ORSL or Reblance.",
+    "suggested_question": "ORSL ya Reblance me koi specific flavor ya pack size ki demand aa rahi hai jo hum refill kar sakein?",
+    "suggested_question_en": "Is there any demand for specific flavors or pack sizes in ORSL or Reblance that we should supply?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "You checked remaining stock quantities (30 ORSL, 28 Reblance) but did not ask about their movement speed.",
+    "recommendation": "Ask how quickly ORSL and Reblance stock moves relative to each other.",
+    "suggested_question": "ORSL aur Reblance me se kaunsa product ziada fast nikal raha hai daily basis par?",
+    "suggested_question_en": "Between ORSL and Reblance, which product is moving faster on a daily basis?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S15",
+      "quote": "I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 51.71,
+      "end": 59.09,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S19",
+      "quote": "I think 28.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 79.05,
+      "end": 81.89,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "current_demand",
+   "competitor_activity",
+   "business_performance",
+   "product_movement"
+  ],
+  "grounding": {
+   "recommendations": 5,
+   "recommendations_evidence_backed": 2,
+   "recommendations_needing_review": 0,
+   "evidence_total": 3,
+   "evidence_verified": 3
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.16,
+   "preprocess": 0.36,
+   "speech_to_text": 6.66,
+   "analysis": 19.19,
+   "evidence_verification": 0.01,
+   "coaching": 8.38
+  },
+  "audio_to_transcript_s": 7.0200000000000005,
+  "end_to_end_s": 34.82,
+  "rtf_end_to_end": 0.298,
+  "rtf_stt": 0.057,
+  "llm_usage": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 1943,
+    "output_tokens": 4178,
+    "cost_usd": 0.01712475,
+    "latency_s": 19.19
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 2818,
+    "output_tokens": 1267,
+    "cost_usd": 0.00686475,
+    "latency_s": 8.38
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.01306,
+   "llm": 0.02399,
+   "total": 0.03705,
+   "per_audio_minute": 0.01902
+  }
+ }
+}

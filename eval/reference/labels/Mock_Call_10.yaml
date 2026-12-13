@@ -1,0 +1,34 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_10
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: '''How was the week'' small talk; ORSL/Paracip/Omnigel stock, ORSL PTR; Omnigel 10+1 scheme with one box; thermometer
+  brands asked.'
+checklist:
+  business_performance: incomplete
+  current_demand: missed
+  stock_availability: covered
+  competitor_activity: covered
+  pricing_concerns: covered
+  product_requirements: missed
+  promotional_schemes: covered
+  product_movement: missed
+  objection_handling: not_applicable
+  order_opportunity: covered
+entities:
+  products:
+  - ORSL
+  - Paracip
+  - Omnigel
+  - Morepen
+  - Accusure
+  competitors:
+  - Morepen
+  - Accusure
+fact_categories:
+- stock_info
+- pricing
+- scheme
+- commitment
+- competitor_mention

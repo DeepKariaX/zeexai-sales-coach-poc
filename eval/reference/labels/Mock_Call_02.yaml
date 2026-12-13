@@ -1,0 +1,27 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_02
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: '''Counter busy?'' small talk only (incomplete business). Omnigel stock, 90-100/month, 10+1 scheme applied, 2 boxes
+  ordered.'
+checklist:
+  business_performance: incomplete
+  current_demand: missed
+  stock_availability: covered
+  competitor_activity: missed
+  pricing_concerns: missed
+  product_requirements: missed
+  promotional_schemes: covered
+  product_movement: covered
+  objection_handling: not_applicable
+  order_opportunity: covered
+entities:
+  products:
+  - Omnigel
+  competitors: []
+fact_categories:
+- stock_info
+- scheme
+- commitment
+- demand_signal

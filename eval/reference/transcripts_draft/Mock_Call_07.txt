@@ -1,0 +1,29 @@
+# Reference transcript DRAFT for Mock_Call_07, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_07.txt
+SPK_0: Hey hi sir, good afternoon.
+SPK_1: Yeah, hi, how are you?
+SPK_0: I'm doing at Havana.
+SPK_1: Fine.
+SPK_0: Yeah, it is crazy heat outside today na.
+SPK_1: Yeah man.
+SPK_0: Hmm.
+SPK_0: Also, it's nice to see that you got a VC cooler for beverages.
+SPK_1: Yeah, Visicooler is a lifesaver in this heat.
+SPK_0: Hmm.
+SPK_1: So cold drinks fly off to the rack.
+SPK_0: Nice, nice, totally. Then let's check your Oera ORSL and Rebence stock. So, how many packs left and what net PTR with GST did you get billed at last time?
+SPK_1: Hey, hold on, hold on. Let me flip my bill book of ORSL.
+SPK_0: Yes.
+SPK_1: I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise.
+SPK_0: Okay. Thirty pack set thirty four point five zero net PTR. Okay. And what about Rebalance?
+SPK_1: I think Reblance stock is twenty packs and the net BTR with GST was twenty rupees.
+SPK_0: Okay, 20 or 28?
+SPK_1: I think 28.
+SPK_0: Okay awesome awesome. Actually we have got a summer scheme on ORSL right now. uh which is which is order two cases. If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.
+SPK_0: Would you like to lock it in?
+SPK_1: Is it you are giving that offer?
+SPK_0: Yes, yes. Oh, wow!
+SPK_1: Oh wow, good good. Okay, then you can send me two strip with schemes.
+SPK_0: Sure sure sir. Thank you.
+SPK_1: Thank you, thank you.

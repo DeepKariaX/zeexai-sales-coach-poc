@@ -1,0 +1,409 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 0.999,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 1.45,
+   "end": 2.57,
+   "text": "Hey Hi Sir how are you?",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.79,
+   "end": 4.67,
+   "text": "Yeah, I am fine. And what about you?",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 5.23,
+   "end": 10.05,
+   "text": "Yeah, I'm doing good. Thank you. Actually, I wanted to check on.",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 11.09,
+   "end": 24.71,
+   "text": "The vanilla and chocolate. Sorry, not vanilla and chocolate. Before we check vanilla and chocolate, I wanted to check about our Endura Mass banana, 500 grams. So how many jars?",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 25.01,
+   "end": 31.19,
+   "text": "And what what is the manufacturing date for that Indiramas banana fan? So you want to check.",
+   "flags": [
+    "overlap",
+    "possible_duplicate"
+   ],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 29.13,
+   "end": 31.63,
+   "text": "Induramas banana fan. So you want to check no?",
+   "flags": [
+    "overlap",
+    "possible_duplicate"
+   ],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 31.99,
+   "end": 32.45,
+   "text": "Yeah.",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 32.29,
+   "end": 38.37,
+   "text": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 37.27,
+   "end": 37.87,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 38.55,
+   "end": 39.09,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 38.85,
+   "end": 43.87,
+   "text": "And the manufacturing date is around July two zero two six.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 44.43,
+   "end": 47.87,
+   "text": "Okay, so three jars of the 500 grams pack.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 47.87,
+   "end": 48.39,
+   "text": "Hmm.",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 48.69,
+   "end": 49.35,
+   "text": "O.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 50.41,
+   "end": 63.53,
+   "text": "Okay. Then let's top up three more banana jars so you don't run dry. Also on your cosmetic side, which hair removal cream is your primary seller right now?",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 64.09,
+   "end": 66.33,
+   "text": "Yeah, for that I have been beat.",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 66.93,
+   "end": 67.21,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 67.21,
+   "end": 68.59,
+   "text": "We hands down.",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 68.13,
+   "end": 68.29,
+   "text": "No.",
+   "flags": [],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 68.93,
+   "end": 72.31,
+   "text": "And almost eight out of ten customer asking for V directly.",
+   "flags": [],
+   "id": "S20"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 72.69,
+   "end": 77.27,
+   "text": "Oh, is it? Okay, okay, got it. Then Veet is your primary brand then?",
+   "flags": [],
+   "id": "S21"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 77.33,
+   "end": 78.69,
+   "text": "Yeah.",
+   "flags": [],
+   "id": "S22"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 78.31,
+   "end": 79.05,
+   "text": "Yeah.",
+   "flags": [],
+   "id": "S23"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 79.79,
+   "end": 80.55,
+   "text": "I think so.",
+   "flags": [],
+   "id": "S24"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 81.13,
+   "end": 90.09,
+   "text": "Okay. Okay then I've added those three banana five hundred gram jars to your bill. Anything else do you want anything? No no.",
+   "flags": [],
+   "id": "S25"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 89.59,
+   "end": 91.33,
+   "text": "No no no, it's okay for me.",
+   "flags": [],
+   "id": "S26"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 91.55,
+   "end": 92.79,
+   "text": "Okay, thank you sir.",
+   "flags": [],
+   "id": "S27"
+  }
+ ],
+ "latency_s": 6.67,
+ "raw": {
+  "request_id": "20261212_cfb97481-8684-44a6-bbc2-cd0a7f878f90",
+  "transcript": "Hey Hi Sir how are you? Yeah, I am fine. And what about you? Yeah, I'm doing good. Thank you. Actually, I wanted to check on. The vanilla and chocolate. Sorry, not vanilla and chocolate. Before we check vanilla and chocolate, I wanted to check about our Endura Mass banana, 500 grams. So how many jars? And what what is the manufacturing date for that Indiramas banana fan? So you want to check. Induramas banana fan. So you want to check no? Yeah. So yeah, I think for one and a five hundred gram I having three jars here in my stock. Okay. Okay. And the manufacturing date is around July two zero two six. Okay, so three jars of the 500 grams pack. Hmm. O. Okay. Then let's top up three more banana jars so you don't run dry. Also on your cosmetic side, which hair removal cream is your primary seller right now? Yeah, for that I have been beat. Okay. We hands down. No. And almost eight out of ten customer asking for V directly. Oh, is it? Okay, okay, got it. Then Veet is your primary brand then? Yeah. Yeah. I think so. Okay. Okay then I've added those three banana five hundred gram jars to your bill. Anything else do you want anything? No no. No no no, it's okay for me. Okay, thank you sir.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hey Hi Sir how are you?",
+     "start_time_seconds": 1.45,
+     "end_time_seconds": 2.57,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I am fine. And what about you?",
+     "start_time_seconds": 2.79,
+     "end_time_seconds": 4.67,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah, I'm doing good. Thank you. Actually, I wanted to check on.",
+     "start_time_seconds": 5.23,
+     "end_time_seconds": 10.05,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "The vanilla and chocolate. Sorry, not vanilla and chocolate. Before we check vanilla and chocolate, I wanted to check about our Endura Mass banana, 500 grams. So how many jars?",
+     "start_time_seconds": 11.09,
+     "end_time_seconds": 24.71,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "And what what is the manufacturing date for that Indiramas banana fan? So you want to check.",
+     "start_time_seconds": 25.01,
+     "end_time_seconds": 31.19,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Induramas banana fan. So you want to check no?",
+     "start_time_seconds": 29.13,
+     "end_time_seconds": 31.63,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah.",
+     "start_time_seconds": 31.99,
+     "end_time_seconds": 32.45,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+     "start_time_seconds": 32.29,
+     "end_time_seconds": 38.37,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 37.27,
+     "end_time_seconds": 37.87,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 38.55,
+     "end_time_seconds": 39.09,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "And the manufacturing date is around July two zero two six.",
+     "start_time_seconds": 38.85,
+     "end_time_seconds": 43.87,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, so three jars of the 500 grams pack.",
+     "start_time_seconds": 44.43,
+     "end_time_seconds": 47.87,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Hmm.",
+     "start_time_seconds": 47.87,
+     "end_time_seconds": 48.39,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "O.",
+     "start_time_seconds": 48.69,
+     "end_time_seconds": 49.35,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay. Then let's top up three more banana jars so you don't run dry. Also on your cosmetic side, which hair removal cream is your primary seller right now?",
+     "start_time_seconds": 50.41,
+     "end_time_seconds": 63.53,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, for that I have been beat.",
+     "start_time_seconds": 64.09,
+     "end_time_seconds": 66.33,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 66.93,
+     "end_time_seconds": 67.21,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "We hands down.",
+     "start_time_seconds": 67.21,
+     "end_time_seconds": 68.59,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "No.",
+     "start_time_seconds": 68.13,
+     "end_time_seconds": 68.29,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "And almost eight out of ten customer asking for V directly.",
+     "start_time_seconds": 68.93,
+     "end_time_seconds": 72.31,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Oh, is it? Okay, okay, got it. Then Veet is your primary brand then?",
+     "start_time_seconds": 72.69,
+     "end_time_seconds": 77.27,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah.",
+     "start_time_seconds": 77.33,
+     "end_time_seconds": 78.69,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah.",
+     "start_time_seconds": 78.31,
+     "end_time_seconds": 79.05,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I think so.",
+     "start_time_seconds": 79.79,
+     "end_time_seconds": 80.55,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. Okay then I've added those three banana five hundred gram jars to your bill. Anything else do you want anything? No no.",
+     "start_time_seconds": 81.13,
+     "end_time_seconds": 90.09,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "No no no, it's okay for me.",
+     "start_time_seconds": 89.59,
+     "end_time_seconds": 91.33,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, thank you sir.",
+     "start_time_seconds": 91.55,
+     "end_time_seconds": 92.79,
+     "speaker_id": "0"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 0.999,
+  "audio_hash": "83e3bca698664867a2dd81cc5afb12e1",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.010620000000000001,
+ "audio_sha256": "dc33806c040f6be23a770ffd4980b712fe6e1d0194fec0ab503780eb81a722b2"
+}

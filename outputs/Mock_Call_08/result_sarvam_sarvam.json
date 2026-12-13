@@ -1,0 +1,1117 @@
+{
+ "visit_id": "Mock_Call_08",
+ "processed_at": "2026-12-12T01:09:23+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "sarvam",
+  "llm_model": "sarvam-105b",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "",
+  "settings_overrides": ""
+ },
+ "audio": {
+  "file": "Mock_Call_08.m4a",
+  "duration_s": 66.94,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1088056,
+  "quality": {
+   "mean_volume_db": -29.0,
+   "peak_volume_db": -7.4,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "a71c67a39154dc7e63e985bba6b1a64553e101134ce0a24861b1895060d7673c"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.73,
+    "end": 1.85,
+    "text": "Hello sir, how are you?",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.31,
+    "end": 3.47,
+    "text": "Yeah, I'm fine.",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.17,
+    "end": 7.41,
+    "text": "So how are the thermometers moving this month?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 7.75,
+    "end": 11.97,
+    "text": "Monthly three brands of hormone brand.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 11.57,
+    "end": 13.05,
+    "text": "Okay, Umron and then.",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 13.29,
+    "end": 14.43,
+    "text": "Doctor Mofin.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 14.57,
+    "end": 15.11,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 15.11,
+    "end": 16.11,
+    "text": "and X.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 16.45,
+    "end": 21.61,
+    "text": "Okay okay. But which major brands are you stocking right now?",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 22.23,
+    "end": 26.67,
+    "text": "I am talking about Amran Digital which the people trust mostly.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 27.19,
+    "end": 34.71,
+    "text": "Okay, got it, got it. So, roughly how many units do you have in current stock right now?",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 35.13,
+    "end": 38.83,
+    "text": "I need around forty units total sitting in the drawer.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 39.83,
+    "end": 44.23,
+    "text": "Okay and how many pieces do you sell in a month on average?",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 44.41,
+    "end": 48.17,
+    "text": "I roughly sell around 25 pieces in a month.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 48.35,
+    "end": 48.83,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 48.51,
+    "end": 51.85,
+    "text": "During fever season it crosses nearly 30 easily.",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 52.67,
+    "end": 62.03,
+    "text": "Okay okay makes sense. So when you restock next week let me know. uh Because we have a pharmacy combo offer running.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 62.41,
+    "end": 63.63,
+    "text": "Okay, thanks, thanks sir.",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 64.09,
+    "end": 65.15,
+    "text": "Yeah okay thank you sir.",
+    "flags": [],
+    "id": "S19"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces products/schemes (thermometers, pharmacy combo offer), asks about stock levels and units sold, and requests a follow-up when restocked."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Responds to product stock queries, names brands stocked, and provides sales volume figures."
+  }
+ ],
+ "visit_summary": "The sales rep visited a retailer to discuss thermometer stock and movement. The retailer reported stocking Amron Digital, Umron, Doctor Mofin, and X, with roughly 40 units in stock and average monthly sales of 25 pieces (rising to nearly 30 during fever season). The rep shared a pharmacy combo offer and asked the retailer to inform him when restocking next week.",
+ "summary": {
+  "visit_score": 47.6,
+  "totals": {
+   "covered": 3,
+   "incomplete": 2,
+   "missed": 3,
+   "not_applicable": 2
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity",
+   "order_opportunity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 5,
+  "talk_share": {
+   "sales_rep": 0.59,
+   "retailer": 0.41
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The rep never asked about the store's overall business or sales, and the retailer did not volunteer this information.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "incomplete",
+   "rationale": "The rep asked how thermometers are moving this month, but the retailer did not name specific patient/customer demand trends; he only provided stock and sales volume figures.",
+   "retailer_response": "Listed brands stocked and gave monthly sales figures of 25 pieces.",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "So how are the thermometers moving this month?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 4.17,
+     "end": 7.41,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "I roughly sell around 25 pieces in a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.41,
+     "end": 48.17,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep asked which major brands are stocked and for current stock levels; retailer named brands and gave concrete stock figure of around forty units in the drawer.",
+   "retailer_response": "I am talking about Amran Digital which the people trust mostly. Okay, Umron and then. Doctor Mofin. and X. I need around forty units total sitting in the drawer.",
+   "evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "But which major brands are you stocking right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 16.45,
+     "end": 21.61,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S10",
+     "quote": "I am talking about Amran Digital which the people trust mostly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.23,
+     "end": 26.67,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S12",
+     "quote": "I need around forty units total sitting in the drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 35.13,
+     "end": 38.83,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "The rep did not ask about competing brands or their activity, and the retailer did not mention any competitor.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "not_applicable",
+   "rationale": "No discussion of price, margin, MRP, or discount occurred.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "The rep did not ask what new products, SKUs, or pack sizes the retailer needs or is being asked for.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "Rep communicated a pharmacy combo offer is running. The retailer acknowledged with thanks but no explicit response to the scheme was given.",
+   "retailer_response": "Okay, thanks, thanks sir.",
+   "evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "Because we have a pharmacy combo offer running.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 52.67,
+     "end": 62.03,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S18",
+     "quote": "Okay, thanks, thanks sir.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 62.41,
+     "end": 63.63,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "covered",
+   "rationale": "Rep asked which products are moving fast or slow and got specifics: average 25 pieces per month, crossing nearly 30 during fever season.",
+   "retailer_response": "I roughly sell around 25 pieces in a month. During fever season it crosses nearly 30 easily.",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Okay and how many pieces do you sell in a month on average?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 39.83,
+     "end": 44.23,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "I roughly sell around 25 pieces in a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.41,
+     "end": 48.17,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "During fever season it crosses nearly 30 easily.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 48.51,
+     "end": 51.85,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "No objections were raised by the retailer and nothing suggests an objection.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "incomplete",
+   "rationale": "The rep asked the retailer to let him know when restocking next week, but did not explicitly ask for an order or replenishment quantity/timing, nor did the retailer commit to an order.",
+   "retailer_response": "Okay, thanks, thanks sir.",
+   "evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "So when you restock next week let me know.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 52.67,
+     "end": 62.03,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How are the thermometers moving this month?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S03",
+    "quote": "So how are the thermometers moving this month?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 4.17,
+    "end": 7.41,
+    "segment_flags": []
+   },
+   "answer": "The retailer did not give a direct answer to how they are moving this month; instead, he listed brands and gave monthly sales figures.",
+   "answer_evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I need around forty units total sitting in the drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 35.13,
+     "end": 38.83,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "I roughly sell around 25 pieces in a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.41,
+     "end": 48.17,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "current_demand",
+   "verified": true
+  },
+  {
+   "question": "Which major brands are you stocking right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S09",
+    "quote": "But which major brands are you stocking right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 16.45,
+    "end": 21.61,
+    "segment_flags": []
+   },
+   "answer": "Amron Digital, Umron, Doctor Mofin, and X.",
+   "answer_evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I am talking about Amran Digital which the people trust mostly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.23,
+     "end": 26.67,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S05",
+     "quote": "Okay, Umron and then.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 11.57,
+     "end": 13.05,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Doctor Mofin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 13.29,
+     "end": 14.43,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S08",
+     "quote": "and X.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 15.11,
+     "end": 16.11,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Roughly how many units do you have in current stock right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S11",
+    "quote": "So, roughly how many units do you have in current stock right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 27.19,
+    "end": 34.71,
+    "segment_flags": []
+   },
+   "answer": "Around forty units total sitting in the drawer.",
+   "answer_evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I need around forty units total sitting in the drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 35.13,
+     "end": 38.83,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "How many pieces do you sell in a month on average?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S13",
+    "quote": "Okay and how many pieces do you sell in a month on average?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 39.83,
+    "end": 44.23,
+    "segment_flags": []
+   },
+   "answer": "Roughly around 25 pieces in a month, crossing nearly 30 during fever season.",
+   "answer_evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "I roughly sell around 25 pieces in a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.41,
+     "end": 48.17,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "During fever season it crosses nearly 30 easily.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 48.51,
+     "end": 51.85,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "product_movement",
+   "verified": true
+  },
+  {
+   "question": "When you restock next week let me know.",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S17",
+    "quote": "So when you restock next week let me know.",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 52.67,
+    "end": 62.03,
+    "segment_flags": []
+   },
+   "answer": "",
+   "answer_evidence": [],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "thermometers",
+   "detail": "The rep asked about thermometer movement and the retailer discussed stocking and selling them.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "So how are the thermometers moving this month?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 4.17,
+     "end": 7.41,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Amron Digital",
+   "detail": "Retailer mentioned stocking Amron Digital as a trusted brand.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I am talking about Amran Digital which the people trust mostly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.23,
+     "end": 26.67,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Umron",
+   "detail": "Retailer mentioned stocking Umron.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "Okay, Umron and then.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 11.57,
+     "end": 13.05,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Doctor Mofin",
+   "detail": "Retailer mentioned stocking Doctor Mofin.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Doctor Mofin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 13.29,
+     "end": 14.43,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "X",
+   "detail": "Retailer mentioned stocking brand X.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "and X.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 15.11,
+     "end": 16.11,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "",
+   "detail": "Retailer has around forty units of thermometers sitting in the drawer.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I need around forty units total sitting in the drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 35.13,
+     "end": 38.83,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "",
+   "detail": "Retailer sells roughly around 25 pieces of thermometers per month on average.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "I roughly sell around 25 pieces in a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.41,
+     "end": 48.17,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "",
+   "detail": "During fever season, sales cross nearly 30 pieces easily.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "During fever season it crosses nearly 30 easily.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 48.51,
+     "end": 51.85,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "",
+   "detail": "Rep mentioned a pharmacy combo offer is running and asked retailer to inform him when restocking next week.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "Because we have a pharmacy combo offer running.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 52.67,
+     "end": 62.03,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "follow_up",
+   "entity": "",
+   "detail": "Rep requested the retailer to let him know when restocking next week.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "So when you restock next week let me know.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 52.67,
+     "end": 62.03,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 26,
+  "evidence_verified": 26,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did well by gathering specific stock and sales volume data for thermometers, and you effectively communicated the pharmacy combo offer. However, you missed key opportunities to explore the retailer's overall business health, specific customer demand trends beyond volume, competitor activity, and a concrete replenishment order. Next time, focus on converting the follow-up into a firm order by asking for specific quantities and timing.",
+  "strengths": [
+   {
+    "text": "You successfully extracted concrete stock and sales data for thermometers, including the exact brands stocked and monthly volume figures.",
+    "evidence": [
+     {
+      "segment_id": "S10",
+      "quote": "I am talking about Amran Digital which the people trust mostly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 22.23,
+      "end": 26.67,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S12",
+      "quote": "I need around forty units total sitting in the drawer.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 35.13,
+      "end": 38.83,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S14",
+      "quote": "I roughly sell around 25 pieces in a month.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 44.41,
+      "end": 48.17,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "You proactively communicated the pharmacy combo offer and secured a commitment for a follow-up next week.",
+    "evidence": [
+     {
+      "segment_id": "S17",
+      "quote": "Because we have a pharmacy combo offer running.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 52.67,
+      "end": 62.03,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "You did not ask about the store's overall business or sales performance this month.",
+    "recommendation": "Ask about the overall business performance to understand if the thermometer category is driving general sales or if the store is facing broader challenges.",
+    "suggested_question": "Sir, overall store business kaisa chal raha hai is mahine? Thermometer ke alawa aur kya chal raha hai?",
+    "suggested_question_en": "Sir, how is the overall store business going this month? Besides thermometers, what else is moving well?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "You asked how thermometers are moving but only got stock and volume figures; you did not probe into specific patient demand trends or why certain brands are preferred.",
+    "recommendation": "Ask what specific patient needs or complaints are driving the demand for Amran Digital, Umron, Doctor Mofin, or X, and if any new features are being requested.",
+    "suggested_question": "Sir, Amran Digital, Umron aur Doctor Mofin mein se log kya specific reason se maangte hain? Koi naya feature ya demand aa raha hai?",
+    "suggested_question_en": "Sir, what specific reason do customers have for asking for Amran Digital, Umron, or Doctor Mofin? Is there any new feature or demand coming up?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S10",
+      "quote": "I am talking about Amran Digital which the people trust mostly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 22.23,
+      "end": 26.67,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "You did not ask about competing thermometer brands or their activity in the store.",
+    "recommendation": "Inquire which competing thermometer brands are performing better in the market or in their store, and why customers might prefer them over Amran Digital or Umron.",
+    "suggested_question": "Sir, market mein ya aapke yahan koi aur competing brand thermometer ka demand zyada hai jo humare brand se better perform kar raha hai?",
+    "suggested_question_en": "Sir, is there any competing thermometer brand in the market or at your store that is performing better than ours?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "order_opportunity",
+    "priority": "high",
+    "observation": "You asked the retailer to let you know when restocking next week but did not ask for a specific order quantity or timing, leaving the opportunity incomplete.",
+    "recommendation": "Directly ask for a replenishment order quantity for this week or next week, using the fact that they currently have 40 units and sell 25-30 monthly.",
+    "suggested_question": "Sir, aapke paas abhi 40 units hai aur month mein 25-30 pieces sell hote hain. Toh next week restocking ke time kitne units ka order book kar doon?",
+    "suggested_question_en": "Sir, you currently have 40 units and sell 25-30 pieces a month. So at what quantity should I book the replenishment order for next week?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S12",
+      "quote": "I need around forty units total sitting in the drawer.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 35.13,
+      "end": 38.83,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S14",
+      "quote": "I roughly sell around 25 pieces in a month.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 44.41,
+      "end": 48.17,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S16",
+      "quote": "During fever season it crosses nearly 30 easily.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 48.51,
+      "end": 51.85,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "You did not ask what new thermometer SKUs, pack sizes, or features the retailer needs or is being asked for by patients.",
+    "recommendation": "Ask if patients are requesting any specific features, digital display types, or new pack sizes for thermometers that are not currently stocked like Amran Digital or Umron.",
+    "suggested_question": "Sir, koi patient specific feature ya naya pack size maang raha hai thermometer ke liye jo abhi stocked nahi hai?",
+    "suggested_question_en": "Sir, are patients asking for any specific features or new pack sizes for thermometers that are not currently stocked?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity",
+   "order_opportunity",
+   "product_requirements"
+  ],
+  "grounding": {
+   "recommendations": 5,
+   "recommendations_evidence_backed": 2,
+   "recommendations_needing_review": 0,
+   "evidence_total": 4,
+   "evidence_verified": 4
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.13,
+   "preprocess": 0.24,
+   "speech_to_text": 7.99,
+   "analysis": 5.41,
+   "evidence_verification": 0.01,
+   "coaching": 3.64
+  },
+  "audio_to_transcript_s": 8.23,
+  "end_to_end_s": 17.46,
+  "rtf_end_to_end": 0.261,
+  "rtf_stt": 0.119,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2683,
+    "output_tokens": 3383,
+    "cost_usd": 0.001265965909090909,
+    "latency_s": 5.18,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3231,
+    "output_tokens": 1477,
+    "cost_usd": 0.0007867613636363636,
+    "latency_s": 3.41,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.00748,
+   "llm": 0.00205,
+   "total": 0.00953,
+   "per_audio_minute": 0.00854
+  }
+ }
+}

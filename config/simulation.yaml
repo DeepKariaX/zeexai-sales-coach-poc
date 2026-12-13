@@ -1,0 +1,14 @@
+# SIMULATED follow-up plan for the stage-6 demo.
+# Rep ids, retailer ids and visit dates are FICTIONAL. Each visit's analysis is the real pipeline output
+# for that recording; only the assignment of recordings to reps/dates is simulated.
+# Visits are listed in chronological order; dates = start_date + n * interval_days.
+label: SIMULATED DATA - fictional reps and dates; analyses are real pipeline outputs
+start_date: 2026-11-02
+interval_days: 7
+reps:
+  REP-A (simulated):
+    retailer: Retailer-A (simulated)
+    visits: [Mock_Call_01, Mock_Call_03, Mock_Call_05, Mock_Call_07, Mock_Call_09]
+  REP-B (simulated):
+    retailer: Retailer-B (simulated)
+    visits: [Mock_Call_02, Mock_Call_04, Mock_Call_06, Mock_Call_08, Mock_Call_10]

@@ -1,0 +1,393 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 1.0,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.99,
+   "end": 2.19,
+   "text": "Hey hi sir, good afternoon.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.55,
+   "end": 4.23,
+   "text": "Yeah, hi, how are you?",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.51,
+   "end": 5.55,
+   "text": "I'm doing at Havana.",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 5.71,
+   "end": 6.17,
+   "text": "Fine.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 6.97,
+   "end": 9.47,
+   "text": "Yeah, it is crazy heat outside today na.",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 10.57,
+   "end": 11.43,
+   "text": "Yeah man.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 11.77,
+   "end": 12.29,
+   "text": "Hmm.",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 13.37,
+   "end": 18.23,
+   "text": "Also, it's nice to see that you got a VC cooler for beverages.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 19.23,
+   "end": 22.55,
+   "text": "Yeah, Visicooler is a lifesaver in this heat.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 22.55,
+   "end": 23.13,
+   "text": "Hmm.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 23.27,
+   "end": 26.67,
+   "text": "So cold drinks fly off to the rack.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 27.29,
+   "end": 45.39,
+   "text": "Nice, nice, totally. Then let's check your Oera ORSL and Rebence stock. So, how many packs left and what net PTR with GST did you get billed at last time?",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 45.59,
+   "end": 51.33,
+   "text": "Hey, hold on, hold on. Let me flip my bill book of ORSL.",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 51.63,
+   "end": 51.79,
+   "text": "Yes.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 51.71,
+   "end": 59.09,
+   "text": "I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise.",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 60.01,
+   "end": 68.43,
+   "text": "Okay. Thirty pack set thirty four point five zero net PTR. Okay. And what about Rebalance?",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 68.93,
+   "end": 75.69,
+   "text": "I think Reblance stock is twenty packs and the net BTR with GST was twenty rupees.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 76.55,
+   "end": 78.69,
+   "text": "Okay, 20 or 28?",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 79.05,
+   "end": 81.89,
+   "text": "I think 28.",
+   "flags": [],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 82.27,
+   "end": 102.07,
+   "text": "Okay awesome awesome. Actually we have got a summer scheme on ORSL right now. uh which is which is order two cases. If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.",
+   "flags": [],
+   "id": "S20"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 102.99,
+   "end": 104.77,
+   "text": "Would you like to lock it in?",
+   "flags": [],
+   "id": "S21"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 105.17,
+   "end": 108.05,
+   "text": "Is it you are giving that offer?",
+   "flags": [],
+   "id": "S22"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 108.37,
+   "end": 109.79,
+   "text": "Yes, yes. Oh, wow!",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S23"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 109.03,
+   "end": 113.05,
+   "text": "Oh wow, good good. Okay, then you can send me two strip with schemes.",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S24"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 113.23,
+   "end": 114.85,
+   "text": "Sure sure sir. Thank you.",
+   "flags": [],
+   "id": "S25"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 114.85,
+   "end": 115.75,
+   "text": "Thank you, thank you.",
+   "flags": [],
+   "id": "S26"
+  }
+ ],
+ "latency_s": 6.3,
+ "raw": {
+  "request_id": "20261212_ef76b019-eb3e-4807-8a42-25326d4caea5",
+  "transcript": "Hey hi sir, good afternoon. Yeah, hi, how are you? I'm doing at Havana. Fine. Yeah, it is crazy heat outside today na. Yeah man. Hmm. Also, it's nice to see that you got a VC cooler for beverages. Yeah, Visicooler is a lifesaver in this heat. Hmm. So cold drinks fly off to the rack. Nice, nice, totally. Then let's check your Oera ORSL and Rebence stock. So, how many packs left and what net PTR with GST did you get billed at last time? Hey, hold on, hold on. Let me flip my bill book of ORSL. Yes. I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise. Okay. Thirty pack set thirty four point five zero net PTR. Okay. And what about Rebalance? I think Reblance stock is twenty packs and the net BTR with GST was twenty rupees. Okay, 20 or 28? I think 28. Okay awesome awesome. Actually we have got a summer scheme on ORSL right now. uh which is which is order two cases. If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler. Would you like to lock it in? Is it you are giving that offer? Yes, yes. Oh, wow! Oh wow, good good. Okay, then you can send me two strip with schemes. Sure sure sir. Thank you. Thank you, thank you.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hey hi sir, good afternoon.",
+     "start_time_seconds": 0.99,
+     "end_time_seconds": 2.19,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, hi, how are you?",
+     "start_time_seconds": 2.55,
+     "end_time_seconds": 4.23,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "I'm doing at Havana.",
+     "start_time_seconds": 4.51,
+     "end_time_seconds": 5.55,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Fine.",
+     "start_time_seconds": 5.71,
+     "end_time_seconds": 6.17,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah, it is crazy heat outside today na.",
+     "start_time_seconds": 6.97,
+     "end_time_seconds": 9.47,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah man.",
+     "start_time_seconds": 10.57,
+     "end_time_seconds": 11.43,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Hmm.",
+     "start_time_seconds": 11.77,
+     "end_time_seconds": 12.29,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Also, it's nice to see that you got a VC cooler for beverages.",
+     "start_time_seconds": 13.37,
+     "end_time_seconds": 18.23,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, Visicooler is a lifesaver in this heat.",
+     "start_time_seconds": 19.23,
+     "end_time_seconds": 22.55,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Hmm.",
+     "start_time_seconds": 22.55,
+     "end_time_seconds": 23.13,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "So cold drinks fly off to the rack.",
+     "start_time_seconds": 23.27,
+     "end_time_seconds": 26.67,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Nice, nice, totally. Then let's check your Oera ORSL and Rebence stock. So, how many packs left and what net PTR with GST did you get billed at last time?",
+     "start_time_seconds": 27.29,
+     "end_time_seconds": 45.39,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Hey, hold on, hold on. Let me flip my bill book of ORSL.",
+     "start_time_seconds": 45.59,
+     "end_time_seconds": 51.33,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yes.",
+     "start_time_seconds": 51.63,
+     "end_time_seconds": 51.79,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I have thirty piece packs left and the last bill net PTR with GST was thirty four rupees and fifty paise.",
+     "start_time_seconds": 51.71,
+     "end_time_seconds": 59.09,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. Thirty pack set thirty four point five zero net PTR. Okay. And what about Rebalance?",
+     "start_time_seconds": 60.01,
+     "end_time_seconds": 68.43,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I think Reblance stock is twenty packs and the net BTR with GST was twenty rupees.",
+     "start_time_seconds": 68.93,
+     "end_time_seconds": 75.69,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, 20 or 28?",
+     "start_time_seconds": 76.55,
+     "end_time_seconds": 78.69,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I think 28.",
+     "start_time_seconds": 79.05,
+     "end_time_seconds": 81.89,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay awesome awesome. Actually we have got a summer scheme on ORSL right now. uh which is which is order two cases. If you order two cases you get two packs free. Plus I'll put a branding strip on your VC cooler.",
+     "start_time_seconds": 82.27,
+     "end_time_seconds": 102.07,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Would you like to lock it in?",
+     "start_time_seconds": 102.99,
+     "end_time_seconds": 104.77,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Is it you are giving that offer?",
+     "start_time_seconds": 105.17,
+     "end_time_seconds": 108.05,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yes, yes. Oh, wow!",
+     "start_time_seconds": 108.37,
+     "end_time_seconds": 109.79,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Oh wow, good good. Okay, then you can send me two strip with schemes.",
+     "start_time_seconds": 109.03,
+     "end_time_seconds": 113.05,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Sure sure sir. Thank you.",
+     "start_time_seconds": 113.23,
+     "end_time_seconds": 114.85,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Thank you, thank you.",
+     "start_time_seconds": 114.85,
+     "end_time_seconds": 115.75,
+     "speaker_id": "1"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 1.0,
+  "audio_hash": "44c06fbf9fda70dc7a4e60a9555ca350",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.01306157196969697,
+ "audio_sha256": "2d8e058021113d5bb24c1b4a16aa12acaf68462f70d64b3470155049768615a3"
+}

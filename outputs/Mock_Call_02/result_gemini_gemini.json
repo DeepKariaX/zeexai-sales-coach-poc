@@ -1,0 +1,1034 @@
+{
+ "visit_id": "Mock_Call_02",
+ "processed_at": "2026-12-12T21:44:39+00:00",
+ "config": {
+  "stt_engine": "gemini",
+  "stt_model": "gemini-3.8-flash",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.8-flash",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "",
+  "settings_overrides": ""
+ },
+ "audio": {
+  "file": "Mock_Call_02.m4a",
+  "duration_s": 140.78,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 2283317,
+  "quality": {
+   "mean_volume_db": -24.0,
+   "peak_volume_db": -2.8,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "d4c7006eccb41de4ea68e5bc19c2ded00d3d39df7c0a9f4ba280a80c853ef3c7"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": null,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.52,
+    "end": 2.76,
+    "text": "Hi Lokesh good afternoon.",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 5.48,
+    "end": 7.42,
+    "text": "Yeah hi, good afternoon, how are you?",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 7.7,
+    "end": 9.14,
+    "text": "I'm doing good, how are you?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 9.42,
+    "end": 10.64,
+    "text": "Yeah I am also great.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 11.02,
+    "end": 14.18,
+    "text": "Yeah. I think the counter seems busy today, right?",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 15.1,
+    "end": 16.74,
+    "text": "Um yeah not much.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 17.58,
+    "end": 31.42,
+    "text": "Okay. Okay. So, I'll uh before I put your order in uh let's quickly check your uh Omnigel tubes. So, how many 30 g, 20 g and 10 g packs are left?",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 32.22,
+    "end": 35.08,
+    "text": "Um let me check uh just a second.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 35.12,
+    "end": 35.94,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 37.7,
+    "end": 48.06,
+    "text": "Okay, so I just checked so Omnigel 30 g I have 12 tubes left and the 20 g 20 g wala I have eight tubes left and 10 g I have 15 tubes uh left.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 49.32,
+    "end": 112.02,
+    "text": "Okay, all right. All right. So 12 out of 30 g then eight out of 20 g and 15 out of 10 g. So, if I calculate it puts your total current stock quantity around uh at 35 units in the store right now?",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 113.88,
+    "end": 119.5,
+    "text": "Um yeah. So there are 35 units uh all of the uh products, yeah.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 120.44,
+    "end": 130.34,
+    "text": "Okay, nice nice. Uh also roughly how many pieces uh do you sell in a month for Omnigel I'm asking? How many pieces do you sell in a month roughly?",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 131.06,
+    "end": 133.72,
+    "text": "Uh maybe around 90 to 100 pieces a month.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 135.32,
+    "end": 139.02,
+    "text": "Okay, okay. So do you do you want uh any pieces?",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 140.24,
+    "end": 147.16,
+    "text": "Okay. Uh maybe you can send two boxes of 30 g uh today. Is there any scheme uh right now on Omnigel?",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 148.8,
+    "end": 201.76,
+    "text": "Uh yeah. Yes Lokesh, so there is a 10 plus one free scheme active on Omnigel. Uh I mean Omnigel 30 g this week. Uh shall I apply it to your order?",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 203.22,
+    "end": 207.12,
+    "text": "Um yeah sure, definitely and can you send it by tomorrow morning?",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 208.56,
+    "end": 213.12,
+    "text": "Yeah, I will uh I will make sure that I will send it by tomorrow morning.",
+    "flags": [],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 213.84,
+    "end": 215.1,
+    "text": "Yeah, that's great. Thank you.",
+    "flags": [],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 215.42,
+    "end": 216.58,
+    "text": "Thank you.",
+    "flags": [],
+    "id": "S21"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Checks stock levels, asks for orders, and presents schemes on Omnigel."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Addresses the rep's stock queries, places an order for two boxes of Omnigel 30 g, and asks about schemes and delivery."
+  }
+ ],
+ "visit_summary": "The sales rep checked stock for Omnigel (10 g, 20 g, and 30 g packs) and discussed monthly sales movement. The retailer requested two boxes of Omnigel 30 g and enquired about active promotions. The rep applied an active 10+1 free scheme on Omnigel 30 g and committed to delivering the order by the next morning.",
+ "summary": {
+  "visit_score": 50.0,
+  "totals": {
+   "covered": 4,
+   "incomplete": 1,
+   "missed": 4,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 4,
+  "talk_share": {
+   "sales_rep": 0.8,
+   "retailer": 0.2
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "incomplete",
+   "rationale": "The rep made a superficial comment asking if the counter seems busy today, and the retailer briefly responded 'not much', without an in-depth discussion of overall business or sales.",
+   "retailer_response": "The counter is not very busy today.",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "I think the counter seems busy today, right?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 11.02,
+     "end": 14.18,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Um yeah not much.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 15.1,
+     "end": 16.74,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "missed",
+   "rationale": "Rep did not ask which products or categories customers are currently seeking.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep checked stock for Omnigel across three pack sizes, and retailer provided exact inventory numbers.",
+   "retailer_response": "Retailer checked and reported having 12 tubes of 30 g, 8 tubes of 20 g, and 15 tubes of 10 g (35 units total).",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "how many 30 g, 20 g and 10 g packs are left?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 17.58,
+     "end": 31.42,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S10",
+     "quote": "Omnigel 30 g I have 12 tubes left and the 20 g 20 g wala I have eight tubes left and 10 g I have 15 tubes uh left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 37.7,
+     "end": 48.06,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "No competitor products, activities, or offers were discussed.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "missed",
+   "rationale": "Pricing, margins, MRP, and retailer discounts were not discussed.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "Rep did not ask what new products, SKUs, or pack sizes the retailer needs.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "Retailer asked about schemes, and rep detailed the 10+1 free scheme on Omnigel 30 g and confirmed applying it to the order.",
+   "retailer_response": "Retailer asked if there was an active scheme and accepted applying the 10+1 scheme to the order.",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "Is there any scheme uh right now on Omnigel?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 140.24,
+     "end": 147.16,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S17",
+     "quote": "there is a 10 plus one free scheme active on Omnigel. Uh I mean Omnigel 30 g this week. Uh shall I apply it to your order?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 148.8,
+     "end": 201.76,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S18",
+     "quote": "Um yeah sure, definitely",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 203.22,
+     "end": 207.12,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "covered",
+   "rationale": "Rep specifically asked how many pieces of Omnigel move per month, and retailer answered 90 to 100 pieces.",
+   "retailer_response": "Retailer reported selling around 90 to 100 pieces a month.",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "roughly how many pieces uh do you sell in a month for Omnigel I'm asking?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 120.44,
+     "end": 130.34,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "Uh maybe around 90 to 100 pieces a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 131.06,
+     "end": 133.72,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer did not raise any objections or concerns during the interaction.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "Rep asked if the retailer needed any pieces, and retailer placed an order for two boxes of Omnigel 30 g, with agreed delivery by tomorrow morning.",
+   "retailer_response": "Retailer ordered two boxes of Omnigel 30 g and requested delivery by tomorrow morning.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "So do you do you want uh any pieces?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 135.32,
+     "end": 139.02,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "maybe you can send two boxes of 30 g uh today.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 140.24,
+     "end": 147.16,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S18",
+     "quote": "can you send it by tomorrow morning?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 203.22,
+     "end": 207.12,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S19",
+     "quote": "I will uh I will make sure that I will send it by tomorrow morning.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 208.56,
+     "end": 213.12,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How many 30 g, 20 g, and 10 g packs of Omnigel are left in stock?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S07",
+    "quote": "how many 30 g, 20 g and 10 g packs are left?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 17.58,
+    "end": 31.42,
+    "segment_flags": []
+   },
+   "answer": "There are 12 tubes of 30 g, 8 tubes of 20 g, and 15 tubes of 10 g remaining, totaling 35 units.",
+   "answer_evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "Omnigel 30 g I have 12 tubes left and the 20 g 20 g wala I have eight tubes left and 10 g I have 15 tubes uh left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 37.7,
+     "end": 48.06,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S12",
+     "quote": "So there are 35 units uh all of the uh products, yeah.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 113.88,
+     "end": 119.5,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Roughly how many pieces of Omnigel do you sell in a month?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S13",
+    "quote": "roughly how many pieces uh do you sell in a month for Omnigel I'm asking?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 120.44,
+    "end": 130.34,
+    "segment_flags": []
+   },
+   "answer": "Around 90 to 100 pieces per month.",
+   "answer_evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "Uh maybe around 90 to 100 pieces a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 131.06,
+     "end": 133.72,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "product_movement",
+   "verified": true
+  },
+  {
+   "question": "Do you want any pieces ordered?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S15",
+    "quote": "So do you do you want uh any pieces?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 135.32,
+    "end": 139.02,
+    "segment_flags": []
+   },
+   "answer": "The retailer asks to send two boxes of 30 g.",
+   "answer_evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "maybe you can send two boxes of 30 g uh today.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 140.24,
+     "end": 147.16,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  },
+  {
+   "question": "Is there any scheme right now on Omnigel?",
+   "asked_by": "retailer",
+   "question_evidence": {
+    "segment_id": "S16",
+    "quote": "Is there any scheme uh right now on Omnigel?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_1",
+    "start": 140.24,
+    "end": 147.16,
+    "segment_flags": []
+   },
+   "answer": "There is a 10 plus one free scheme active on Omnigel 30 g this week.",
+   "answer_evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "there is a 10 plus one free scheme active on Omnigel. Uh I mean Omnigel 30 g this week.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 148.8,
+     "end": 201.76,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "promotional_schemes",
+   "verified": true
+  },
+  {
+   "question": "Shall I apply the 10 plus 1 scheme to your order?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S17",
+    "quote": "Shall I apply it to your order?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 148.8,
+    "end": 201.76,
+    "segment_flags": []
+   },
+   "answer": "The retailer agrees and asks if it can be sent by tomorrow morning.",
+   "answer_evidence": [
+    {
+     "segment_id": "S18",
+     "quote": "Um yeah sure, definitely and can you send it by tomorrow morning?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 203.22,
+     "end": 207.12,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "promotional_schemes",
+   "verified": true
+  },
+  {
+   "question": "Can you send the order by tomorrow morning?",
+   "asked_by": "retailer",
+   "question_evidence": {
+    "segment_id": "S18",
+    "quote": "can you send it by tomorrow morning?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_1",
+    "start": 203.22,
+    "end": 207.12,
+    "segment_flags": []
+   },
+   "answer": "The rep confirms they will make sure it is delivered by tomorrow morning.",
+   "answer_evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "I will uh I will make sure that I will send it by tomorrow morning.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 208.56,
+     "end": 213.12,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Omnigel",
+   "detail": "Omnigel tubes were reviewed and ordered during the visit.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "let's quickly check your uh Omnigel tubes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 17.58,
+     "end": 31.42,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Omnigel",
+   "detail": "Store has 12 tubes of 30 g, 8 tubes of 20 g, and 15 tubes of 10 g, totaling 35 units.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "Omnigel 30 g I have 12 tubes left and the 20 g 20 g wala I have eight tubes left and 10 g I have 15 tubes uh left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 37.7,
+     "end": 48.06,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Omnigel",
+   "detail": "The store sells approximately 90 to 100 pieces of Omnigel per month.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "Uh maybe around 90 to 100 pieces a month.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 131.06,
+     "end": 133.72,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Omnigel",
+   "detail": "Retailer ordered two boxes of Omnigel 30 g.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "maybe you can send two boxes of 30 g uh today.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 140.24,
+     "end": 147.16,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "Omnigel",
+   "detail": "Active 10 plus 1 free scheme on Omnigel 30 g this week.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S17",
+     "quote": "there is a 10 plus one free scheme active on Omnigel. Uh I mean Omnigel 30 g this week.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 148.8,
+     "end": 201.76,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Omnigel",
+   "detail": "Sales rep committed to ensuring delivery by tomorrow morning.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "I will uh I will make sure that I will send it by tomorrow morning.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 208.56,
+     "end": 213.12,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 25,
+  "evidence_verified": 25,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did a great job auditing stock across all Omnigel pack sizes and securing an immediate replenishment order by applying an active scheme. To grow the account further, explore broader pain-relief demand and competitor movement rather than focusing strictly on Omnigel reorders. Deepening conversations about general counter trends will also help you identify additional product placement opportunities.",
+  "strengths": [
+   {
+    "text": "Thoroughly audited stock across all individual pack sizes before discussing reorders.",
+    "evidence": [
+     {
+      "segment_id": "S07",
+      "quote": "So, how many 30 g, 20 g and 10 g packs are left?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 17.58,
+      "end": 31.42,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S11",
+      "quote": "So 12 out of 30 g then eight out of 20 g and 15 out of 10 g. So, if I calculate it puts your total current stock quantity around uh at 35 units in the store right now?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 49.32,
+      "end": 112.02,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Effectively leveraged an active promotional scheme to close and confirm the retailer's replenishment order.",
+    "evidence": [
+     {
+      "segment_id": "S17",
+      "quote": "Yes Lokesh, so there is a 10 plus one free scheme active on Omnigel. Uh I mean Omnigel 30 g this week. Uh shall I apply it to your order?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 148.8,
+      "end": 201.76,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "With 90 to 100 units of Omnigel moving each month, there was no inquiry into competing pain relief gels or sprays being stocked and sold.",
+    "recommendation": "Ask which competing pain relief brands (like Volini or Moov) are moving fast and what promotional schemes or margins they offer.",
+    "suggested_question": "Omnigel ka toh 90-100 units nikal raha hai, par counter pe Volini ya dusre pain relief brands ka kaisa sale chal raha hai aaj kal?",
+    "suggested_question_en": "Omnigel is moving 90 to 100 units, but how are Volini or other competing pain relief brands performing at your counter recently?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S14",
+      "quote": "Uh maybe around 90 to 100 pieces a month.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 131.06,
+      "end": 133.72,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "The discussion focused solely on Omnigel tubes without exploring overall customer demand in the pain management or OTC segment.",
+    "recommendation": "Inquire whether customers are asking for sprays, roll-ons, or alternative formulations in the pain relief segment.",
+    "suggested_question": "Pain relief mein customers mostly gel demand kar rahe hain ya pain sprays aur roll-ons ki bhi enquiry aa rahi hai?",
+    "suggested_question_en": "In pain relief, are customers mostly asking for gels, or are you also getting enquiries for sprays and roll-ons?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "When the retailer mentioned the counter was not very busy, the rep did not probe further into overall store sales or seasonal footfall.",
+    "recommendation": "Follow up when the retailer notes slow footfall to understand broader retail trends and monthly sales patterns.",
+    "suggested_question": "Aap keh rahe the counter pe zyada bheed nahi hai—kya is month overall footfall aur sales thoda slow chal raha hai?",
+    "suggested_question_en": "You mentioned the counter isn't very busy today—has overall footfall and sales been a bit slow this month?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S06",
+      "quote": "Um yeah not much.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 15.1,
+      "end": 16.74,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "The rep only checked existing gel tube sizes and did not explore demand for pain sprays, larger pack sizes, or new SKUs.",
+    "recommendation": "Ask if the retailer requires other formats like Omnigel sprays or specific bulk packs that are not currently stocked.",
+    "suggested_question": "Tubes ke alawa kya Omnigel spray ya kisi specific pack size ki customer demand aa rahi hai jo hume rakhna chahiye?",
+    "suggested_question_en": "Apart from tubes, are customers asking for Omnigel spray or any specific pack size that we should stock?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "pricing_concerns",
+    "priority": "medium",
+    "observation": "While the 10+1 scheme was applied, retailer margins, price sensitivity, and customer reception to the MRP were not evaluated.",
+    "recommendation": "Check whether the current margins and MRP on Omnigel remain competitive for the retailer compared to competing brands.",
+    "suggested_question": "Omnigel ke MRP aur margins ko lekar koi issue toh nahi aa raha, scheme ke baad retailer margin comfortable hai?",
+    "suggested_question_en": "Are you facing any issues with Omnigel's MRP or margins? Is the trade margin comfortable with the scheme?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "competitor_activity",
+   "current_demand",
+   "business_performance"
+  ],
+  "grounding": {
+   "recommendations": 5,
+   "recommendations_evidence_backed": 2,
+   "recommendations_needing_review": 0,
+   "evidence_total": 2,
+   "evidence_verified": 2
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.05,
+   "quality_check": 0.26,
+   "preprocess": 0.57,
+   "speech_to_text": 30.25,
+   "analysis": 36.89,
+   "evidence_verification": 0.01,
+   "coaching": 26.55
+  },
+  "audio_to_transcript_s": 30.82,
+  "end_to_end_s": 94.58,
+  "rtf_end_to_end": 0.672,
+  "rtf_stt": 0.215,
+  "llm_usage": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "input_tokens": 1915,
+    "output_tokens": 3453,
+    "cost_usd": 0.014385,
+    "latency_s": 36.89
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash",
+    "input_tokens": 2775,
+    "output_tokens": 1340,
+    "cost_usd": 0.00710625,
+    "latency_s": 26.55
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.00859,
+   "llm": 0.02149,
+   "total": 0.03008,
+   "per_audio_minute": 0.01282
+  }
+ }
+}

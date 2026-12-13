@@ -1,0 +1,31 @@
+# Reference transcript DRAFT for Mock_Call_05, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_05.txt
+SPK_0: Hey hi Satya, how are you?
+SPK_1: Yeah, I am fine and what about you?
+SPK_0: Yeah, I'm doing good. Do you mind if we take two minutes at your nutrition rack?
+SPK_1: Yeah yeah, you can take.
+SPK_0: Okay, because I just wanted to check uh if Indira mass dates uh no old batch gets stuck for those Indira mass dates. So, all your jars are the five hundred gram pack size, if I'm right.
+SPK_1: Yeah, we only keep the five hundred gram packs for gym boys. Don't buy bigger one here. Only up to five hundred gram packs only those customer buys the things.
+SPK_0: Okay okay cool cool. Five hundred grams okay. Okay then let's check vanilla five hundred grams first. So can you tell how many jars are left?
+SPK_1: Yeah, I think four jars are left of vanilla five hundred gram.
+SPK_0: Okay okay, and what's the manufacturing date?
+SPK_1: On the.
+SPK_0: On the bottom.
+SPK_1: I think the manufacturing date is around 82026.
+SPK_0: Okay, 82026 in the sense August. August. Yeah, yeah, August.
+SPK_1: August. Yeah yeah, August 2023.
+SPK_0: Okay, nice, nice. Then it must be fresh, okay. And what about chocolate five hundred grams?
+SPK_1: Chocolate five hundred gram has six jars available. So the manufacturing date is around September nine, two zero two six.
+SPK_0: So the.
+SPK_0: Okay.
+SPK_1: And four more chocolate jars. I'll take I'll give you order.
+SPK_0: You want me to add the four more Yeah, yeah, yeah.
+SPK_1: Yeah yeah yeah yeah. I'm thinking that so you can take the order of four more chocolate jar and moving fast. It's moving fast.
+SPK_0: I'm thinking that.
+SPK_0: Moving.
+SPK_0: Okay.
+SPK_1: Yeah.
+SPK_0: Fine then I will add four chocolate five hundred grams. Anything else?
+SPK_1: No no, thank you, thank you.
+SPK_0: Okay, thank you.

@@ -1,0 +1,932 @@
+{
+ "visit_id": "Mock_Call_06",
+ "processed_at": "2026-12-12T01:12:21+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "sarvam",
+  "llm_model": "sarvam-105b",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "catalog",
+  "settings_overrides": "stt.keyterms_extra=[Paracip, Omnigel, Nicotex, Endura Mass, ORSL, Rebalanz, Omron, Dr Morepen, Accusure, Veet]"
+ },
+ "audio": {
+  "file": "Mock_Call_06.m4a",
+  "duration_s": 95.04,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1542946,
+  "quality": {
+   "mean_volume_db": -27.5,
+   "peak_volume_db": -3.1,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "dc33806c040f6be23a770ffd4980b712fe6e1d0194fec0ab503780eb81a722b2"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 0.999,
+  "source": "detected",
+  "observed": "en"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 1.45,
+    "end": 2.57,
+    "text": "Hey Hi Sir how are you?",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.79,
+    "end": 4.67,
+    "text": "Yeah, I am fine. And what about you?",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 5.23,
+    "end": 10.05,
+    "text": "Yeah, I'm doing good. Thank you. Actually, I wanted to check on.",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 11.09,
+    "end": 24.71,
+    "text": "The vanilla and chocolate. Sorry, not vanilla and chocolate. Before we check vanilla and chocolate, I wanted to check about our Endura Mass banana, 500 grams. So how many jars?",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 25.01,
+    "end": 31.19,
+    "text": "And what what is the manufacturing date for that Indiramas banana fan? So you want to check.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 29.13,
+    "end": 31.63,
+    "text": "Induramas banana fan. So you want to check no?",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 31.99,
+    "end": 32.45,
+    "text": "Yeah.",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 32.29,
+    "end": 38.37,
+    "text": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 37.27,
+    "end": 37.87,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 38.55,
+    "end": 39.09,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 38.85,
+    "end": 43.87,
+    "text": "And the manufacturing date is around July two zero two six.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 44.43,
+    "end": 47.87,
+    "text": "Okay, so three jars of the 500 grams pack.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 47.87,
+    "end": 48.39,
+    "text": "Hmm.",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 48.69,
+    "end": 49.35,
+    "text": "O.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 50.41,
+    "end": 63.53,
+    "text": "Okay. Then let's top up three more banana jars so you don't run dry. Also on your cosmetic side, which hair removal cream is your primary seller right now?",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 64.09,
+    "end": 66.33,
+    "text": "Yeah, for that I have been beat.",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 66.93,
+    "end": 67.21,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 67.21,
+    "end": 68.59,
+    "text": "We hands down.",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 68.13,
+    "end": 68.29,
+    "text": "No.",
+    "flags": [],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 68.93,
+    "end": 72.31,
+    "text": "And almost eight out of ten customer asking for V directly.",
+    "flags": [],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 72.69,
+    "end": 77.27,
+    "text": "Oh, is it? Okay, okay, got it. Then Veet is your primary brand then?",
+    "flags": [],
+    "id": "S21"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 77.33,
+    "end": 78.69,
+    "text": "Yeah.",
+    "flags": [],
+    "id": "S22"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 78.31,
+    "end": 79.05,
+    "text": "Yeah.",
+    "flags": [],
+    "id": "S23"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 79.79,
+    "end": 80.55,
+    "text": "I think so.",
+    "flags": [],
+    "id": "S24"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 81.13,
+    "end": 90.09,
+    "text": "Okay. Okay then I've added those three banana five hundred gram jars to your bill. Anything else do you want anything? No no.",
+    "flags": [],
+    "id": "S25"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 89.59,
+    "end": 91.33,
+    "text": "No no no, it's okay for me.",
+    "flags": [],
+    "id": "S26"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 91.55,
+    "end": 92.79,
+    "text": "Okay, thank you sir.",
+    "flags": [],
+    "id": "S27"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces products, asks about stock, adds items to bill, and asks for orders."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Responds to stock queries, names primary seller, and confirms no further needs."
+  }
+ ],
+ "visit_summary": "The sales rep visited the retailer to check stock of Endura Mass banana 500g, confirmed three jars with July 2026 manufacturing date, and recommended a top-up of three more jars. The rep also asked about the primary hair removal cream seller, and the retailer indicated Veet is the top seller with 8 out of 10 customers asking for it. The rep added three banana jars to the bill, and the retailer declined any further items.",
+ "summary": {
+  "visit_score": 47.6,
+  "totals": {
+   "covered": 3,
+   "incomplete": 1,
+   "missed": 4,
+   "not_applicable": 2
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "competitor_activity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 2,
+  "talk_share": {
+   "sales_rep": 0.69,
+   "retailer": 0.31
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The rep did not ask about the store's overall business or sales, and the retailer did not raise it.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "covered",
+   "rationale": "Rep asked which hair removal cream is the primary seller, and retailer named Veet with demand signal of 8 out of 10 customers.",
+   "retailer_response": "Veet is the primary seller; almost eight out of ten customers ask for it.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Also on your cosmetic side, which hair removal cream is your primary seller right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 50.41,
+     "end": 63.53,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S20",
+     "quote": "And almost eight out of ten customer asking for V directly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.93,
+     "end": 72.31,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep asked for stock level and manufacturing date of Endura Mass banana 500g; retailer gave concrete answer of three jars and July 2026 date.",
+   "retailer_response": "Three jars in stock, manufacturing date around July 2026.",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I wanted to check about our Endura Mass banana, 500 grams. So how many jars?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 11.09,
+     "end": 24.71,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S08",
+     "quote": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 32.29,
+     "end": 38.37,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S11",
+     "quote": "And the manufacturing date is around July two zero two six.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 38.85,
+     "end": 43.87,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "No discussion of competing brands or their activities.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "not_applicable",
+   "rationale": "No price, margin, MRP, or discount concerns were raised.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "Rep did not ask what new products, SKUs, or pack sizes the retailer needs.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "incomplete",
+   "rationale": "Rep recommended a top-up but did not communicate a formal scheme/offer or ask about response to one; outcome is a replenishment suggestion only.",
+   "retailer_response": "No response to a scheme was given.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Then let's top up three more banana jars so you don't run dry.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 50.41,
+     "end": 63.53,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "missed",
+   "rationale": "Rep did not ask which of the company's products are moving fast or slow at this store.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "No objections or concerns were raised by the retailer or surfaced by the rep.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "Rep explicitly added three banana jars to the bill, constituting a replenishment commitment.",
+   "retailer_response": "Retailer declined anything else, confirming the three banana jars.",
+   "evidence": [
+    {
+     "segment_id": "S25",
+     "quote": "Okay. Okay then I've added those three banana five hundred gram jars to your bill.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 81.13,
+     "end": 90.09,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S26",
+     "quote": "No no no, it's okay for me.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 89.59,
+     "end": 91.33,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How many jars of Endura Mass banana 500 grams are in stock, and what is the manufacturing date?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S04",
+    "quote": "I wanted to check about our Endura Mass banana, 500 grams. So how many jars?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 11.09,
+    "end": 24.71,
+    "segment_flags": []
+   },
+   "answer": "The retailer has three jars of 500 grams, and the manufacturing date is around July 2026.",
+   "answer_evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 32.29,
+     "end": 38.37,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S11",
+     "quote": "And the manufacturing date is around July two zero two six.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 38.85,
+     "end": 43.87,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Which hair removal cream is the primary seller right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S15",
+    "quote": "Also on your cosmetic side, which hair removal cream is your primary seller right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 50.41,
+    "end": 63.53,
+    "segment_flags": []
+   },
+   "answer": "Veet is the primary seller, with almost eight out of ten customers asking for it.",
+   "answer_evidence": [
+    {
+     "segment_id": "S20",
+     "quote": "And almost eight out of ten customer asking for V directly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.93,
+     "end": 72.31,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S22",
+     "quote": "Yeah.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.33,
+     "end": 78.69,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "current_demand",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Endura Mass banana 500 grams",
+   "detail": "Rep asked about stock of Endura Mass banana 500 grams.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I wanted to check about our Endura Mass banana, 500 grams. So how many jars?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 11.09,
+     "end": 24.71,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Endura Mass banana 500 grams",
+   "detail": "Retailer has three jars in stock with manufacturing date around July 2026.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 32.29,
+     "end": 38.37,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S11",
+     "quote": "And the manufacturing date is around July two zero two six.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 38.85,
+     "end": 43.87,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Veet",
+   "detail": "Veet is the primary hair removal cream seller, with almost 8 out of 10 customers asking for it.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S20",
+     "quote": "And almost eight out of ten customer asking for V directly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.93,
+     "end": 72.31,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "",
+   "detail": "Rep recommended topping up three more banana jars to avoid running dry.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Then let's top up three more banana jars so you don't run dry.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 50.41,
+     "end": 63.53,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Endura Mass banana 500 grams",
+   "detail": "Rep added three banana 500 gram jars to the retailer's bill.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S25",
+     "quote": "Okay. Okay then I've added those three banana five hundred gram jars to your bill.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 81.13,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 16,
+  "evidence_verified": 16,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You effectively confirmed stock levels and secured a replenishment order for Endura Mass banana 500g, and you correctly identified Veet as the primary hair removal cream. However, you missed key opportunities to discuss the store's overall business performance, competitor activity, and formal promotional schemes. In your next visit, focus on asking about competitor brands and store-wide sales trends to deepen the relationship.",
+  "strengths": [
+   {
+    "text": "Successfully confirmed concrete stock availability and manufacturing date for Endura Mass banana 500g before placing an order.",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "So yeah, I think for one and a five hundred gram I having three jars here in my stock.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 32.29,
+      "end": 38.37,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S11",
+      "quote": "And the manufacturing date is around July two zero two six.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 38.85,
+      "end": 43.87,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Identified Veet as the primary hair removal cream seller based on strong customer demand.",
+    "evidence": [
+     {
+      "segment_id": "S20",
+      "quote": "And almost eight out of ten customer asking for V directly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 68.93,
+      "end": 72.31,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Secured a replenishment commitment by adding three Endura Mass banana 500g jars to the retailer's bill.",
+    "evidence": [
+     {
+      "segment_id": "S25",
+      "quote": "Okay. Okay then I've added those three banana five hundred gram jars to your bill.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 81.13,
+      "end": 90.09,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "The rep did not ask about the store's overall business or sales, and the retailer did not raise it.",
+    "recommendation": "Ask the retailer how the store's overall business or sales have been recently compared to last month to gauge broader performance.",
+    "suggested_question": "Sir, overall store business kaisa chal raha hai is mahine compared to last month?",
+    "suggested_question_en": "Sir, how has the store's overall business been this month compared to last month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "No discussion of competing brands or their activities occurred.",
+    "recommendation": "Since Veet is the primary seller, ask which competing hair removal cream brands the retailer stocks and why customers prefer them.",
+    "suggested_question": "Veet primary hai, but koi aur competing hair removal cream brand hai jo aap stock karte ho aur customers kyun prefer karte hain?",
+    "suggested_question_en": "Veet is the primary seller, but do you stock any other competing hair removal cream brands, and why do customers prefer them?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S20",
+      "quote": "And almost eight out of ten customer asking for V directly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 68.93,
+      "end": 72.31,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "The rep did not ask what new products, SKUs, or pack sizes the retailer needs.",
+    "recommendation": "Ask if the retailer needs any new pack sizes or additional SKUs for Endura Mass or other categories that are not currently supplied.",
+    "suggested_question": "Endura Mass ke alawa koi naya product ya pack size chahiye jo hum supply nahi kar rahe?",
+    "suggested_question_en": "Apart from Endura Mass, do you need any new product or pack size that we are not currently supplying?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "promotional_schemes",
+    "priority": "medium",
+    "observation": "The rep recommended a top-up but did not communicate a formal scheme/offer or ask about response to one.",
+    "recommendation": "Introduce any current promotional schemes or top-up offers for Endura Mass or Veet, and ask if such schemes would encourage the retailer to increase stock.",
+    "suggested_question": "Hamare paas Endura Mass ya cosmetic side pe koi current scheme ya top-up offer chal raha hai? Kya isse aap stock aur badhana chahenge?",
+    "suggested_question_en": "Do we have any current scheme or top-up offer running for Endura Mass or the cosmetic side? Would that encourage you to increase stock?",
+    "basis": "inference",
+    "evidence": [
+     {
+      "segment_id": "S15",
+      "quote": "Okay. Then let's top up three more banana jars so you don't run dry.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 50.41,
+      "end": 63.53,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": true,
+    "review_reason": "relies on inference beyond the transcript"
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "The rep did not ask which of the company's products are moving fast or slow at this store.",
+    "recommendation": "Ask the retailer to compare the movement speed of Endura Mass banana 500g against other products in the store to identify slow-moving inventory.",
+    "suggested_question": "Endura Mass banana 500 gram ke alawa kaunsa product fast move ho raha hai aur kaunsa slow?",
+    "suggested_question_en": "Apart from Endura Mass banana 500g, which of our products are moving fast and which are slow?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "competitor_activity",
+   "product_requirements",
+   "promotional_schemes",
+   "product_movement"
+  ],
+  "grounding": {
+   "recommendations": 5,
+   "recommendations_evidence_backed": 1,
+   "recommendations_needing_review": 1,
+   "evidence_total": 2,
+   "evidence_verified": 2
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.16,
+   "preprocess": 0.34,
+   "speech_to_text": 6.92,
+   "analysis": 6.9,
+   "evidence_verification": 0.01,
+   "coaching": 2.92
+  },
+  "audio_to_transcript_s": 7.26,
+  "end_to_end_s": 17.28,
+  "rtf_end_to_end": 0.182,
+  "rtf_stt": 0.073,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 7253,
+    "output_tokens": 4399,
+    "cost_usd": 0.0020739204545454546,
+    "latency_s": 6.69,
+    "attempts": 2,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3315,
+    "output_tokens": 1393,
+    "cost_usd": 0.0007724431818181818,
+    "latency_s": 2.7,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.01062,
+   "llm": 0.00285,
+   "total": 0.01347,
+   "per_audio_minute": 0.0085
+  }
+ }
+}

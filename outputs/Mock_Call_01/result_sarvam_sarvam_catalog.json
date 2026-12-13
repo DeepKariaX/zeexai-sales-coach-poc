@@ -1,0 +1,1080 @@
+{
+ "visit_id": "Mock_Call_01",
+ "processed_at": "2026-12-12T01:15:54+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "sarvam",
+  "llm_model": "sarvam-105b",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "catalog",
+  "settings_overrides": "stt.keyterms_extra=[Paracip, Omnigel, Nicotex, Endura Mass, ORSL, Rebalanz, Omron, Dr Morepen, Accusure, Veet]"
+ },
+ "audio": {
+  "file": "Mock_Call_01.m4a",
+  "duration_s": 83.09,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1349478,
+  "quality": {
+   "mean_volume_db": -26.4,
+   "peak_volume_db": -4.3,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "a1d07182a471cf7499b4baabc50ab35f89267c906a9f76f47387064628a36fa6"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.79,
+    "end": 2.17,
+    "text": "Hey hi Satya, good morning.",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.37,
+    "end": 4.21,
+    "text": "Hi Rajdeep, good morning. How are you?",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.53,
+    "end": 5.77,
+    "text": "Hey, I'm doing good. How are you?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 5.77,
+    "end": 6.49,
+    "text": "I am fine.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 6.77,
+    "end": 22.29,
+    "text": "Okay. So today I have very tight schedule. I have to go to thirty stores. And let's quickly do a checkup. So how much Paracip six fifty and Paracip five hundred is there in stock right now?",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 17.15,
+    "end": 17.49,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 22.01,
+    "end": 31.67,
+    "text": "Yeah, I think Paracip six fifty I having eighteen strips left. And coming to Paracip five hundred, I think twenty five strips is left.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.43,
+    "end": 23.99,
+    "text": "Yeah, I think Paracip.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 24.43,
+    "end": 34.91,
+    "text": "safety I have having eighteen strips left and coming to Paracip five hundred I think twenty five strips is left. Okay, eighteen and twenty five is it? Okay.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 32.31,
+    "end": 32.63,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 34.31,
+    "end": 34.79,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 35.23,
+    "end": 41.03,
+    "text": "And what about this Omnigel? How many bottles of fifty five ml are there? Omnigel.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 36.45,
+    "end": 46.09,
+    "text": "Omni spray, how many bottles of 55 ml are there? Omni spray 55 ml, I have six bottles left and 35 ml, four bottles are left.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 41.49,
+    "end": 42.25,
+    "text": "50 ml came.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 44.87,
+    "end": 48.85,
+    "text": "Four bottles are left. Okay, 35 ml four bottle then better.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 46.61,
+    "end": 53.67,
+    "text": "Okay, thirty five ml four bottles. Then better send me ten more for fifty ml and.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 49.93,
+    "end": 50.33,
+    "text": "10.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 50.71,
+    "end": 53.51,
+    "text": "of 50 ml and.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 54.27,
+    "end": 56.13,
+    "text": "Moving to the pen strip.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 54.61,
+    "end": 56.65,
+    "text": "Moving to the pen spray.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 56.53,
+    "end": 56.93,
+    "text": "Hmm.",
+    "flags": [],
+    "id": "S21"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 56.87,
+    "end": 58.91,
+    "text": "I also need fastly in this week.",
+    "flags": [],
+    "id": "S22"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 59.49,
+    "end": 69.95,
+    "text": "Okay, okay. Okay, then I will add ten bottles of fifty five ml. uh So roughly how many pieces will you sell in a month?",
+    "flags": [],
+    "id": "S23"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 69.95,
+    "end": 75.07,
+    "text": "I think around one hundred twenty pieces a month I'll be selling.",
+    "flags": [],
+    "id": "S24"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 72.37,
+    "end": 72.85,
+    "text": "Oh.",
+    "flags": [],
+    "id": "S25"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 75.89,
+    "end": 83.19,
+    "text": "Okay then I'll order that in the app and thank you Satya, thank you. Thank you Rajat, thank you.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S26"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 78.01,
+    "end": 80.89,
+    "text": "And thank you Satya. Thank you.",
+    "flags": [
+     "overlap",
+     "possible_duplicate"
+    ],
+    "id": "S27"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 80.99,
+    "end": 82.15,
+    "text": "Haan thank you Raj thank you.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S28"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces products (Paracip, Omnigel), checks stock levels, asks for monthly sales volume, and mentions ordering in the app."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Responds to stock inquiries, requests replenishment (10 more 50 ml bottles), and provides monthly sales volume estimate."
+  }
+ ],
+ "visit_summary": "The sales representative visited retailer Satya (SPK_1) for a quick stock check. The rep inquired about Paracip 650 and 500 strip availability, as well as Omnigel 55 ml and 35 ml bottle stock. The retailer reported specific stock levels and requested 10 more bottles of 50 ml Omnigel. The rep then asked for monthly sales volume, the retailer estimated 120 pieces per month, and the rep committed to placing an order via the app.",
+ "summary": {
+  "visit_score": 33.3,
+  "totals": {
+   "covered": 2,
+   "incomplete": 1,
+   "missed": 5,
+   "not_applicable": 2
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 3,
+  "talk_share": {
+   "sales_rep": 0.6,
+   "retailer": 0.4
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The rep did not ask about the store's overall business or sales performance, and the retailer did not bring it up.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "missed",
+   "rationale": "The rep did not ask which products or categories patients/customers are currently asking for.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep asked for stock levels of Paracip 650, Paracip 500, and Omnigel sizes, and retailer gave concrete numbers.",
+   "retailer_response": "Paracip 650: 18 strips; Paracip 500: 25 strips; Omnigel 55 ml: 6 bottles; Omnigel 35 ml: 4 bottles.",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "So how much Paracip six fifty and Paracip five hundred is there in stock right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.77,
+     "end": 22.29,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S07",
+     "quote": "Yeah, I think Paracip six fifty I having eighteen strips left. And coming to Paracip five hundred, I think twenty five strips is left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "Rep did not ask about competing brands or their activities, and retailer did not mention any.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "not_applicable",
+   "rationale": "No discussion of price, margin, MRP, or discount occurred.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "incomplete",
+   "rationale": "The retailer mentioned needing 10 more 50 ml bottles quickly, but the rep did not explore new SKUs or pack sizes beyond this replenishment request.",
+   "retailer_response": "I also need fastly in this week... send me ten more for fifty ml",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "send me ten more for fifty ml",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 46.61,
+     "end": 53.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "missed",
+   "rationale": "No schemes or offers were communicated or discussed.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "missed",
+   "rationale": "Rep did not ask which company products are moving fast or slow, and retailer did not provide such specifics beyond stock levels.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "No objections or concerns were raised by the retailer, and nothing suggests one.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "Rep explicitly asked for monthly sales volume which informed ordering, and retailer provided a commitment of 120 pieces/month. Rep then committed to ordering 10 bottles of 55 ml Omnigel in the app.",
+   "retailer_response": "Around 120 pieces a month. Requested 10 more 50 ml bottles.",
+   "evidence": [
+    {
+     "segment_id": "S23",
+     "quote": "So roughly how many pieces will you sell in a month?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 59.49,
+     "end": 69.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S24",
+     "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 69.95,
+     "end": 75.07,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "send me ten more for fifty ml",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 46.61,
+     "end": 53.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Okay then I'll order that in the app",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": true,
+     "speaker": "SPK_1",
+     "start": 17.15,
+     "end": 17.49,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How much Paracip 650 and Paracip 500 is there in stock right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S05",
+    "quote": "So how much Paracip six fifty and Paracip five hundred is there in stock right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 6.77,
+    "end": 22.29,
+    "segment_flags": []
+   },
+   "answer": "Paracip 650 has eighteen strips left and Paracip 500 has twenty five strips left.",
+   "answer_evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Yeah, I think Paracip six fifty I having eighteen strips left. And coming to Paracip five hundred, I think twenty five strips is left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "How many bottles of 55 ml are there for Omnigel?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S12",
+    "quote": "And what about this Omnigel? How many bottles of fifty five ml are there? Omnigel.",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 35.23,
+    "end": 41.03,
+    "segment_flags": [
+     "overlap"
+    ]
+   },
+   "answer": "",
+   "answer_evidence": [],
+   "checklist_item_id": "",
+   "verified": true
+  },
+  {
+   "question": "Roughly how many pieces will you sell in a month?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S23",
+    "quote": "So roughly how many pieces will you sell in a month?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 59.49,
+    "end": 69.95,
+    "segment_flags": []
+   },
+   "answer": "Around one hundred twenty pieces a month.",
+   "answer_evidence": [
+    {
+     "segment_id": "S24",
+     "quote": "I think around one hundred twenty pieces a month I'll be selling.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 69.95,
+     "end": 75.07,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Paracip 650",
+   "detail": "Sales rep asked for stock availability.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "Paracip six fifty",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.77,
+     "end": 22.29,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Paracip 500",
+   "detail": "Sales rep asked for stock availability.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "Paracip five hundred",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.77,
+     "end": 22.29,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Omnigel",
+   "detail": "Sales rep asked for stock availability of 55 ml bottles.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "Omnigel",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 35.23,
+     "end": 41.03,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Paracip 650",
+   "detail": "Retailer reported 18 strips left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Paracip six fifty I having eighteen strips left",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Paracip 500",
+   "detail": "Retailer reported 25 strips left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Paracip five hundred, I think twenty five strips is left",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 22.01,
+     "end": 31.67,
+     "segment_flags": [
+      "overlap",
+      "possible_duplicate"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Omnigel 55 ml",
+   "detail": "Retailer reported 6 bottles left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Omni spray 55 ml, I have six bottles left",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.45,
+     "end": 46.09,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Omnigel 35 ml",
+   "detail": "Retailer reported 4 bottles left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "35 ml, four bottles are left",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.45,
+     "end": 46.09,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "",
+   "detail": "Retailer requested 10 more bottles of 50 ml Omnigel to be sent quickly this week.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "send me ten more for fifty ml",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 46.61,
+     "end": 53.67,
+     "segment_flags": [
+      "overlap"
+     ]
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "",
+   "detail": "Sales rep committed to ordering 10 bottles of 55 ml Omnigel in the app.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Okay then I'll order that in the app",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": true,
+     "speaker": "SPK_1",
+     "start": 17.15,
+     "end": 17.49,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "",
+   "detail": "Retailer estimated monthly sales of roughly 120 pieces.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S24",
+     "quote": "around one hundred twenty pieces a month I'll be selling",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 69.95,
+     "end": 75.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 20,
+  "evidence_verified": 20,
+  "evidence_re_anchored": 2,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You efficiently checked stock levels and closed an order for Omnigel, but you missed key opportunities to understand the store's overall performance and customer demand trends. Next time, proactively ask about business performance and current patient demand to build stronger relationships and identify upsell potential.",
+  "strengths": [
+   {
+    "text": "You effectively verified stock availability for key products and secured a replenishment commitment.",
+    "evidence": [
+     {
+      "segment_id": "S05",
+      "quote": "Okay. So today I have very tight schedule. I have to go to thirty stores. And let's quickly do a checkup. So how much Paracip six fifty and Paracip five hundred is there in stock right now?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 6.77,
+      "end": 22.29,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S12",
+      "quote": "And what about this Omnigel? How many bottles of fifty five ml are there? Omnigel.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 35.23,
+      "end": 41.03,
+      "segment_flags": [
+       "overlap"
+      ]
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "You successfully converted the retailer's replenishment request into a concrete order in the app.",
+    "evidence": [
+     {
+      "segment_id": "S23",
+      "quote": "Okay, then I will add ten bottles of fifty five ml. uh So roughly how many pieces will you sell in a month?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 59.49,
+      "end": 69.95,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S26",
+      "quote": "Okay then I'll order that in the app and thank you Satya, thank you.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 75.89,
+      "end": 83.19,
+      "segment_flags": [
+       "overlap",
+       "possible_duplicate"
+      ]
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "The rep did not ask about the store's overall business or sales performance, and the retailer did not bring it up.",
+    "recommendation": "Ask about the store's overall business trend to gauge health and identify if they need more support or new categories.",
+    "suggested_question": "Satya, overall business kaise chal raha hai is mahine? Last month se compare karein toh kaisa hai?",
+    "suggested_question_en": "Satya, how is the overall business doing this month compared to last month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "The rep did not ask which products or categories patients/customers are currently asking for.",
+    "recommendation": "Probe what patients are currently asking for to align future stock and promotions with actual demand.",
+    "suggested_question": "Satya, aaj kal patients kaunsa products zyada maang rahe hain? Koi specific demand chal rahi hai kya?",
+    "suggested_question_en": "Satya, which products are patients asking for most these days? Is there any specific demand running right now?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "The rep did not ask about competing brands or their activities, and the retailer did not mention any.",
+    "recommendation": "Ask which competing brands are performing better in this category to understand market share and address any competitive gaps.",
+    "suggested_question": "Satya, is category mein kaunsa competing brands achha perform kar raha hai? Aapke yahan kaunsa brand zyada chal raha hai?",
+    "suggested_question_en": "Satya, which competing brands are performing better in this category? Which brand is selling more at your store?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "The retailer mentioned needing 10 more 50 ml bottles quickly, but the rep did not explore new SKUs or pack sizes beyond this replenishment request.",
+    "recommendation": "Explore if there are other pack sizes or new SKUs they need, since they urgently requested 50 ml Omnigel this week.",
+    "suggested_question": "Satya, aapne 50 ml ki 10 bottles jaldi maangi hain. Iske alawa koi naya pack size ya SKU chahiye jo hum supply nahi kar rahe?",
+    "suggested_question_en": "Satya, you urgently requested 10 bottles of 50 ml. Apart from this, do you need any new pack sizes or SKUs that we are not currently supplying?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S16",
+      "quote": "Then better send me ten more for fifty ml and.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 46.61,
+      "end": 53.67,
+      "segment_flags": [
+       "overlap"
+      ]
+     },
+     {
+      "segment_id": "S22",
+      "quote": "I also need fastly in this week.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 56.87,
+      "end": 58.91,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "promotional_schemes",
+    "priority": "medium",
+    "observation": "No schemes or offers were communicated or discussed during the visit.",
+    "recommendation": "Introduce any current promotional schemes or offers that could help them stock more or move inventory faster.",
+    "suggested_question": "Satya, hamare paas koi current scheme ya offer chal raha hai kya jo aapke stock ya sales mein help kare?",
+    "suggested_question_en": "Satya, do we have any current scheme or offer running that could help you with your stock or sales?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "The rep did not ask which company products are moving fast or slow, and the retailer did not provide such specifics beyond stock levels.",
+    "recommendation": "Ask which of our products like Paracip or Omnigel are moving fast or slow to optimize future ordering.",
+    "suggested_question": "Satya, Paracip aur Omnigel mein se kaunsa product zyada fast move ho raha hai aur kaunsa slow?",
+    "suggested_question_en": "Satya, out of Paracip and Omnigel, which product is moving faster and which is slower?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "current_demand",
+   "competitor_activity",
+   "product_requirements",
+   "promotional_schemes",
+   "product_movement"
+  ],
+  "grounding": {
+   "recommendations": 6,
+   "recommendations_evidence_backed": 1,
+   "recommendations_needing_review": 0,
+   "evidence_total": 2,
+   "evidence_verified": 2
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.05,
+   "quality_check": 0.17,
+   "preprocess": 0.37,
+   "speech_to_text": 7.24,
+   "analysis": 4.88,
+   "evidence_verification": 0.01,
+   "coaching": 3.7
+  },
+  "audio_to_transcript_s": 7.61,
+  "end_to_end_s": 16.41,
+  "rtf_end_to_end": 0.197,
+  "rtf_stt": 0.087,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3193,
+    "output_tokens": 2899,
+    "cost_usd": 0.0011864204545454545,
+    "latency_s": 4.64,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3748,
+    "output_tokens": 1524,
+    "cost_usd": 0.0008588636363636363,
+    "latency_s": 3.42,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.00928,
+   "llm": 0.00205,
+   "total": 0.01133,
+   "per_audio_minute": 0.00818
+  }
+ }
+}

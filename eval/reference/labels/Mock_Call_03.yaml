@@ -1,0 +1,34 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_03
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: Business question evaded; own stock question unanswered; competitor brands, value and margins captured; wholesaler-price
+  objection countered with direct retailer scheme; 2 boxes. VERIFY competitor brand names by listening.
+checklist:
+  business_performance: incomplete
+  current_demand: incomplete
+  stock_availability: incomplete
+  competitor_activity: covered
+  pricing_concerns: covered
+  product_requirements: missed
+  promotional_schemes: covered
+  product_movement: missed
+  objection_handling: covered
+  order_opportunity: covered
+entities:
+  products:
+  - Nicotex
+  - Nicocip
+  - Rise
+  competitors:
+  - Nicocip
+  - Rise
+fact_categories:
+- stock_info
+- pricing
+- scheme
+- objection
+- commitment
+- competitor_mention
+- demand_signal

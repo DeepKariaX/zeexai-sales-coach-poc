@@ -1,0 +1,1157 @@
+{
+ "visit_id": "Mock_Call_03",
+ "processed_at": "2026-12-12T21:43:33+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.6-flash",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "flash36",
+  "settings_overrides": "llm.gemini.model=gemini-3.6-flash"
+ },
+ "audio": {
+  "file": "Mock_Call_03.m4a",
+  "duration_s": 138.39,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 2244626,
+  "quality": {
+   "mean_volume_db": -28.1,
+   "peak_volume_db": -5.5,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "726b63e74224826ea0403f02076601e4f9e3702c87bd7291438f626988a1f4a7"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 1.39,
+    "end": 3.13,
+    "text": "Hello sir, how is the business?",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 4.39,
+    "end": 6.41,
+    "text": "No yaar, stock isn't the issue.",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 7.15,
+    "end": 16.57,
+    "text": "Okay. Oh, because I was checking my app outside, uh you haven't replenished for two weeks now. Why? Is everything okay?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 16.73,
+    "end": 21.95,
+    "text": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.71,
+    "end": 28.43,
+    "text": "Okay. And is the stock still lying around your store or how is it?",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 29.01,
+    "end": 37.31,
+    "text": "Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 37.95,
+    "end": 42.59,
+    "text": "Okay okay. So which competition brands did you start selling?",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 42.59,
+    "end": 50.91,
+    "text": "Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 51.61,
+    "end": 60.99,
+    "text": "Okay. Rise and Nicocip. But any other nicotine competition is present in the shop right now?",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 61.19,
+    "end": 66.53,
+    "text": "I also keep a Nicosip. Nikshit near the cash drawer.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 67.41,
+    "end": 76.91,
+    "text": "Okay, got it, got it. Now but roughly like, what's the total value of that competition stock you hold right now?",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 77.17,
+    "end": 90.09,
+    "text": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams. So margins are decent.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 90.49,
+    "end": 106.83,
+    "text": "Okay okay sir. I think that would be fair enough. Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 107.37,
+    "end": 115.53,
+    "text": "If you want you can take a quick look at this uh slab dry. Uh just two boxes today.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 116.39,
+    "end": 132.23,
+    "text": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 132.71,
+    "end": 133.43,
+    "text": "It's okay.",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 132.89,
+    "end": 134.39,
+    "text": "It's okay. Let's meet.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 135.05,
+    "end": 136.59,
+    "text": "Okay okay sir, thank you.",
+    "flags": [],
+    "id": "S18"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Asks about stock replenishment, competition stock, presents company schemes (Nicotex), and asks for orders."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Discusses store stock, local wholesaler buying, competitors kept, and places an order."
+  }
+ ],
+ "visit_summary": "The sales representative visited the retailer after noticing no replenishment for two weeks. The retailer explained sourcing stock cheaper from a local wholesaler and selling competitor brands like Reach, Nicocip, and Nikshit. The rep presented a new direct retailer scheme on Nicotex beating wholesaler margins, convincing the retailer to place an order for two boxes.",
+ "summary": {
+  "visit_score": 72.0,
+  "totals": {
+   "covered": 6,
+   "incomplete": 2,
+   "missed": 2,
+   "not_applicable": 0
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "stock_availability"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 5,
+  "talk_share": {
+   "sales_rep": 0.53,
+   "retailer": 0.47
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "incomplete",
+   "rationale": "Rep asked 'how is the business?', but the retailer answered vaguely regarding stock and no clear business performance answer was provided.",
+   "retailer_response": "No, stock isn't the issue.",
+   "evidence": [
+    {
+     "segment_id": "S01",
+     "quote": "Hello sir, how is the business?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 1.39,
+     "end": 3.13,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S02",
+     "quote": "No yaar, stock isn't the issue.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 4.39,
+     "end": 6.41,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "covered",
+   "rationale": "Rep discussed competitor presence and retailer shared that customers ask for Reach and Nicocip.",
+   "retailer_response": "Customers keep asking about Reach and Nicocip.",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "customer also I keep asking about these brands mainly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "incomplete",
+   "rationale": "Rep asked why replenishment hadn't happened and if stock was lying around, but did not check specific stock levels or expiry of company products.",
+   "retailer_response": "Retailer stated getting stock from wholesaler cheaper.",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "you haven't replenished for two weeks now. Why?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 7.15,
+     "end": 16.57,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S05",
+     "quote": "And is the stock still lying around your store or how is it?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 22.71,
+     "end": 28.43,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "covered",
+   "rationale": "Rep asked which competition brands the retailer started selling and retailer named Reach, Nicocip, and Nikshit along with inventory value.",
+   "retailer_response": "Selling Reach, Nicocip, and Nikshit, holding 4500 rupees of competitor stock.",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "So which competition brands did you start selling?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 37.95,
+     "end": 42.59,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S08",
+     "quote": "Yeah mainly I start selling like Reach and Nicocip",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S10",
+     "quote": "Nikshit near the cash drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 61.19,
+     "end": 66.53,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "covered",
+   "rationale": "Price and margins were discussed: retailer mentioned cheaper wholesaler rates and competitor pack MRP/margins, which rep addressed with a scheme.",
+   "retailer_response": "Gets cheaper rates from wholesaler; competitor MRP is 110 for 9g with decent margins.",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S12",
+     "quote": "pack MRP is around one hundred ten rupees for nine grams. So margins are decent.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "Rep did not ask about new product requirements or required pack sizes/SKUs.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "Rep introduced a new direct retailer scheme on Nicotex to beat wholesaler margins and secured an order.",
+   "retailer_response": "Agreed to buy two boxes if it beats wholesaler rate.",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 90.49,
+     "end": 106.83,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S15",
+     "quote": "if it beats the wholesaler rate then I then please put two boxes",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "missed",
+   "rationale": "Rep did not ask which specific company products/SKUs are fast or slow moving at the store.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "covered",
+   "rationale": "Retailer raised buying from local wholesaler due to cheaper rate. Rep countered by offering a direct scheme that beats wholesaler margins.",
+   "retailer_response": "Retailer accepted the explanation and ordered two boxes.",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I am getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S13",
+     "quote": "our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 90.49,
+     "end": 106.83,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "Rep asked for an order of two boxes today and retailer committed to taking two boxes.",
+   "retailer_response": "Accepted order of two boxes.",
+   "evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "Uh just two boxes today.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 107.37,
+     "end": 115.53,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S15",
+     "quote": "please put two boxes so that I can check these things",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How is the business?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S01",
+    "quote": "Hello sir, how is the business?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 1.39,
+    "end": 3.13,
+    "segment_flags": []
+   },
+   "answer": "The retailer bypassed direct answer on business and mentioned stock is not the issue.",
+   "answer_evidence": [
+    {
+     "segment_id": "S02",
+     "quote": "No yaar, stock isn't the issue.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 4.39,
+     "end": 6.41,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "business_performance",
+   "verified": true
+  },
+  {
+   "question": "Why has the store not replenished for two weeks?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S03",
+    "quote": "you haven't replenished for two weeks now. Why?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 7.15,
+    "end": 16.57,
+    "segment_flags": []
+   },
+   "answer": "The retailer gets stock from a local wholesaler at a cheaper rate.",
+   "answer_evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I am getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "",
+   "verified": true
+  },
+  {
+   "question": "Which competition brands did the retailer start selling?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S07",
+    "quote": "So which competition brands did you start selling?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 37.95,
+    "end": 42.59,
+    "segment_flags": []
+   },
+   "answer": "Mainly Reach and Nicocip.",
+   "answer_evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Yeah mainly I start selling like Reach and Nicocip",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "competitor_activity",
+   "verified": true
+  },
+  {
+   "question": "Is there any other nicotine competition present in the shop right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S09",
+    "quote": "But any other nicotine competition is present in the shop right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 51.61,
+    "end": 60.99,
+    "segment_flags": []
+   },
+   "answer": "The retailer keeps Nikshit near the cash drawer.",
+   "answer_evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I also keep a Nicosip. Nikshit near the cash drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 61.19,
+     "end": 66.53,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "competitor_activity",
+   "verified": true
+  },
+  {
+   "question": "What is the total value of that competition stock held right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S11",
+    "quote": "what's the total value of that competition stock you hold right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 67.41,
+    "end": 76.91,
+    "segment_flags": []
+   },
+   "answer": "Around 4,500 rupees worth, with pack MRP around 110 rupees for 9 grams.",
+   "answer_evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "pricing_concerns",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Nicotex",
+   "detail": "Sales rep mentioned a new direct retailer scheme on Nicotex.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "new direct retailer scheme on on Nicotex.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 90.49,
+     "end": 106.83,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Reach",
+   "detail": "Retailer started selling Reach.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "start selling like Reach",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Nicocip",
+   "detail": "Retailer started selling Nicocip.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "and Nicocip",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Nikshit",
+   "detail": "Retailer keeps Nikshit near the cash drawer.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "Nikshit near the cash drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 61.19,
+     "end": 66.53,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Reach",
+   "detail": "Customers keep asking about Reach.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "customer also I keep asking about these brands mainly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Nicocip",
+   "detail": "Customers keep asking about Nicocip.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "customer also I keep asking about these brands mainly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "pricing",
+   "entity": "",
+   "detail": "Retailer gets cheaper rate from local wholesaler.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "I am getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "pricing",
+   "entity": "",
+   "detail": "Competitor stock pack MRP is around 110 rupees for 9 grams.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "their pack MRP is around one hundred ten rupees for nine grams.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "",
+   "detail": "Retailer holds around 4500 rupees worth of competitor stock.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I hold around four thousand five hundred rupees worth",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "Nicotex",
+   "detail": "Company introduced a direct retailer scheme on Nicotex that beats wholesaler margins.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 90.49,
+     "end": 106.83,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "objection",
+   "entity": "",
+   "detail": "Retailer was buying from local wholesaler because of cheaper rates.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Nicotex",
+   "detail": "Retailer agreed to buy two boxes of Nicotex under the new scheme.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "please put two boxes so that I can check these things",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 33,
+  "evidence_verified": 33,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did a fantastic job uncovering competitor stock details and successfully converted a wholesaler objection into a direct order for two boxes of Nicotex using the new scheme. To improve further, make sure to thoroughly check existing store stock/expiries and discuss overall business growth and specific SKU movement before closing the call.",
+  "strengths": [
+   {
+    "text": "Effectively handled the local wholesaler price objection by introducing the new Nicotex scheme to secure an order.",
+    "evidence": [
+     {
+      "segment_id": "S13",
+      "quote": "Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 90.49,
+      "end": 106.83,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S15",
+      "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 116.39,
+      "end": 132.23,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Probed deeply into competitor activity to understand inventory holding value and price points.",
+    "evidence": [
+     {
+      "segment_id": "S11",
+      "quote": "Now but roughly like, what's the total value of that competition stock you hold right now?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 67.41,
+      "end": 76.91,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S12",
+      "quote": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams. So margins are decent.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 77.17,
+      "end": 90.09,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "When asked about business, the retailer gave a stock-related response and overall business growth/performance was not properly explored.",
+    "recommendation": "Follow up on overall store sales trend and footfall to understand general performance beyond stock availability.",
+    "suggested_question": "Sir, overall business kaisa chal raha hai last month ke comparison mein? Is footfall increasing in your store?",
+    "suggested_question_en": "Sir, how is overall business doing compared to last month? Is footfall increasing in your store?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S01",
+      "quote": "Hello sir, how is the business?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 1.39,
+      "end": 3.13,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S02",
+      "quote": "No yaar, stock isn't the issue.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 4.39,
+      "end": 6.41,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "stock_availability",
+    "priority": "high",
+    "observation": "Although you asked if stock was lying around, you did not verify current stock counts or check for near-expiry products of your company's range.",
+    "recommendation": "Perform a physical audit or ask explicitly for unit counts of your Nicotex SKUs to prevent stock-outs.",
+    "suggested_question": "Sir, Nicotex ki abhi kitni quantity bachi hai dukaan pe, aur koi expiry close to nahi hai?",
+    "suggested_question_en": "Sir, how much Nicotex stock do you currently have on hand, and are any units near expiry?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S05",
+      "quote": "Okay. And is the stock still lying around your store or how is it?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 22.71,
+      "end": 28.43,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "Did not check which specific Nicotex flavors or SKUs are moving fast versus slow.",
+    "recommendation": "Ask about SKU-level movement so you can optimize future order suggestions based on customer demand.",
+    "suggested_question": "Nicotex mein kaunsa flavor ya pack sabse fast nikal raha hai, aur kaunsa slow hai?",
+    "suggested_question_en": "Which flavor or pack size of Nicotex is moving fastest for you, and which is slow?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 42.59,
+      "end": 50.91,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "Did not ask if the retailer requires any additional product variants or pack sizes to compete with competitor offerings like Reach and Nicocip.",
+    "recommendation": "Inquire if there are specific pack sizes or product formats the retailer needs that are currently missing from your range.",
+    "suggested_question": "Ji sir, jaise aapne Reach aur Nicocip rakha hai, kya hamare portfolio se koi specific pack size ya variant aapko chahiye?",
+    "suggested_question_en": "Sir, since you are stocking Reach and Nicocip, is there any specific pack size or variant from our portfolio that you need?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 42.59,
+      "end": 50.91,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "stock_availability",
+   "product_movement",
+   "business_performance"
+  ],
+  "grounding": {
+   "recommendations": 4,
+   "recommendations_evidence_backed": 4,
+   "recommendations_needing_review": 0,
+   "evidence_total": 5,
+   "evidence_verified": 5
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.06,
+   "quality_check": 0.28,
+   "preprocess": 0.55,
+   "speech_to_text": 6.77,
+   "analysis": 13.86,
+   "evidence_verification": 0.01,
+   "coaching": 6.87
+  },
+  "audio_to_transcript_s": 7.319999999999999,
+  "end_to_end_s": 28.42,
+  "rtf_end_to_end": 0.205,
+  "rtf_stt": 0.049,
+  "llm_usage": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 1766,
+    "output_tokens": 3658,
+    "cost_usd": 0.015042,
+    "latency_s": 13.86
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 2803,
+    "output_tokens": 1292,
+    "cost_usd": 0.00694725,
+    "latency_s": 6.87
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.01546,
+   "llm": 0.02199,
+   "total": 0.03745,
+   "per_audio_minute": 0.01624
+  }
+ }
+}

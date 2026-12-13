@@ -1,0 +1,30 @@
+# Reference transcript DRAFT for Mock_Call_06, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_06.txt
+SPK_0: Hey Hi Sir, how are you?
+SPK_1: Yeah, I am fine. And what about you?
+SPK_0: Yeah, I'm doing good. Thank you. Actually, I wanted to check on.
+SPK_0: The vanilla and chocolate. Sorry, not vanilla and chocolate. Before we check vanilla and chocolate, I wanted to check about our Endura Mass banana, 500 grams. So how many jars?
+SPK_0: And what what is the manufacturing date for that Indiramas banana fan? So you want to check.
+SPK_1: Indiramas Banana fan. So you want to check no?
+SPK_0: Yeah.
+SPK_1: So yeah, I think for one and a five hundred gram I having three jars here in my stock.
+SPK_0: Okay.
+SPK_0: Okay.
+SPK_1: And the manufacturing date is around July, two zero two six.
+SPK_0: Okay, so three jars of the 500 grams pack.
+SPK_1: Hmm.
+SPK_0: O.
+SPK_0: Okay. Then let's top up three more banana jars so you don't run dry. Also on your cosmetic side, which hair removal cream is your primary seller right now?
+SPK_1: Yeah, for that I have been beat.
+SPK_0: Okay.
+SPK_1: We hands down.
+SPK_0: No.
+SPK_1: And almost eight out of ten customer asking for V directly.
+SPK_0: Oh, is it? Okay, okay, got it. Then Wheat is your primary brand then?
+SPK_1: Yeah.
+SPK_0: Yeah.
+SPK_1: I think so.
+SPK_0: Okay. Okay then I've added those three banana five hundred gram jars to your bill. Anything else do you want anything? No no.
+SPK_1: No no no, it's okay for me.
+SPK_0: Okay, thank you sir.

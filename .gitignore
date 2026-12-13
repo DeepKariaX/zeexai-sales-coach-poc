@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+outputs/uploads/
+outputs/coach.db
+# assessment material supplied by ZeexAI: not ours to publish
+Mock call recordings/
+Mock call recordings.zip
+ZeexAI_Sales_Coach_POC_Assessment_with_Reference.pdf
+# demo recordings go to Google Drive, not git
+demo/
+*.webm
+*.mp4

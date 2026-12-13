@@ -1,0 +1,1193 @@
+{
+ "visit_id": "Mock_Call_10",
+ "processed_at": "2026-12-12T21:46:55+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.6-flash",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "flash36",
+  "settings_overrides": "llm.gemini.model=gemini-3.6-flash"
+ },
+ "audio": {
+  "file": "Mock_Call_10.m4a",
+  "duration_s": 102.04,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1656150,
+  "quality": {
+   "mean_volume_db": -27.0,
+   "peak_volume_db": -4.5,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "1515675cd06541884df4e8e7ec9fd8cdf8f952161ff8f06890af15ace473fa2d"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.91,
+    "end": 1.99,
+    "text": "Hello sir, good morning.",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.31,
+    "end": 3.85,
+    "text": "Yeah, good morning, good morning.",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.31,
+    "end": 6.59,
+    "text": "So how was the week? Hope it started well.",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 6.59,
+    "end": 8.53,
+    "text": "Yeah, I'm earning chill.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 9.01,
+    "end": 17.39,
+    "text": "Okay, nice, nice. So, I wanted to know if VC Cooler is running fine for beverages?",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 18.79,
+    "end": 22.29,
+    "text": "Viscous. Yes, it is running chill.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.95,
+    "end": 34.07,
+    "text": "Okay okay. So great. I think that is fine. Then let me check for ORSL first. So how much stock is available right now for ORSL?",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 33.57,
+    "end": 36.43,
+    "text": "ORSL stock is around 45 pegs right now.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 36.59,
+    "end": 41.77,
+    "text": "Okay okay. And what was your net PTR with GST?",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 41.77,
+    "end": 46.57,
+    "text": "My net BTR GST is thirty five rupees or thirty five rupees.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 46.21,
+    "end": 48.21,
+    "text": "35 rupees okay okay.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 47.05,
+    "end": 47.61,
+    "text": "Yeah yeah.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 49.09,
+    "end": 55.81,
+    "text": "Okay noted. And what about Parasil 650 and Omni gel 30 gram?",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 55.99,
+    "end": 60.15,
+    "text": "Parasil 650 is having 30 strips left.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 60.15,
+    "end": 60.57,
+    "text": "Yeah.",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 60.23,
+    "end": 64.39,
+    "text": "And Omnigel 30 gram has 10 tubes.",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 64.73,
+    "end": 66.11,
+    "text": "S T N tubes okay.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 67.21,
+    "end": 82.73,
+    "text": "So, let's add one box of Omni Gel thirty grams today because there is a ten plus one scheme on it. Also, lastly, which thermometer brands are you actively selling right now?",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 82.99,
+    "end": 86.07,
+    "text": "Mainly doctor Morphine and Acusure.",
+    "flags": [],
+    "id": "S19"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 86.67,
+    "end": 89.55,
+    "text": "Okay, Doctor Morfin and Accuser, that's perfect.",
+    "flags": [],
+    "id": "S20"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 88.59,
+    "end": 89.11,
+    "text": "That's more.",
+    "flags": [],
+    "id": "S21"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 89.95,
+    "end": 97.07,
+    "text": "Okay then I've added Omni Gel order with the scheme. That's good and do you need anything else?",
+    "flags": [],
+    "id": "S22"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 97.07,
+    "end": 98.31,
+    "text": "No no no no, fine.",
+    "flags": [],
+    "id": "S23"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 98.57,
+    "end": 100.23,
+    "text": "Okay, thank you. Have a great day.",
+    "flags": [],
+    "id": "S24"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 100.27,
+    "end": 101.11,
+    "text": "Okay, thank you.",
+    "flags": [],
+    "id": "S25"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Asks for stock levels of products (ORSL, Parasil 650, Omni gel), pitches schemes (10+1 on Omni gel 30g), and books orders."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Answers stock queries, provides PTR details, confirms existing inventory, and responds to order suggestions."
+  }
+ ],
+ "visit_summary": "The sales representative checked the stock of ORSL, Parasil 650, and Omni gel 30g, as well as PTR details. They pitched a 10+1 scheme on Omni gel 30g and added one box to the order. The representative also asked about active thermometer brands selling at the store.",
+ "summary": {
+  "visit_score": 69.6,
+  "totals": {
+   "covered": 6,
+   "incomplete": 0,
+   "missed": 3,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "current_demand"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 7,
+  "talk_share": {
+   "sales_rep": 0.69,
+   "retailer": 0.31
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "covered",
+   "rationale": "Rep asked how the week started, and the retailer gave an answer about how business is going.",
+   "retailer_response": "Retailer mentioned business/earnings are chill/fine.",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "So how was the week?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 4.31,
+     "end": 6.59,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S04",
+     "quote": "Yeah, I'm earning chill.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 6.59,
+     "end": 8.53,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "missed",
+   "rationale": "Rep did not ask about current patient/customer demand or product trends.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep checked stock for ORSL, Parasil 650, and Omni gel 30g, getting concrete quantity counts for all.",
+   "retailer_response": "Retailer reported 45 packs of ORSL, 30 strips of Parasil 650, and 10 tubes of Omni gel 30g in stock.",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "how much stock is available right now for ORSL?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 22.95,
+     "end": 34.07,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S08",
+     "quote": "ORSL stock is around 45 pegs right now.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 33.57,
+     "end": 36.43,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "Parasil 650 is having 30 strips left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 55.99,
+     "end": 60.15,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "Omnigel 30 gram has 10 tubes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 60.23,
+     "end": 64.39,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "covered",
+   "rationale": "Rep asked which thermometer brands the retailer is actively selling, and retailer named Dr. Morepen and AccuSur.",
+   "retailer_response": "Retailer sells Dr. Morepen and AccuSur thermometers.",
+   "evidence": [
+    {
+     "segment_id": "S18",
+     "quote": "which thermometer brands are you actively selling right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 67.21,
+     "end": 82.73,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S19",
+     "quote": "Mainly doctor Morphine and Acusure.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 82.99,
+     "end": 86.07,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "covered",
+   "rationale": "Rep asked about net PTR with GST and captured the retailer's response of 35 rupees.",
+   "retailer_response": "Net PTR with GST is 35 rupees.",
+   "evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "what was your net PTR with GST?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 36.59,
+     "end": 41.77,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S10",
+     "quote": "My net BTR GST is thirty five rupees",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 41.77,
+     "end": 46.57,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "Rep did not ask what new products, SKUs, or pack sizes the retailer needs.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "Rep communicated a 10+1 scheme on Omni Gel 30g and booked an order box based on it.",
+   "retailer_response": "Retailer agreed to adding one box of Omni gel 30g under the scheme.",
+   "evidence": [
+    {
+     "segment_id": "S18",
+     "quote": "let's add one box of Omni Gel thirty grams today because there is a ten plus one scheme on it.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 67.21,
+     "end": 82.73,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S22",
+     "quote": "I've added Omni Gel order with the scheme.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 89.95,
+     "end": 97.07,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "missed",
+   "rationale": "Rep did not ask which specific products of the company are moving fast or slow.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "No objections were raised by the retailer during the visit.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "Rep suggested adding one box of Omni Gel 30g, added it to the order, and confirmed if anything else was needed.",
+   "retailer_response": "Retailer agreed to the order for Omni Gel 30g box and confirmed no other order was needed.",
+   "evidence": [
+    {
+     "segment_id": "S18",
+     "quote": "let's add one box of Omni Gel thirty grams today",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 67.21,
+     "end": 82.73,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S22",
+     "quote": "do you need anything else?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 89.95,
+     "end": 97.07,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S23",
+     "quote": "No no no no, fine.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 97.07,
+     "end": 98.31,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How was the week?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S03",
+    "quote": "So how was the week?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 4.31,
+    "end": 6.59,
+    "segment_flags": []
+   },
+   "answer": "The week is going fine/chill.",
+   "answer_evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "Yeah, I'm earning chill.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 6.59,
+     "end": 8.53,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "business_performance",
+   "verified": true
+  },
+  {
+   "question": "Is the VC Cooler running fine for beverages?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S05",
+    "quote": "VC Cooler is running fine for beverages?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 9.01,
+    "end": 17.39,
+    "segment_flags": []
+   },
+   "answer": "Yes, it is running chill.",
+   "answer_evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Viscous. Yes, it is running chill.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 18.79,
+     "end": 22.29,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "",
+   "verified": true
+  },
+  {
+   "question": "How much stock is available right now for ORSL?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S07",
+    "quote": "how much stock is available right now for ORSL?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 22.95,
+    "end": 34.07,
+    "segment_flags": []
+   },
+   "answer": "Around 45 packs are available.",
+   "answer_evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "ORSL stock is around 45 pegs right now.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 33.57,
+     "end": 36.43,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "What was your net PTR with GST?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S09",
+    "quote": "what was your net PTR with GST?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 36.59,
+    "end": 41.77,
+    "segment_flags": []
+   },
+   "answer": "Net PTR with GST is 35 rupees.",
+   "answer_evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "My net BTR GST is thirty five rupees",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 41.77,
+     "end": 46.57,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "pricing_concerns",
+   "verified": true
+  },
+  {
+   "question": "What about Parasil 650 and Omni gel 30 gram stock?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S13",
+    "quote": "And what about Parasil 650 and Omni gel 30 gram?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 49.09,
+    "end": 55.81,
+    "segment_flags": []
+   },
+   "answer": "30 strips of Parasil 650 and 10 tubes of Omnigel 30g left.",
+   "answer_evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "Parasil 650 is having 30 strips left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 55.99,
+     "end": 60.15,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "Omnigel 30 gram has 10 tubes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 60.23,
+     "end": 64.39,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Which thermometer brands are you actively selling right now?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S18",
+    "quote": "which thermometer brands are you actively selling right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 67.21,
+    "end": 82.73,
+    "segment_flags": []
+   },
+   "answer": "Mainly Dr. Morepen and AccuSur.",
+   "answer_evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "Mainly doctor Morphine and Acusure.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 82.99,
+     "end": 86.07,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "competitor_activity",
+   "verified": true
+  },
+  {
+   "question": "Do you need anything else?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S22",
+    "quote": "do you need anything else?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 89.95,
+    "end": 97.07,
+    "segment_flags": []
+   },
+   "answer": "No, nothing else needed.",
+   "answer_evidence": [
+    {
+     "segment_id": "S23",
+     "quote": "No no no no, fine.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 97.07,
+     "end": 98.31,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "ORSL",
+   "detail": "ORSL product mentioned during stock check.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "let me check for ORSL first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 22.95,
+     "end": 34.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Parasil 650",
+   "detail": "Parasil 650 product mentioned during stock check.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "And what about Parasil 650",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 49.09,
+     "end": 55.81,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Omni gel 30 gram",
+   "detail": "Omni gel 30 gram product mentioned during stock check and order pitch.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Omni gel 30 gram?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 49.09,
+     "end": 55.81,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Dr Morepen",
+   "detail": "Retailer actively sells Dr. Morepen thermometers.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "Mainly doctor Morphine",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 82.99,
+     "end": 86.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "AccuSur",
+   "detail": "Retailer actively sells AccuSur thermometers.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S19",
+     "quote": "and Acusure.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 82.99,
+     "end": 86.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "ORSL",
+   "detail": "Retailer has around 45 packs of ORSL in stock.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "ORSL stock is around 45 pegs right now.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 33.57,
+     "end": 36.43,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Parasil 650",
+   "detail": "Retailer has 30 strips of Parasil 650 left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "Parasil 650 is having 30 strips left.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 55.99,
+     "end": 60.15,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Omni gel 30 gram",
+   "detail": "Retailer has 10 tubes of Omni gel 30g left.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "Omnigel 30 gram has 10 tubes.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 60.23,
+     "end": 64.39,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "pricing",
+   "entity": "ORSL",
+   "detail": "Net PTR with GST is 35 rupees.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "My net BTR GST is thirty five rupees",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 41.77,
+     "end": 46.57,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "Omni gel 30 gram",
+   "detail": "10 plus 1 scheme available on Omni gel 30 gram.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S18",
+     "quote": "there is a ten plus one scheme on it.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 67.21,
+     "end": 82.73,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Omni gel 30 gram",
+   "detail": "Sales rep added one box of Omni gel 30g to the order under scheme.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S22",
+     "quote": "I've added Omni Gel order with the scheme.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 89.95,
+     "end": 97.07,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 33,
+  "evidence_verified": 33,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You maintained a polite tone, thoroughly checked inventory across key SKUs, and successfully closed an order for Omni Gel using a 10+1 scheme. To further strengthen your sales calls, probe into customer demand patterns and stock movement dynamics so you can uncover hidden replenishment needs.",
+  "strengths": [
+   {
+    "text": "Effectively leveraged a promotional scheme (10+1 on Omni Gel 30g) to secure a replenishment order.",
+    "evidence": [
+     {
+      "segment_id": "S18",
+      "quote": "So, let's add one box of Omni Gel thirty grams today because there is a ten plus one scheme on it.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 67.21,
+      "end": 82.73,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Conducted a detailed inventory audit across multiple key products (ORSL, Parasil 650, Omni Gel).",
+    "evidence": [
+     {
+      "segment_id": "S07",
+      "quote": "So how much stock is available right now for ORSL?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 22.95,
+      "end": 34.07,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S13",
+      "quote": "And what about Parasil 650 and Omni gel 30 gram?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 49.09,
+      "end": 55.81,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "Did not ask about current patient or customer demand trends during the visit.",
+    "recommendation": "Ask the chemist which patient inquiries or seasonal symptom trends are currently driving footfall in the store.",
+    "suggested_question": "Sir, in recent days, which symptoms or seasonal products are customers asking for the most?",
+    "suggested_question_en": "Sir, in recent days, which symptoms or seasonal products are customers asking for the most?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "Checked stock levels (e.g., 45 packs of ORSL, 30 strips of Parasil 650) but did not ask how quickly these specific products are moving.",
+    "recommendation": "Follow up stock checks by asking which SKUs are moving fast versus slow to identify reorder timing.",
+    "suggested_question": "You mentioned having 45 packs of ORSL and 30 strips of Parasil 650—how fast are these moving right now, and when do you expect to reorder?",
+    "suggested_question_en": "You mentioned having 45 packs of ORSL and 30 strips of Parasil 650—how fast are these moving right now, and when do you expect to reorder?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "ORSL stock is around 45 pegs right now.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 33.57,
+      "end": 36.43,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S14",
+      "quote": "Parasil 650 is having 30 strips left.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 55.99,
+      "end": 60.15,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "Did not inquire if the retailer needs additional pack sizes or missing SKUs from the portfolio.",
+    "recommendation": "Ask the retailer if there are any specific pack sizes or missing SKUs they require to meet patient demand.",
+    "suggested_question": "Are there any specific pack sizes or product variants in our range that you feel are missing in your store?",
+    "suggested_question_en": "Are there any specific pack sizes or product variants in our range that you feel are missing in your store?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "current_demand",
+   "product_movement",
+   "product_requirements"
+  ],
+  "grounding": {
+   "recommendations": 3,
+   "recommendations_evidence_backed": 1,
+   "recommendations_needing_review": 0,
+   "evidence_total": 2,
+   "evidence_verified": 2
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.15,
+   "preprocess": 0.32,
+   "speech_to_text": 7.28,
+   "analysis": 14.63,
+   "evidence_verification": 0.02,
+   "coaching": 4.23
+  },
+  "audio_to_transcript_s": 7.6000000000000005,
+  "end_to_end_s": 26.68,
+  "rtf_end_to_end": 0.261,
+  "rtf_stt": 0.071,
+  "llm_usage": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 1894,
+    "output_tokens": 3866,
+    "cost_usd": 0.015918,
+    "latency_s": 14.63
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-3.6-flash",
+    "input_tokens": 2972,
+    "output_tokens": 920,
+    "cost_usd": 0.005679,
+    "latency_s": 4.23
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.0114,
+   "llm": 0.0216,
+   "total": 0.033,
+   "per_audio_minute": 0.0194
+  }
+ }
+}

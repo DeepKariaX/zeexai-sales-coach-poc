@@ -1,0 +1,103 @@
+# All tunables live here. Secrets live in .env. Env vars STT_ENGINE / LLM_PROVIDER override the two switches below.
+
+stt:
+  engine: sarvam                 # sarvam | gemini
+  num_speakers: 2                # diarization hint; null lets the engine decide
+  keyterms_extra: []             # added to checklist stt_keyterms, e.g. the client's product catalog / SKU master
+  low_density_chars_per_s: 2.0   # segment flagged "possible_unrecognised_speech" below this (normal speech ~10-15)
+  overlap_flag_s: 0.5            # adjacent segments of different speakers overlapping more than this -> "overlap"
+  overlap_min_segment_s: 1.0     # shorter segments (backchannels like "okay") do not count as overlaps
+  duplicate_min_chars: 20        # text repeated in a nearby segment (ASR echo of overlapped speech) ...
+  duplicate_ratio: 90            # ... with rapidfuzz partial_ratio >= this -> "possible_duplicate"
+  duplicate_lookback: 3          # how many previous segments to compare against
+  sarvam:
+    model: saaras:v4
+    mode: codemix                # codemix keeps English words (brands, numbers) in Latin script
+    poll_interval_s: 4           # pay-as-you-go batch limit is 20 requests/min
+    timeout_s: 1800
+    max_keyterms: 50
+  gemini:
+    model: gemini-3.8-flash
+    thinking_level: low          # minimal | low | medium | high | null (model default); see llm.gemini
+    inline_max_mb: 18            # above this the file goes through the Files API (request limit 20 MB)
+
+llm:
+  provider: gemini               # sarvam | gemini | claude. gemini won on accuracy in the 10-call benchmark (docs/ARCHITECTURE.md s.3.2);
+                                 # sarvam runs with only the STT key (set LLM_PROVIDER=sarvam in .env)
+  temperature: 0                 # Gemini only; Claude 5.x models reject sampling params
+  max_retries: 1                 # re-ask once if a response fails schema validation (sarvam)
+  gemini:
+    model: gemini-3.6-flash      # 3.8 Flash returned 503 'high demand' and took 38-63 s per analysis call on 12-13 Dec 2026
+    thinking_level: low          # minimal | low | medium | high | null (model default = dynamic; measured 63 s + 50 s per call)
+  sarvam:
+    model: sarvam-105b
+    reasoning_effort: null       # null = reasoning off | low | medium | high | max
+                                 # measured on a 67 s call: off 3.4-4.2 s; low/medium 29-52 s, ~14k reasoning tokens, sometimes runaway
+    temperature: 0.2
+    max_tokens: 16000            # reasoning tokens count as output
+    response_format: none        # none | json_object | json_schema  (strict json_schema degenerated in tests, Dec 2026)
+  claude:
+    model: claude-opus-5-5
+    effort: medium               # low | medium | high | xhigh | max
+    max_tokens: 16000
+    fallbacks: default           # server-side refusal fallback; set null to disable
+
+audio:
+  allowed_ext: [.m4a, .wav, .mp3, .aac, .ogg, .opus, .flac, .webm, .mp4, .amr]
+  min_duration_s: 3
+  max_duration_s: 7200           # Sarvam batch limit: 2 h per file
+  max_bytes: 524288000           # 500 MB
+  sample_rate: 16000
+  # speechnorm: 0.46 s vs loudnorm 6.2 s on a 141 s file (measured Dec 2026, i7-1185G7); similar purpose
+  filter: "highpass=f=80,speechnorm=e=6.25:r=0.00001:l=1"
+  quality:
+    silence_threshold_db: -40
+    silence_min_s: 0.5
+    quiet_mean_db: -40
+    clipping_peak_db: -0.1
+    max_silence_ratio: 0.6
+
+grounding:
+  match_threshold: 85            # rapidfuzz partial_ratio needed for a quote to count as verified
+  exact_match_below_chars: 6     # shorter quotes must match exactly
+  neighbour_window_penalty: 3    # quotes spanning adjacent segments are accepted with this score penalty
+  status_credit: {covered: 1.0, incomplete: 0.5, missed: 0.0}   # not_applicable is excluded from the score
+
+followup:
+  repeated_gap_window: 3         # alert when a high-priority item is a gap in this many consecutive visits
+  low_score_threshold: 50        # alert when visit score falls below this
+  adoption_alert_threshold: 0.4  # alert when share of implemented recommendations falls below this
+  min_recs_for_adoption_alert: 3
+
+eval:
+  entity_match_threshold: 85     # rapidfuzz ratio for matching predicted vs gold product/competitor names
+  projection_hours: [1000, 10000]
+  min_comparable_calls: 5        # runs with fewer calls are marked indicative-only in the results
+
+pricing:                         # verify before budgeting; sources in docs/ARCHITECTURE.md
+  usd_inr: 88                    # assumption, only used to convert Sarvam INR prices
+  sarvam_inr_per_min:            # pay-as-you-go, excl. GST (sarvam.ai/api-pricing, Dec 2026)
+    batch_diarized: 0.59
+    rest: 0.49
+  inr_per_million_tokens:        # [input, output]; converted with usd_inr (sarvam.ai/api-pricing, intro price to end-2026)
+    sarvam-105b: [10.0, 25.0]
+  usd_per_million_tokens:        # [input, output]
+    gemini-3.8-flash: [0.75, 3.75]     # promo price valid to 31 Dec 2026; doubles 1 Jan 2027
+    gemini-3.6-flash: [0.75, 3.75]
+    gemini-3.5-flash-lite: [0.30, 2.50]
+    gemini-transcribe-1: [1.25, 7.50]
+    claude-opus-5-5: [4.00, 20.00]
+    claude-opus-5: [5.00, 25.00]       # possible refusal-fallback targets
+    claude-opus-4-8: [5.00, 25.00]
+    claude-sonnet-5-5: [2.00, 10.00]
+    claude-sonnet-5: [2.00, 10.00]
+    claude-haiku-5-5: [0.10, 0.50]
+
+paths:                           # relative to the project root
+  checklist: config/checklist.yaml
+  prompts: config/prompts.yaml
+  simulation: config/simulation.yaml
+  samples: Mock call recordings      # recordings offered in the UI picker
+  outputs: outputs
+  db: outputs/coach.db
+  reference: eval/reference

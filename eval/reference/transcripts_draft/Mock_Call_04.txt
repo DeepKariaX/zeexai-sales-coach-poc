@@ -1,0 +1,22 @@
+# Reference transcript DRAFT for Mock_Call_04, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_04.txt
+SPK_0: Hey hi Satyam.
+SPK_1: Hi Rajdeep.
+SPK_0: Yeah, how are you?
+SPK_1: Fine and whatever you do.
+SPK_0: I'm doing good, thank you. Actually, I wanted to ask whether you need Nicotex refill for this week.
+SPK_1: Not today, yaar. I have already enough Nicotex stock inside from the last week bills, so I don't need now.
+SPK_0: Okay okay no worries. Since you already have stock for the brand, we'll skip billing today. Also I wanted to tell you that I see a brand new display stand of Nick Sheer right next to your billing machine.
+SPK_0: Did did you start selling that?
+SPK_1: Yeah, I started selling Nicotak, but I think sure I was last week only. I saw that I think last week.
+SPK_0: Okay okay. No, I was just curious, like why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?
+SPK_1: No, not like that. Both actually their representative gave a nice counter placement.
+SPK_0: Okay.
+SPK_1: Okay. So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.
+SPK_0: Okay okay, that makes sense. Okay, whatever sits in uh front of the customer sells. Okay, okay, that is done.
+SPK_0: Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?
+SPK_1: Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things. Anything else?
+SPK_0: Okay. No, that's it from my side.
+SPK_1: Okay then, thank you.
+SPK_0: Yeah, thank you.

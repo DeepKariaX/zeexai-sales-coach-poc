@@ -1,0 +1,225 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 1.0,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.93,
+   "end": 2.17,
+   "text": "Hey hi Anna, how are you?",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.49,
+   "end": 3.51,
+   "text": "Yeah, no, I'm fine.",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.13,
+   "end": 7.71,
+   "text": "The traffic is really crazy today, outside.",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 9.85,
+   "end": 11.07,
+   "text": "Oh, is it?",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 11.17,
+   "end": 13.81,
+   "text": "Yeah yeah, it took me one hour to come.",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 15.03,
+   "end": 16.47,
+   "text": "Okay okay fine fine.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 17.13,
+   "end": 23.43,
+   "text": "Okay so I have to get running. So do you have a V Z cooler here?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 24.01,
+   "end": 27.13,
+   "text": "No, visual, where's the space in this tiny shop?",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 27.65,
+   "end": 35.95,
+   "text": "Oh okay okay got it. So no VC cooler. Then how much of Paracip six fifty is left?",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 36.31,
+   "end": 40.69,
+   "text": "I think around five strips here and send ten boxes first.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 41.37,
+   "end": 49.89,
+   "text": "Okay then I will send ten boxes of Paracetamol six fifty. And also why you didn't buy Nicotex? Why you didn't buy?",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 49.95,
+   "end": 59.35,
+   "text": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 59.79,
+   "end": 69.97,
+   "text": "Okay, all right, all right. Fine then I'll add Paracetamol. Also, I got to run, I'm in a rush. I'll see you next week, okay? Bye-bye.",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 69.27,
+   "end": 70.45,
+   "text": "Okay, bye bye.",
+   "flags": [
+    "overlap"
+   ],
+   "id": "S14"
+  }
+ ],
+ "latency_s": 6.39,
+ "raw": {
+  "request_id": "20261212_2cf96645-141d-4494-a162-c2d56b9c0c06",
+  "transcript": "Hey hi Anna, how are you? Yeah, no, I'm fine. The traffic is really crazy today, outside. Oh, is it? Yeah yeah, it took me one hour to come. Okay okay fine fine. Okay so I have to get running. So do you have a V Z cooler here? No, visual, where's the space in this tiny shop? Oh okay okay got it. So no VC cooler. Then how much of Paracip six fifty is left? I think around five strips here and send ten boxes first. Okay then I will send ten boxes of Paracetamol six fifty. And also why you didn't buy Nicotex? Why you didn't buy? Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane. Okay, all right, all right. Fine then I'll add Paracetamol. Also, I got to run, I'm in a rush. I'll see you next week, okay? Bye-bye. Okay, bye bye.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hey hi Anna, how are you?",
+     "start_time_seconds": 0.93,
+     "end_time_seconds": 2.17,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, no, I'm fine.",
+     "start_time_seconds": 2.49,
+     "end_time_seconds": 3.51,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "The traffic is really crazy today, outside.",
+     "start_time_seconds": 4.13,
+     "end_time_seconds": 7.71,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Oh, is it?",
+     "start_time_seconds": 9.85,
+     "end_time_seconds": 11.07,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah yeah, it took me one hour to come.",
+     "start_time_seconds": 11.17,
+     "end_time_seconds": 13.81,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay okay fine fine.",
+     "start_time_seconds": 15.03,
+     "end_time_seconds": 16.47,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay so I have to get running. So do you have a V Z cooler here?",
+     "start_time_seconds": 17.13,
+     "end_time_seconds": 23.43,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "No, visual, where's the space in this tiny shop?",
+     "start_time_seconds": 24.01,
+     "end_time_seconds": 27.13,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Oh okay okay got it. So no VC cooler. Then how much of Paracip six fifty is left?",
+     "start_time_seconds": 27.65,
+     "end_time_seconds": 35.95,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I think around five strips here and send ten boxes first.",
+     "start_time_seconds": 36.31,
+     "end_time_seconds": 40.69,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay then I will send ten boxes of Paracetamol six fifty. And also why you didn't buy Nicotex? Why you didn't buy?",
+     "start_time_seconds": 41.37,
+     "end_time_seconds": 49.89,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+     "start_time_seconds": 49.95,
+     "end_time_seconds": 59.35,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, all right, all right. Fine then I'll add Paracetamol. Also, I got to run, I'm in a rush. I'll see you next week, okay? Bye-bye.",
+     "start_time_seconds": 59.79,
+     "end_time_seconds": 69.97,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay, bye bye.",
+     "start_time_seconds": 69.27,
+     "end_time_seconds": 70.45,
+     "speaker_id": "1"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 1.0,
+  "audio_hash": "e7cf89a54e5d9241047b164ef9a4d17d",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.007954943181818181,
+ "audio_sha256": "6801a810d45b2149608e7167654a02428b6d5313d2a871ce6bd96700a6b69f64"
+}

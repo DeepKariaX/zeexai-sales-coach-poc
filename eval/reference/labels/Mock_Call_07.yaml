@@ -1,0 +1,28 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_07
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: Heat small talk; ORSL/Rebalanz stock and net PTR captured; summer scheme (2 cases -> 2 packs free + branding) accepted.
+checklist:
+  business_performance: missed
+  current_demand: incomplete
+  stock_availability: covered
+  competitor_activity: missed
+  pricing_concerns: covered
+  product_requirements: missed
+  promotional_schemes: covered
+  product_movement: missed
+  objection_handling: not_applicable
+  order_opportunity: covered
+entities:
+  products:
+  - ORSL
+  - Rebalanz
+  competitors: []
+fact_categories:
+- stock_info
+- pricing
+- scheme
+- commitment
+- demand_signal

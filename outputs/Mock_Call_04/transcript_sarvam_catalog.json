@@ -1,0 +1,291 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 1.0,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 1.41,
+   "end": 2.31,
+   "text": "Hey hi Satyam.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.87,
+   "end": 3.67,
+   "text": "Hi Rajdeep.",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.11,
+   "end": 5.13,
+   "text": "Yeah, how are you?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 5.39,
+   "end": 6.49,
+   "text": "Fine and whatever you do.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 6.71,
+   "end": 14.37,
+   "text": "I'm doing good, thank you. Actually, I wanted to ask whether you need Nicotex refill for this week.",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 14.75,
+   "end": 22.37,
+   "text": "Not today, yeah. I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 22.87,
+   "end": 41.09,
+   "text": "Okay okay no worries. Since you already have stock for the brand, we'll skip billing today. Also I wanted to tell you that I see a brand new display stand of Nic Sure right next to your billing machine.",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 41.49,
+   "end": 44.21,
+   "text": "Did did you start selling that?",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 44.87,
+   "end": 53.93,
+   "text": "Yeah, I started selling Nicotex, but I think sure I was last week only. I saw that I think last week.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 54.71,
+   "end": 67.87,
+   "text": "Okay okay. No, I was just curious, like why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 68.63,
+   "end": 75.73,
+   "text": "No, not like that. Both actually their representative gave a nice counter placement.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 76.29,
+   "end": 76.79,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 76.35,
+   "end": 86.11,
+   "text": "So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 86.79,
+   "end": 97.11,
+   "text": "Okay okay, that makes sense. Okay, whatever sits in uh front of the customer sells. Okay, okay, that is done.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 97.69,
+   "end": 108.25,
+   "text": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 108.47,
+   "end": 117.15,
+   "text": "Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things. Anything else?",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 117.51,
+   "end": 119.95,
+   "text": "Okay. No, that's it from my side.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 120.11,
+   "end": 121.07,
+   "text": "Okay then, thank you.",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 121.11,
+   "end": 121.99,
+   "text": "Yeah, thank you.",
+   "flags": [],
+   "id": "S19"
+  }
+ ],
+ "latency_s": 6.61,
+ "raw": {
+  "request_id": "20261212_b914049b-f02f-486e-b8a8-6f34405c9e8d",
+  "transcript": "Hey hi Satyam. Hi Rajdeep. Yeah, how are you? Fine and whatever you do. I'm doing good, thank you. Actually, I wanted to ask whether you need Nicotex refill for this week. Not today, yeah. I have already enough Nicotex stock inside from the last week bills, so I don't need now. Okay okay no worries. Since you already have stock for the brand, we'll skip billing today. Also I wanted to tell you that I see a brand new display stand of Nic Sure right next to your billing machine. Did did you start selling that? Yeah, I started selling Nicotex, but I think sure I was last week only. I saw that I think last week. Okay okay. No, I was just curious, like why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand? No, not like that. Both actually their representative gave a nice counter placement. Okay. So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand. Okay okay, that makes sense. Okay, whatever sits in uh front of the customer sells. Okay, okay, that is done. Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work? Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things. Anything else? Okay. No, that's it from my side. Okay then, thank you. Yeah, thank you.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hey hi Satyam.",
+     "start_time_seconds": 1.41,
+     "end_time_seconds": 2.31,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Hi Rajdeep.",
+     "start_time_seconds": 2.87,
+     "end_time_seconds": 3.67,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah, how are you?",
+     "start_time_seconds": 4.11,
+     "end_time_seconds": 5.13,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Fine and whatever you do.",
+     "start_time_seconds": 5.39,
+     "end_time_seconds": 6.49,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "I'm doing good, thank you. Actually, I wanted to ask whether you need Nicotex refill for this week.",
+     "start_time_seconds": 6.71,
+     "end_time_seconds": 14.37,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Not today, yeah. I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+     "start_time_seconds": 14.75,
+     "end_time_seconds": 22.37,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay no worries. Since you already have stock for the brand, we'll skip billing today. Also I wanted to tell you that I see a brand new display stand of Nic Sure right next to your billing machine.",
+     "start_time_seconds": 22.87,
+     "end_time_seconds": 41.09,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Did did you start selling that?",
+     "start_time_seconds": 41.49,
+     "end_time_seconds": 44.21,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I started selling Nicotex, but I think sure I was last week only. I saw that I think last week.",
+     "start_time_seconds": 44.87,
+     "end_time_seconds": 53.93,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay. No, I was just curious, like why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?",
+     "start_time_seconds": 54.71,
+     "end_time_seconds": 67.87,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "No, not like that. Both actually their representative gave a nice counter placement.",
+     "start_time_seconds": 68.63,
+     "end_time_seconds": 75.73,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay.",
+     "start_time_seconds": 76.29,
+     "end_time_seconds": 76.79,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.",
+     "start_time_seconds": 76.35,
+     "end_time_seconds": 86.11,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay, that makes sense. Okay, whatever sits in uh front of the customer sells. Okay, okay, that is done.",
+     "start_time_seconds": 86.79,
+     "end_time_seconds": 97.11,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+     "start_time_seconds": 97.69,
+     "end_time_seconds": 108.25,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things. Anything else?",
+     "start_time_seconds": 108.47,
+     "end_time_seconds": 117.15,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. No, that's it from my side.",
+     "start_time_seconds": 117.51,
+     "end_time_seconds": 119.95,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay then, thank you.",
+     "start_time_seconds": 120.11,
+     "end_time_seconds": 121.07,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah, thank you.",
+     "start_time_seconds": 121.11,
+     "end_time_seconds": 121.99,
+     "speaker_id": "0"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 1.0,
+  "audio_hash": "25f21c10534ad3af93fd118e21b030a3",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.01374096590909091,
+ "audio_sha256": "158243cb3d29561cfafc14d40b5af4593e9facf7cfc77c23f44fa3b9460be635"
+}

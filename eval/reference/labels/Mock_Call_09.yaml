@@ -1,0 +1,28 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_09
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: Rushed visit; Paracip 650 low stock, 10 boxes ordered; Nicotex dropped because customers stopped coming, not addressed.
+checklist:
+  business_performance: missed
+  current_demand: missed
+  stock_availability: covered
+  competitor_activity: missed
+  pricing_concerns: missed
+  product_requirements: missed
+  promotional_schemes: missed
+  product_movement: incomplete
+  objection_handling: incomplete
+  order_opportunity: covered
+entities:
+  products:
+  - Paracip
+  - Nicotex
+  competitors: []
+fact_categories:
+- stock_info
+- commitment
+- objection
+- demand_signal
+- follow_up

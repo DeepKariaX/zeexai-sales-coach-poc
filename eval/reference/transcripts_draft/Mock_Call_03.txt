@@ -1,0 +1,21 @@
+# Reference transcript DRAFT for Mock_Call_03, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_03.txt
+SPK_0: Hello sir, how is the business?
+SPK_1: No yaar, stock isn't the issue.
+SPK_0: Okay. Oh, because I was checking my app outside, uh you haven't replenished for two weeks now. Why? Is everything okay?
+SPK_1: Honestly, I am getting some from my local wholesaler at a cheaper rate.
+SPK_0: Okay. And is the stock still lying around your store or how is it?
+SPK_1: Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently.
+SPK_0: Okay okay. So which competition brands did you start selling?
+SPK_1: Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly.
+SPK_0: Okay, Rise and Nicocip. But any other nicotine competition is present in the shop right now?
+SPK_1: I also keep a Nicosip. Nikshit near the cash drawer.
+SPK_0: Okay, got it, got it. Now but roughly like, what's the total value of that competition stock you hold right now?
+SPK_1: I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams so margins are decent.
+SPK_0: Okay okay sir. I think that would be fair enough. Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.
+SPK_0: If you want you can take a quick look at this slab dry. Just two boxes today.
+SPK_1: Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.
+SPK_0: It's okay.
+SPK_1: It's okay. Let's meet.
+SPK_0: Okay okay sir, thank you.

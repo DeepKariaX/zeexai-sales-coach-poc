@@ -1,0 +1,375 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 1.0,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.91,
+   "end": 1.99,
+   "text": "Hello sir, good morning.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.31,
+   "end": 3.85,
+   "text": "Yeah, good morning, good morning.",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.31,
+   "end": 6.59,
+   "text": "So how was the week? Hope it started well.",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 6.59,
+   "end": 8.53,
+   "text": "Yeah, I'm earning chill.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 9.01,
+   "end": 17.39,
+   "text": "Okay, nice, nice. So, I wanted to know if VC Cooler is running fine for beverages?",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 18.79,
+   "end": 22.29,
+   "text": "Visicoolar. Haan it is running chill.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 22.95,
+   "end": 34.07,
+   "text": "Okay okay. So great. I think that is fine. Then let me check for ORSL first. So how much stock is available right now for ORSL?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 33.57,
+   "end": 36.43,
+   "text": "ORSL stock is around 45 pegs right now.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 36.59,
+   "end": 41.77,
+   "text": "Okay okay. And what was your net PTR with GST?",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 41.77,
+   "end": 46.57,
+   "text": "My net BTR GST is thirty five rupees or thirty five rupees.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 46.21,
+   "end": 48.21,
+   "text": "35 rupees okay okay.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 47.05,
+   "end": 47.61,
+   "text": "Yeah yeah.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 49.09,
+   "end": 55.81,
+   "text": "Okay noted. And what about Paracip six fifty and Omnigel thirty gram?",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 55.99,
+   "end": 60.15,
+   "text": "Paracip 650 is having 30 strips left.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 60.15,
+   "end": 60.57,
+   "text": "Yeah.",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 60.23,
+   "end": 64.39,
+   "text": "And Omnigel 30 gram has 10 tubes.",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 64.73,
+   "end": 66.11,
+   "text": "ASIN tubes okay.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 67.21,
+   "end": 82.73,
+   "text": "So, let's add one box of Omnigel thirty grams today because there is a ten plus one scheme on it. Also, lastly, which thermometer brands are you actively selling right now?",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 82.99,
+   "end": 86.07,
+   "text": "Mainly doctor Morpen and Accusure.",
+   "flags": [],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 86.67,
+   "end": 89.55,
+   "text": "Okay, Doctor Morfin and Accuser. That's perfect.",
+   "flags": [],
+   "id": "S20"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 88.59,
+   "end": 89.11,
+   "text": "That's more.",
+   "flags": [],
+   "id": "S21"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 89.95,
+   "end": 97.07,
+   "text": "Okay then I've added Omnigel order with the scheme. That's good and do you need anything else?",
+   "flags": [],
+   "id": "S22"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 97.07,
+   "end": 98.31,
+   "text": "No no no no, fine.",
+   "flags": [],
+   "id": "S23"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 98.57,
+   "end": 100.23,
+   "text": "Okay, thank you. Have a great day.",
+   "flags": [],
+   "id": "S24"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 100.27,
+   "end": 101.11,
+   "text": "Okay, thank you.",
+   "flags": [],
+   "id": "S25"
+  }
+ ],
+ "latency_s": 6.7,
+ "raw": {
+  "request_id": "20261212_33e2498c-e00e-44dd-8935-b5490d96a02d",
+  "transcript": "Hello sir, good morning. Yeah, good morning, good morning. So how was the week? Hope it started well. Yeah, I'm earning chill. Okay, nice, nice. So, I wanted to know if VC Cooler is running fine for beverages? Visicoolar. Haan it is running chill. Okay okay. So great. I think that is fine. Then let me check for ORSL first. So how much stock is available right now for ORSL? ORSL stock is around 45 pegs right now. Okay okay. And what was your net PTR with GST? My net BTR GST is thirty five rupees or thirty five rupees. 35 rupees okay okay. Yeah yeah. Okay noted. And what about Paracip six fifty and Omnigel thirty gram? Paracip 650 is having 30 strips left. Yeah. And Omnigel 30 gram has 10 tubes. ASIN tubes okay. So, let's add one box of Omnigel thirty grams today because there is a ten plus one scheme on it. Also, lastly, which thermometer brands are you actively selling right now? Mainly doctor Morpen and Accusure. Okay, Doctor Morfin and Accuser. That's perfect. That's more. Okay then I've added Omnigel order with the scheme. That's good and do you need anything else? No no no no, fine. Okay, thank you. Have a great day. Okay, thank you.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hello sir, good morning.",
+     "start_time_seconds": 0.91,
+     "end_time_seconds": 1.99,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, good morning, good morning.",
+     "start_time_seconds": 2.31,
+     "end_time_seconds": 3.85,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "So how was the week? Hope it started well.",
+     "start_time_seconds": 4.31,
+     "end_time_seconds": 6.59,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah, I'm earning chill.",
+     "start_time_seconds": 6.59,
+     "end_time_seconds": 8.53,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, nice, nice. So, I wanted to know if VC Cooler is running fine for beverages?",
+     "start_time_seconds": 9.01,
+     "end_time_seconds": 17.39,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Visicoolar. Haan it is running chill.",
+     "start_time_seconds": 18.79,
+     "end_time_seconds": 22.29,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay. So great. I think that is fine. Then let me check for ORSL first. So how much stock is available right now for ORSL?",
+     "start_time_seconds": 22.95,
+     "end_time_seconds": 34.07,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "ORSL stock is around 45 pegs right now.",
+     "start_time_seconds": 33.57,
+     "end_time_seconds": 36.43,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay. And what was your net PTR with GST?",
+     "start_time_seconds": 36.59,
+     "end_time_seconds": 41.77,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "My net BTR GST is thirty five rupees or thirty five rupees.",
+     "start_time_seconds": 41.77,
+     "end_time_seconds": 46.57,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "35 rupees okay okay.",
+     "start_time_seconds": 46.21,
+     "end_time_seconds": 48.21,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah yeah.",
+     "start_time_seconds": 47.05,
+     "end_time_seconds": 47.61,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay noted. And what about Paracip six fifty and Omnigel thirty gram?",
+     "start_time_seconds": 49.09,
+     "end_time_seconds": 55.81,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Paracip 650 is having 30 strips left.",
+     "start_time_seconds": 55.99,
+     "end_time_seconds": 60.15,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Yeah.",
+     "start_time_seconds": 60.15,
+     "end_time_seconds": 60.57,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "And Omnigel 30 gram has 10 tubes.",
+     "start_time_seconds": 60.23,
+     "end_time_seconds": 64.39,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "ASIN tubes okay.",
+     "start_time_seconds": 64.73,
+     "end_time_seconds": 66.11,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "So, let's add one box of Omnigel thirty grams today because there is a ten plus one scheme on it. Also, lastly, which thermometer brands are you actively selling right now?",
+     "start_time_seconds": 67.21,
+     "end_time_seconds": 82.73,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Mainly doctor Morpen and Accusure.",
+     "start_time_seconds": 82.99,
+     "end_time_seconds": 86.07,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, Doctor Morfin and Accuser. That's perfect.",
+     "start_time_seconds": 86.67,
+     "end_time_seconds": 89.55,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "That's more.",
+     "start_time_seconds": 88.59,
+     "end_time_seconds": 89.11,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay then I've added Omnigel order with the scheme. That's good and do you need anything else?",
+     "start_time_seconds": 89.95,
+     "end_time_seconds": 97.07,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "No no no no, fine.",
+     "start_time_seconds": 97.07,
+     "end_time_seconds": 98.31,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, thank you. Have a great day.",
+     "start_time_seconds": 98.57,
+     "end_time_seconds": 100.23,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay, thank you.",
+     "start_time_seconds": 100.27,
+     "end_time_seconds": 101.11,
+     "speaker_id": "1"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 1.0,
+  "audio_hash": "335a2554e9afbdf96d76538e4a912f04",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.01140219696969697,
+ "audio_sha256": "1515675cd06541884df4e8e7ec9fd8cdf8f952161ff8f06890af15ace473fa2d"
+}

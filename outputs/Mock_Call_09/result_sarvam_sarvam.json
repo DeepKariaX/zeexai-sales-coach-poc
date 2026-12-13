@@ -1,0 +1,901 @@
+{
+ "visit_id": "Mock_Call_09",
+ "processed_at": "2026-12-12T01:09:42+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "sarvam",
+  "llm_model": "sarvam-105b",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "",
+  "settings_overrides": ""
+ },
+ "audio": {
+  "file": "Mock_Call_09.m4a",
+  "duration_s": 71.19,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1156808,
+  "quality": {
+   "mean_volume_db": -27.2,
+   "peak_volume_db": -5.8,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "6801a810d45b2149608e7167654a02428b6d5313d2a871ce6bd96700a6b69f64"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 0.93,
+    "end": 2.17,
+    "text": "Hey hi Anna, how are you?",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.49,
+    "end": 3.51,
+    "text": "Yeah, no, I'm fine.",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.13,
+    "end": 7.71,
+    "text": "The traffic is really crazy today, outside.",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 9.85,
+    "end": 11.07,
+    "text": "Oh, is it?",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 11.17,
+    "end": 13.81,
+    "text": "Yeah yeah, it took me one hour to come.",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 15.03,
+    "end": 16.47,
+    "text": "Okay okay fine fine.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 17.13,
+    "end": 23.43,
+    "text": "Okay so I have to get running. So do you have a V Z cooler here?",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 24.01,
+    "end": 27.13,
+    "text": "No, visual, where's the space in this tiny shop?",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 27.65,
+    "end": 35.95,
+    "text": "Oh okay okay got it. So no VC cooler. Then how much of Paracip six fifty is left?",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 36.31,
+    "end": 40.69,
+    "text": "I think around five strips here and send ten boxes first.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 41.37,
+    "end": 49.89,
+    "text": "Okay then I will send ten boxes of Paracetamol six fifty. And also why you didn't buy Nicotex? Why you didn't buy?",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 49.95,
+    "end": 59.35,
+    "text": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 59.79,
+    "end": 69.97,
+    "text": "Okay, all right, all right. Fine then I'll add Paracetamol. Also, I got to run, I'm in a rush. I'll see you next week, okay? Bye-bye.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 69.27,
+    "end": 70.45,
+    "text": "Okay, bye bye.",
+    "flags": [
+     "overlap"
+    ],
+    "id": "S14"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces products (V Z cooler, Paracip, Nicotex, Paracetamol), asks about stock levels, and asks for an order quantity."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Responds to product inquiries, states stock levels, explains why Nicotex was not purchased, and gives an order quantity."
+  }
+ ],
+ "visit_summary": "The sales rep visited the retailer and inquired about a V Z cooler and stock of Paracip 650. The retailer indicated no space for the cooler and reported around five strips of Paracip 650, requesting ten boxes. The rep added an order for ten boxes of Paracetamol 650 and questioned why Nicotex was not purchased. The retailer explained that a regular customer stopped coming for Nicotex in that lane. The rep then left in a rush, scheduling a next-week follow-up.",
+ "summary": {
+  "visit_score": 43.5,
+  "totals": {
+   "covered": 3,
+   "incomplete": 1,
+   "missed": 5,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "competitor_activity"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 3,
+  "talk_share": {
+   "sales_rep": 0.65,
+   "retailer": 0.35
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The rep never asked about the store's overall business or sales performance, and the retailer did not raise it.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "covered",
+   "rationale": "The rep asked why Nicotex was not purchased, and the retailer explained that a regular customer stopped coming for it in this lane, naming a product and a demand trend.",
+   "retailer_response": "A regular customer stopped coming for Nicotex in this lane.",
+   "evidence": [
+    {
+     "segment_id": "S11",
+     "quote": "And also why you didn't buy Nicotex? Why you didn't buy?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 41.37,
+     "end": 49.89,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S12",
+     "quote": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 49.95,
+     "end": 59.35,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "The rep asked about Paracip 650 stock, and the retailer gave a concrete answer of around five strips and requested ten boxes.",
+   "retailer_response": "Around five strips left; send ten boxes first.",
+   "evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "Then how much of Paracip six fifty is left?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 27.65,
+     "end": 35.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S10",
+     "quote": "I think around five strips here and send ten boxes first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.31,
+     "end": 40.69,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "missed",
+   "rationale": "The rep did not ask about competing brands or their offers, and the retailer did not mention any.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "missed",
+   "rationale": "No discussion of price, margin, MRP, or discount occurred.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "The rep did not ask what new products, SKUs, or pack sizes the retailer needs.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "missed",
+   "rationale": "No scheme or offer was communicated or discussed.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "incomplete",
+   "rationale": "The rep asked about Paracip 650 stock, which is related to movement, but did not explicitly ask which products are moving fast or slow overall, nor did the retailer provide a broader product movement assessment.",
+   "retailer_response": "Five strips of Paracip 650 left; requested ten boxes.",
+   "evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "Then how much of Paracip six fifty is left?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 27.65,
+     "end": 35.95,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer did not raise any objections or concerns, and nothing suggests an objection was present.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "The rep explicitly asked about Paracip 650 stock and the retailer responded with a request to send ten boxes, constituting a clear order/replenishment commitment.",
+   "retailer_response": "Send ten boxes first.",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I think around five strips here and send ten boxes first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.31,
+     "end": 40.69,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Do you have a V Z cooler here?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S07",
+    "quote": "do you have a V Z cooler here?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 17.13,
+    "end": 23.43,
+    "segment_flags": []
+   },
+   "answer": "No, because there is no space in the tiny shop.",
+   "answer_evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "No, visual, where's the space in this tiny shop?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 24.01,
+     "end": 27.13,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "How much of Paracip six fifty is left?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S09",
+    "quote": "Then how much of Paracip six fifty is left?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 27.65,
+    "end": 35.95,
+    "segment_flags": []
+   },
+   "answer": "Around five strips, and send ten boxes first.",
+   "answer_evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I think around five strips here and send ten boxes first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.31,
+     "end": 40.69,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Why didn't you buy Nicotex?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S11",
+    "quote": "And also why you didn't buy Nicotex? Why you didn't buy?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 41.37,
+    "end": 49.89,
+    "segment_flags": []
+   },
+   "answer": "A regular customer stopped coming for it in this lane.",
+   "answer_evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 49.95,
+     "end": 59.35,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "current_demand",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "V Z cooler",
+   "detail": "Rep asked if the retailer has a V Z cooler.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "Okay so I have to get running. So do you have a V Z cooler here?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 17.13,
+     "end": 23.43,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Paracip six fifty",
+   "detail": "Rep asked about remaining stock of Paracip 650.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "Then how much of Paracip six fifty is left?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 27.65,
+     "end": 35.95,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Paracip six fifty",
+   "detail": "Retailer reported around five strips left and requested ten boxes.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I think around five strips here and send ten boxes first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.31,
+     "end": 40.69,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Nicotex",
+   "detail": "Rep asked why the retailer did not buy Nicotex.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S11",
+     "quote": "And also why you didn't buy Nicotex? Why you didn't buy?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 41.37,
+     "end": 49.89,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "demand_signal",
+   "entity": "Nicotex",
+   "detail": "Retailer stated a regular customer stopped coming for Nicotex in this lane, indicating reduced demand.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 49.95,
+     "end": 59.35,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "product_mention",
+   "entity": "Paracetamol six fifty",
+   "detail": "Rep committed to sending ten boxes of Paracetamol 650.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S11",
+     "quote": "Okay then I will send ten boxes of Paracetamol six fifty.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 41.37,
+     "end": 49.89,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Paracip six fifty",
+   "detail": "Retailer requested ten boxes of Paracip 650 as replenishment.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I think around five strips here and send ten boxes first.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 36.31,
+     "end": 40.69,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 16,
+  "evidence_verified": 16,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You covered stock and order opportunities well, but you missed key business and competitive discussions during this rushed visit. Focus on asking about overall business performance and competitor activity next time, and try to slow down to explore pricing and product requirements rather than rushing to leave.",
+  "strengths": [
+   {
+    "text": "You successfully identified a replenishment order by asking about Paracip 650 stock and securing a commitment to send ten boxes.",
+    "evidence": [
+     {
+      "segment_id": "S09",
+      "quote": "Then how much of Paracip six fifty is left?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 27.65,
+      "end": 35.95,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S10",
+      "quote": "I think around five strips here and send ten boxes first.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 36.31,
+      "end": 40.69,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "You correctly probed the demand drop for Nicotex by asking why it wasn't purchased, which uncovered a specific local demand issue.",
+    "evidence": [
+     {
+      "segment_id": "S11",
+      "quote": "And also why you didn't buy Nicotex? Why you didn't buy?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 41.37,
+      "end": 49.89,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S12",
+      "quote": "Actually I have done with ten. Leave Nicotex, regular customer stopped coming for it in this lane.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 49.95,
+      "end": 59.35,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "You maintained a natural rapport by opening with a friendly greeting and acknowledging the traffic delay.",
+    "evidence": [
+     {
+      "segment_id": "S01",
+      "quote": "Hey hi Anna, how are you?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 0.93,
+      "end": 2.17,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S03",
+      "quote": "The traffic is really crazy today, outside.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 4.13,
+      "end": 7.71,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "You did not ask about the store's overall business or sales performance this month.",
+    "recommendation": "Next visit, ask how the store's overall sales have been compared to last month before diving into specific products.",
+    "suggested_question": "Anna, this month overall business kaisa chal raha hai, last month se compare karke?",
+    "suggested_question_en": "Anna, how has the overall business been this month compared to last month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "competitor_activity",
+    "priority": "high",
+    "observation": "You did not ask about competing brands or their offers, and the retailer did not mention any.",
+    "recommendation": "Since you discussed Nicotex demand dropping in this lane, ask which competing brands or products customers are shifting to instead.",
+    "suggested_question": "Nicotex ka demand kam ho gaya toh is lane mein log kya le rahe hain, koi competing brand?",
+    "suggested_question_en": "Since Nicotex demand has dropped, what are customers in this lane buying instead, any competing brands?",
+    "basis": "inference",
+    "evidence": [
+     {
+      "segment_id": "S12",
+      "quote": "regular customer stopped coming for it in this lane",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 49.95,
+      "end": 59.35,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": true,
+    "review_reason": "relies on inference beyond the transcript"
+   },
+   {
+    "checklist_item_id": "pricing_concerns",
+    "priority": "medium",
+    "observation": "There was no discussion of price, margin, MRP, or discount.",
+    "recommendation": "Probe whether the retailer is facing any margin or pricing pressure, especially given the space constraints mentioned for the V Z cooler.",
+    "suggested_question": "V Z cooler ke liye space nahi hai, toh margin ya pricing mein koi issue toh nahi hai na?",
+    "suggested_question_en": "Since there is no space for the V Z cooler, are there any margin or pricing issues?",
+    "basis": "inference",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "No, visual, where's the space in this tiny shop?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 24.01,
+      "end": 27.13,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": true,
+    "review_reason": "relies on inference beyond the transcript"
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "You did not ask what new products, SKUs, or pack sizes the retailer needs.",
+    "recommendation": "Ask if there are any new pack sizes or specific SKUs they need, particularly since space is limited in the shop.",
+    "suggested_question": "Space kam hai, toh koi specific pack size ya naya product chahiye jo hum supply nahi kar rahe?",
+    "suggested_question_en": "Since space is limited, do they need any specific pack sizes or new products we are not supplying?",
+    "basis": "omission",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "where's the space in this tiny shop?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 24.01,
+      "end": 27.13,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "promotional_schemes",
+    "priority": "medium",
+    "observation": "No scheme or offer was communicated or discussed.",
+    "recommendation": "Share any current promotional schemes that could help move stock, especially for Paracip 650 or Paracetamol 650.",
+    "suggested_question": "Paracip ya Paracetamol ke liye koi current scheme hai kya jo aapko help kare?",
+    "suggested_question_en": "Is there any current scheme for Paracip or Paracetamol that could help you?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "You only asked about Paracip 650 stock and did not get a broader assessment of which products are moving fast or slow overall.",
+    "recommendation": "Ask which of your products are moving fast and which are slow overall, beyond just Paracip 650.",
+    "suggested_question": "Paracip ke alawa aur kaunsa product fast move ho raha hai aur kaunsa slow?",
+    "suggested_question_en": "Besides Paracip, which other products are moving fast and which are slow?",
+    "basis": "omission",
+    "evidence": [
+     {
+      "segment_id": "S09",
+      "quote": "Then how much of Paracip six fifty is left?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 27.65,
+      "end": 35.95,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "competitor_activity",
+   "pricing_concerns",
+   "product_requirements",
+   "promotional_schemes",
+   "product_movement"
+  ],
+  "grounding": {
+   "recommendations": 6,
+   "recommendations_evidence_backed": 0,
+   "recommendations_needing_review": 2,
+   "evidence_total": 4,
+   "evidence_verified": 4
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.05,
+   "quality_check": 0.15,
+   "preprocess": 0.35,
+   "speech_to_text": 6.84,
+   "analysis": 7.78,
+   "evidence_verification": 0.0,
+   "coaching": 3.22
+  },
+  "audio_to_transcript_s": 7.1899999999999995,
+  "end_to_end_s": 18.41,
+  "rtf_end_to_end": 0.259,
+  "rtf_stt": 0.096,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 6490,
+    "output_tokens": 4988,
+    "cost_usd": 0.002154545454545455,
+    "latency_s": 7.54,
+    "attempts": 2,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3036,
+    "output_tokens": 1596,
+    "cost_usd": 0.0007984090909090909,
+    "latency_s": 3.02,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.00795,
+   "llm": 0.00295,
+   "total": 0.01091,
+   "per_audio_minute": 0.00919
+  }
+ }
+}

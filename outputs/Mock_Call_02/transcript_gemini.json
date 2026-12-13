@@ -1,0 +1,188 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "language_code": "en-IN",
+ "language_probability": null,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.52,
+   "end": 2.76,
+   "text": "Hi Lokesh good afternoon.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 5.48,
+   "end": 7.42,
+   "text": "Yeah hi, good afternoon, how are you?",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 7.7,
+   "end": 9.14,
+   "text": "I'm doing good, how are you?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 9.42,
+   "end": 10.64,
+   "text": "Yeah I am also great.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 11.02,
+   "end": 14.18,
+   "text": "Yeah. I think the counter seems busy today, right?",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 15.1,
+   "end": 16.74,
+   "text": "Um yeah not much.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 17.58,
+   "end": 31.42,
+   "text": "Okay. Okay. So, I'll uh before I put your order in uh let's quickly check your uh Omnigel tubes. So, how many 30 g, 20 g and 10 g packs are left?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 32.22,
+   "end": 35.08,
+   "text": "Um let me check uh just a second.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 35.12,
+   "end": 35.94,
+   "text": "Okay.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 37.7,
+   "end": 48.06,
+   "text": "Okay, so I just checked so Omnigel 30 g I have 12 tubes left and the 20 g 20 g wala I have eight tubes left and 10 g I have 15 tubes uh left.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 49.32,
+   "end": 112.02,
+   "text": "Okay, all right. All right. So 12 out of 30 g then eight out of 20 g and 15 out of 10 g. So, if I calculate it puts your total current stock quantity around uh at 35 units in the store right now?",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 113.88,
+   "end": 119.5,
+   "text": "Um yeah. So there are 35 units uh all of the uh products, yeah.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 120.44,
+   "end": 130.34,
+   "text": "Okay, nice nice. Uh also roughly how many pieces uh do you sell in a month for Omnigel I'm asking? How many pieces do you sell in a month roughly?",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 131.06,
+   "end": 133.72,
+   "text": "Uh maybe around 90 to 100 pieces a month.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 135.32,
+   "end": 139.02,
+   "text": "Okay, okay. So do you do you want uh any pieces?",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 140.24,
+   "end": 147.16,
+   "text": "Okay. Uh maybe you can send two boxes of 30 g uh today. Is there any scheme uh right now on Omnigel?",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 148.8,
+   "end": 201.76,
+   "text": "Uh yeah. Yes Lokesh, so there is a 10 plus one free scheme active on Omnigel. Uh I mean Omnigel 30 g this week. Uh shall I apply it to your order?",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 203.22,
+   "end": 207.12,
+   "text": "Um yeah sure, definitely and can you send it by tomorrow morning?",
+   "flags": [],
+   "id": "S18"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 208.56,
+   "end": 213.12,
+   "text": "Yeah, I will uh I will make sure that I will send it by tomorrow morning.",
+   "flags": [],
+   "id": "S19"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 213.84,
+   "end": 215.1,
+   "text": "Yeah, that's great. Thank you.",
+   "flags": [],
+   "id": "S20"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 215.42,
+   "end": 216.58,
+   "text": "Thank you.",
+   "flags": [],
+   "id": "S21"
+  }
+ ],
+ "latency_s": 30.24,
+ "usage": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "input_tokens": 3804,
+  "output_tokens": 1529,
+  "cost_usd": 0.00858675,
+  "latency_s": 30.24
+ },
+ "cost_usd": 0.00858675,
+ "audio_sha256": "d4c7006eccb41de4ea68e5bc19c2ded00d3d39df7c0a9f4ba280a80c853ef3c7"
+}

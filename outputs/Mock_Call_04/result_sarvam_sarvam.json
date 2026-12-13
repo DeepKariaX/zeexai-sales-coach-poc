@@ -1,0 +1,930 @@
+{
+ "visit_id": "Mock_Call_04",
+ "processed_at": "2026-12-12T01:08:10+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "sarvam",
+  "llm_model": "sarvam-105b",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "",
+  "settings_overrides": ""
+ },
+ "audio": {
+  "file": "Mock_Call_04.m4a",
+  "duration_s": 122.97,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 1994938,
+  "quality": {
+   "mean_volume_db": -27.6,
+   "peak_volume_db": -6.4,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "158243cb3d29561cfafc14d40b5af4593e9facf7cfc77c23f44fa3b9460be635"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "en"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 1.41,
+    "end": 2.31,
+    "text": "Hey hi Satyam.",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 2.87,
+    "end": 3.67,
+    "text": "Hi Rajdeep.",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 4.11,
+    "end": 5.13,
+    "text": "Yeah, how are you?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 5.39,
+    "end": 6.49,
+    "text": "Fine and whatever you do.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 6.71,
+    "end": 14.37,
+    "text": "I'm doing good, thank you. Actually, I wanted to ask whether you need Nicotex refill for this week.",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 14.75,
+    "end": 22.37,
+    "text": "Not today, yaar. I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.87,
+    "end": 41.09,
+    "text": "Okay okay no worries. Since you already have stock for the brand, we'll skip billing today. Also I wanted to tell you that I see a brand new display stand of Nick Sheer right next to your billing machine.",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 41.49,
+    "end": 44.21,
+    "text": "Did did you start selling that?",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 44.87,
+    "end": 53.93,
+    "text": "Yeah, I started selling Nicotak, but I think sure I was last week only. I saw that I think last week.",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 54.71,
+    "end": 67.87,
+    "text": "Okay okay. No, I was just curious, like why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 68.63,
+    "end": 75.73,
+    "text": "No, not like that. Both actually their representative gave a nice counter placement.",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 76.29,
+    "end": 76.79,
+    "text": "Okay.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 76.35,
+    "end": 86.11,
+    "text": "Okay. So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 86.79,
+    "end": 97.11,
+    "text": "Okay okay, that makes sense. Okay, whatever sits in uh front of the customer sells. Okay, okay, that is done.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 97.69,
+    "end": 108.25,
+    "text": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 108.47,
+    "end": 117.15,
+    "text": "Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things. Anything else?",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 117.51,
+    "end": 119.95,
+    "text": "Okay. No, that's it from my side.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 120.11,
+    "end": 121.07,
+    "text": "Okay then, thank you.",
+    "flags": [],
+    "id": "S18"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 121.11,
+    "end": 121.99,
+    "text": "Yeah, thank you.",
+    "flags": [],
+    "id": "S19"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces products (Nicotex refill, display stand, new counter stand and scheme), asks about stock, and proposes a Friday delivery/order."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Responds to stock queries, explains why a competitor display stand was placed, and agrees to check things on Friday."
+  }
+ ],
+ "visit_summary": "The sales rep visited retailer Satyam and asked about Nicotex refill stock for the week. The retailer declined, citing existing stock from last week's bills. The rep then noted a new display stand for a competitor brand (Nicotak) next to the billing machine and asked why it was picked up. The retailer explained that a competitor representative provided counter placement and regular customers were asking to try a new brand. The rep proposed bringing a new counter stand and scheme on Friday when the Nicotex stock clears out. The retailer agreed to check it on Friday. The visit ended with no immediate order.",
+ "summary": {
+  "visit_score": 59.5,
+  "totals": {
+   "covered": 4,
+   "incomplete": 1,
+   "missed": 3,
+   "not_applicable": 2
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "order_opportunity"
+  ],
+  "items_needing_review": [
+   "product_movement"
+  ],
+  "rep_questions": 4,
+  "talk_share": {
+   "sales_rep": 0.6,
+   "retailer": 0.4
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "missed",
+   "rationale": "The rep did not ask about the store's overall business or sales, and the retailer did not bring it up.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "covered",
+   "rationale": "Rep asked why the retailer picked up the new brand, and the retailer explained that regular customers were asking for a new brand to try.",
+   "retailer_response": "A couple of regular customers were asking for new brand to try, so the retailer stood the placement stand.",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 54.71,
+     "end": 67.87,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S13",
+     "quote": "So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 76.35,
+     "end": 86.11,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep asked about Nicotex refill for the week and retailer gave a concrete answer that existing stock is sufficient.",
+   "retailer_response": "Has enough Nicotex stock from last week's bills and does not need it now.",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "whether you need Nicotex refill for this week",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.71,
+     "end": 14.37,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 14.75,
+     "end": 22.37,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "covered",
+   "rationale": "Rep asked if the retailer started selling the brand next to the billing machine, and retailer named Nicotak and explained a competitor rep provided counter placement.",
+   "retailer_response": "Started selling Nicotak last week; a competitor representative gave a nice counter placement.",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Did did you start selling that?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 41.49,
+     "end": 44.21,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S09",
+     "quote": "Yeah, I started selling Nicotak, but I think sure I was last week only. I saw that I think last week.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.87,
+     "end": 53.93,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S11",
+     "quote": "No, not like that. Both actually their representative gave a nice counter placement.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.63,
+     "end": 75.73,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "missed",
+   "rationale": "No discussion of price, margin, MRP, or discount occurred.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "Rep did not ask what new products, SKUs, or pack sizes the retailer needs or is being asked for.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "Rep communicated that he will bring a new counter stand and scheme on Friday, and retailer agreed to check it.",
+   "retailer_response": "Agreed to let the rep bring the counter stand and scheme on Friday and will check it out.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 97.69,
+     "end": 108.25,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "you can bring in Friday and we'll check out it things.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 108.47,
+     "end": 117.15,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "not_applicable",
+   "rationale": "Rep did not explicitly ask which of the company's products are moving fast or slow; he only asked about Nicotex refill stock and later proposed bringing a scheme when Nicotex clears out. This is more of a replenishment/stock query than a product movement query.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": true,
+   "review_reason": "model said 'incomplete' but no quote could be verified in the transcript",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "The retailer raised no objections and nothing suggests an objection was present.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "incomplete",
+   "rationale": "Rep proposed bringing a counter stand and scheme on Friday when Nicotex clears out, but did not explicitly ask for a quantity or replenishment order, nor did the retailer commit to an order. The retailer only agreed to check it on Friday.",
+   "retailer_response": "Agreed to let the rep bring items on Friday and will check it out, but did not commit to an order.",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 97.69,
+     "end": 108.25,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S16",
+     "quote": "you can bring in Friday and we'll check out it things.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 108.47,
+     "end": 117.15,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "medium",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "Do you need Nicotex refill for this week?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S05",
+    "quote": "I wanted to ask whether you need Nicotex refill for this week",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 6.71,
+    "end": 14.37,
+    "segment_flags": []
+   },
+   "answer": "Not today, already has enough stock from last week's bills.",
+   "answer_evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "Not today, yaar. I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 14.75,
+     "end": 22.37,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Did you start selling that [display stand]?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S08",
+    "quote": "Did did you start selling that?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 41.49,
+    "end": 44.21,
+    "segment_flags": []
+   },
+   "answer": "Yes, started selling Nicotak last week.",
+   "answer_evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "Yeah, I started selling Nicotak, but I think sure I was last week only. I saw that I think last week.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.87,
+     "end": 53.93,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "competitor_activity",
+   "verified": true
+  },
+  {
+   "question": "Why did you pick it up? Did the customer ask for a new brand or did their guy give you that placement stand?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S10",
+    "quote": "why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 54.71,
+    "end": 67.87,
+    "segment_flags": []
+   },
+   "answer": "A competitor representative gave a nice counter placement, and regular customers were asking for a new brand to try.",
+   "answer_evidence": [
+    {
+     "segment_id": "S11",
+     "quote": "No, not like that. Both actually their representative gave a nice counter placement.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 68.63,
+     "end": 75.73,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S13",
+     "quote": "So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 76.35,
+     "end": 86.11,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "current_demand",
+   "verified": true
+  },
+  {
+   "question": "Will you bring our new counter stand and scheme on Friday when Nicotex clears out?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S15",
+    "quote": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 97.69,
+    "end": 108.25,
+    "segment_flags": []
+   },
+   "answer": "Yes, bring it on Friday and we'll check it out.",
+   "answer_evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 108.47,
+     "end": 117.15,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Nicotex",
+   "detail": "Rep asked if retailer needs Nicotex refill for the week.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S05",
+     "quote": "whether you need Nicotex refill for this week",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 6.71,
+     "end": 14.37,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Nicotex",
+   "detail": "Retailer has enough stock from last week's bills and does not need replenishment now.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S06",
+     "quote": "I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 14.75,
+     "end": 22.37,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Nicotak",
+   "detail": "Retailer started selling Nicotak last week after a competitor representative provided counter placement.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S09",
+     "quote": "Yeah, I started selling Nicotak, but I think sure I was last week only. I saw that I think last week.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 44.87,
+     "end": 53.93,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "new counter stand and scheme",
+   "detail": "Rep will bring a new counter stand and scheme on Friday when Nicotex stock clears out.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 97.69,
+     "end": 108.25,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Friday delivery",
+   "detail": "Retailer agreed to let the rep bring the counter stand and scheme on Friday and will check it out.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S16",
+     "quote": "you can bring in Friday and we'll check out it things.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 108.47,
+     "end": 117.15,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 20,
+  "evidence_verified": 20,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did well in building rapport and uncovering competitive intelligence on Nicotak, but you missed key opportunities to discuss pricing, product requirements, and securing a firm replenishment order. On your next visit, focus on converting the Friday scheme discussion into a concrete order and probing for margin or pack-size needs.",
+  "strengths": [
+   {
+    "text": "You effectively used the Nicotex stock query to transition into a discussion about competitor activity and then leveraged that insight to propose a counter stand and scheme.",
+    "evidence": [
+     {
+      "segment_id": "S05",
+      "quote": "I'm doing good, thank you. Actually, I wanted to ask whether you need Nicotex refill for this week.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 6.71,
+      "end": 14.37,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S15",
+      "quote": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 97.69,
+      "end": 108.25,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "You successfully engaged the retailer on current demand by asking why they picked up the new brand, which led to valuable insight about customer pull and competitor placement.",
+    "evidence": [
+     {
+      "segment_id": "S10",
+      "quote": "No, I was just curious, like why did you pick it up? Means did the customer ask for a new brand or did their guy give you that placement stand?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 54.71,
+      "end": 67.87,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S13",
+      "quote": "So by and plus that a couple of regular customers were asking for new brand to try. So for that only I stood the placement stand.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 76.35,
+      "end": 86.11,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "The rep did not ask about the store's overall business or sales, and the retailer did not bring it up.",
+    "recommendation": "Ask about the store's overall business performance to gauge the health of the retail outlet and identify broader buying trends.",
+    "suggested_question": "Satyam, overall business kaise chal raha hai is mahine compared to last month?",
+    "suggested_question_en": "Satyam, how is the overall business doing this month compared to last month?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "order_opportunity",
+    "priority": "high",
+    "observation": "Rep proposed bringing a counter stand and scheme on Friday when Nicotex clears out, but did not explicitly ask for a quantity or replenishment order, nor did the retailer commit to an order.",
+    "recommendation": "When you return on Friday, explicitly ask for a replenishment quantity for Nicotex and any other fast-moving items based on the scheme you are bringing.",
+    "suggested_question": "Friday ko jo new counter stand aur scheme launga, uske saath Nicotex ka kitna refill book karwa doon?",
+    "suggested_question_en": "When I bring the new counter stand and scheme on Friday, how much Nicotex refill should I book for you?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S15",
+      "quote": "Then Friday when your when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do will that work?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 97.69,
+      "end": 108.25,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S16",
+      "quote": "Ah okay if you're telling to bring in the Friday okay it's done you can bring in Friday and we'll check out it things.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 108.47,
+      "end": 117.15,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "pricing_concerns",
+    "priority": "medium",
+    "observation": "No discussion of price, margin, MRP, or discount occurred.",
+    "recommendation": "Ask if the retailer is facing any pricing or margin concerns with Nicotex or Nicotak to understand if promotional support is needed.",
+    "suggested_question": "Nicotex ya Nicotak ke pricing ya margin ko lekar koi issue toh nahi hai na?",
+    "suggested_question_en": "Are you facing any pricing or margin issues with Nicotex or Nicotak?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "Rep did not ask what new products, SKUs, or pack sizes the retailer needs or is being asked for.",
+    "recommendation": "Ask the retailer if there are any specific pack sizes or new SKUs they need that the company is not currently supplying, especially given the customer interest in trying new brands.",
+    "suggested_question": "Koi naya pack size ya product hai jo customers maang rahe hain aur hum supply nahi kar rahe?",
+    "suggested_question_en": "Is there any new pack size or product that customers are asking for which we are not supplying?",
+    "basis": "inference",
+    "evidence": [
+     {
+      "segment_id": "S13",
+      "quote": "So by and plus that a couple of regular customers were asking for new brand to try.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 76.35,
+      "end": 86.11,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": true,
+    "review_reason": "relies on inference beyond the transcript"
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "order_opportunity",
+   "pricing_concerns",
+   "product_requirements"
+  ],
+  "grounding": {
+   "recommendations": 4,
+   "recommendations_evidence_backed": 1,
+   "recommendations_needing_review": 1,
+   "evidence_total": 3,
+   "evidence_verified": 3
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.22,
+   "preprocess": 0.46,
+   "speech_to_text": 6.9,
+   "analysis": 5.21,
+   "evidence_verification": 0.01,
+   "coaching": 2.87
+  },
+  "audio_to_transcript_s": 7.36,
+  "end_to_end_s": 15.73,
+  "rtf_end_to_end": 0.128,
+  "rtf_stt": 0.056,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 2852,
+    "output_tokens": 3100,
+    "cost_usd": 0.0012047727272727273,
+    "latency_s": 4.96,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3283,
+    "output_tokens": 1284,
+    "cost_usd": 0.0007378409090909091,
+    "latency_s": 2.64,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.01374,
+   "llm": 0.00194,
+   "total": 0.01568,
+   "per_audio_minute": 0.00765
+  }
+ }
+}

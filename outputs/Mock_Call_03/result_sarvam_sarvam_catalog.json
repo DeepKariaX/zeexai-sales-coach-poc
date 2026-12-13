@@ -1,0 +1,1119 @@
+{
+ "visit_id": "Mock_Call_03",
+ "processed_at": "2026-12-12T01:11:30+00:00",
+ "config": {
+  "stt_engine": "sarvam",
+  "stt_model": "saaras:v4/codemix",
+  "llm_provider": "sarvam",
+  "llm_model": "sarvam-105b",
+  "checklist": "Pharma retail visit checklist v1",
+  "tag": "catalog",
+  "settings_overrides": "stt.keyterms_extra=[Paracip, Omnigel, Nicotex, Endura Mass, ORSL, Rebalanz, Omron, Dr Morepen, Accusure, Veet]"
+ },
+ "audio": {
+  "file": "Mock_Call_03.m4a",
+  "duration_s": 138.39,
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "size_bytes": 2244626,
+  "quality": {
+   "mean_volume_db": -28.1,
+   "peak_volume_db": -5.5,
+   "silence_ratio": 0.0,
+   "warnings": []
+  },
+  "sha256": "726b63e74224826ea0403f02076601e4f9e3702c87bd7291438f626988a1f4a7"
+ },
+ "language": {
+  "code": "en-IN",
+  "probability": 1.0,
+  "source": "detected",
+  "observed": "English"
+ },
+ "transcript": {
+  "segments": [
+   {
+    "speaker": "SPK_0",
+    "start": 1.39,
+    "end": 3.13,
+    "text": "Hello sir, how is the business?",
+    "flags": [],
+    "id": "S01"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 4.39,
+    "end": 6.41,
+    "text": "No yaar, stock isn't the issue.",
+    "flags": [],
+    "id": "S02"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 7.15,
+    "end": 16.57,
+    "text": "Okay. Oh, because I was checking my app outside, uh you haven't built an Omnigel for two weeks now. Why? Is everything okay?",
+    "flags": [],
+    "id": "S03"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 16.73,
+    "end": 21.95,
+    "text": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+    "flags": [],
+    "id": "S04"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 22.71,
+    "end": 28.43,
+    "text": "Okay. And is the stock still lying around your store or how is it?",
+    "flags": [],
+    "id": "S05"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 29.01,
+    "end": 37.31,
+    "text": "Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently.",
+    "flags": [],
+    "id": "S06"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 37.95,
+    "end": 42.59,
+    "text": "Okay okay. So which competition brands did you start selling?",
+    "flags": [],
+    "id": "S07"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 42.59,
+    "end": 50.91,
+    "text": "Yeah mainly I start selling like Reem and Omnigel and customer also keep asking about these brands mainly.",
+    "flags": [],
+    "id": "S08"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 51.61,
+    "end": 60.99,
+    "text": "Okay, Re Rise and Nicocip. But any other Nicotex competition is present in the shop right now?",
+    "flags": [],
+    "id": "S09"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 61.19,
+    "end": 66.53,
+    "text": "I also keep a Nicotex near the case drawer.",
+    "flags": [],
+    "id": "S10"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 67.41,
+    "end": 76.91,
+    "text": "Okay, got it, got it. Now but roughly like, what's the total value of that competition stock you hold right now?",
+    "flags": [],
+    "id": "S11"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 77.17,
+    "end": 90.09,
+    "text": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams so margins are decent.",
+    "flags": [],
+    "id": "S12"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 90.49,
+    "end": 106.83,
+    "text": "Okay okay sir. I think that would be fair enough. Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+    "flags": [],
+    "id": "S13"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 107.37,
+    "end": 115.53,
+    "text": "If you want you can take a quick look at this slab dry. Just two boxes today.",
+    "flags": [],
+    "id": "S14"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 116.39,
+    "end": 132.23,
+    "text": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+    "flags": [],
+    "id": "S15"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 132.71,
+    "end": 133.43,
+    "text": "It's okay.",
+    "flags": [],
+    "id": "S16"
+   },
+   {
+    "speaker": "SPK_1",
+    "start": 132.89,
+    "end": 134.39,
+    "text": "It's okay. Let's meet.",
+    "flags": [],
+    "id": "S17"
+   },
+   {
+    "speaker": "SPK_0",
+    "start": 135.05,
+    "end": 136.59,
+    "text": "Okay okay sir, thank you.",
+    "flags": [],
+    "id": "S18"
+   }
+  ],
+  "cached": false
+ },
+ "speaker_roles": [
+  {
+   "speaker": "SPK_0",
+   "role": "sales_rep",
+   "reason": "Introduces products (Omnigel, Nicotex), asks about stock, checks app, asks about competition, communicates schemes, and asks for an order."
+  },
+  {
+   "speaker": "SPK_1",
+   "role": "retailer",
+   "reason": "Responds to business, stock, competition, pricing, and places an order commitment."
+  }
+ ],
+ "visit_summary": "The sales rep visited the retailer and discussed overall business, stock levels of Omnigel, and competitor brands (Reem, Omnigel, Nicotex). The retailer explained they source cheaper from a local wholesaler and have started keeping competitor brands. The rep introduced a new direct retailer scheme on Nicotex to beat the wholesaler margin. The retailer agreed to take two boxes of the scheme product to check profit.",
+ "summary": {
+  "visit_score": 63.0,
+  "totals": {
+   "covered": 5,
+   "incomplete": 1,
+   "missed": 3,
+   "not_applicable": 1
+  },
+  "high_priority_gaps": [
+   "business_performance",
+   "current_demand"
+  ],
+  "items_needing_review": [],
+  "rep_questions": 10,
+  "talk_share": {
+   "sales_rep": 0.53,
+   "retailer": 0.47
+  }
+ },
+ "checklist": [
+  {
+   "item_id": "business_performance",
+   "status": "incomplete",
+   "rationale": "The rep asked how business is going (S01), but the retailer did not provide a substantive answer about overall business/sales; instead they immediately said stock isn't the issue. No clear answer was given.",
+   "retailer_response": "No substantive answer on overall business; retailer only said stock isn't the issue.",
+   "evidence": [
+    {
+     "segment_id": "S01",
+     "quote": "Hello sir, how is the business?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 1.39,
+     "end": 3.13,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S02",
+     "quote": "No yaar, stock isn't the issue.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 4.39,
+     "end": 6.41,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "incomplete",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Business performance",
+   "priority": "high"
+  },
+  {
+   "item_id": "current_demand",
+   "status": "missed",
+   "rationale": "The rep never asked which products or categories patients/customers are currently asking for, and the retailer did not volunteer this information beyond mentioning customers ask about Reem and Omnigel.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Current demand",
+   "priority": "high"
+  },
+  {
+   "item_id": "stock_availability",
+   "status": "covered",
+   "rationale": "Rep checked current stock levels of the company's product (Omnigel) and got a concrete answer: retailer is sourcing from a local wholesaler at a cheaper rate and has stock lying around.",
+   "retailer_response": "Retailer said they are getting Omnigel from a local wholesaler at a cheaper rate and started keeping other brands recently.",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "you haven't built an Omnigel for two weeks now. Why?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 7.15,
+     "end": 16.57,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S04",
+     "quote": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S06",
+     "quote": "Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 29.01,
+     "end": 37.31,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Stock availability",
+   "priority": "high"
+  },
+  {
+   "item_id": "competitor_activity",
+   "status": "covered",
+   "rationale": "Rep asked which competition brands the retailer started selling, and the retailer named Reem, Omnigel, and Nicotex, and noted customers keep asking about these brands.",
+   "retailer_response": "Retailer named Reem, Omnigel, and Nicotex as brands they started selling, and said customers keep asking about these brands mainly.",
+   "evidence": [
+    {
+     "segment_id": "S07",
+     "quote": "So which competition brands did you start selling?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 37.95,
+     "end": 42.59,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S08",
+     "quote": "Yeah mainly I start selling like Reem and Omnigel and customer also keep asking about these brands mainly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Competitor activity",
+   "priority": "high"
+  },
+  {
+   "item_id": "pricing_concerns",
+   "status": "covered",
+   "rationale": "Rep asked the total value of competition stock and the retailer gave concrete pricing/margin details: 4500 rupees worth, MRP 110 rupees for 9 grams, margins are decent.",
+   "retailer_response": "Retailer holds around 4500 rupees worth of competition stock; pack MRP is around 110 rupees for 9 grams; margins are decent.",
+   "evidence": [
+    {
+     "segment_id": "S11",
+     "quote": "what's the total value of that competition stock you hold right now?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 67.41,
+     "end": 76.91,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S12",
+     "quote": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams so margins are decent.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Pricing concerns",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_requirements",
+   "status": "missed",
+   "rationale": "Rep never asked what new products, SKUs or pack sizes the retailer needs or is being asked for.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product requirements",
+   "priority": "medium"
+  },
+  {
+   "item_id": "promotional_schemes",
+   "status": "covered",
+   "rationale": "Rep communicated a new direct retailer scheme on Nicotex and asked/offered for an order; retailer gave a clear outcome by agreeing to take two boxes to check profit.",
+   "retailer_response": "Retailer agreed to take two boxes if the scheme beats the wholesaler rate so they can check income/profit.",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 90.49,
+     "end": 106.83,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S14",
+     "quote": "If you want you can take a quick look at this slab dry. Just two boxes today.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 107.37,
+     "end": 115.53,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S15",
+     "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Promotional schemes",
+   "priority": "medium"
+  },
+  {
+   "item_id": "product_movement",
+   "status": "missed",
+   "rationale": "Rep never asked which of the company's products are moving fast or slow at this store.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "missed",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Product movement",
+   "priority": "medium"
+  },
+  {
+   "item_id": "objection_handling",
+   "status": "not_applicable",
+   "rationale": "No explicit objections were raised by the retailer, and nothing suggests an objection that the rep needed to handle. The retailer simply stated they source cheaper from a local wholesaler.",
+   "retailer_response": "",
+   "evidence": [],
+   "confidence": "high",
+   "llm_status": "not_applicable",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Objections",
+   "priority": "medium"
+  },
+  {
+   "item_id": "order_opportunity",
+   "status": "covered",
+   "rationale": "Rep explicitly asked for an order (two boxes today) and the retailer gave a clear commitment to take two boxes to check profit.",
+   "retailer_response": "Retailer committed to put two boxes to check if the scheme beats the wholesaler rate and to evaluate profit.",
+   "evidence": [
+    {
+     "segment_id": "S14",
+     "quote": "If you want you can take a quick look at this slab dry. Just two boxes today.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 107.37,
+     "end": 115.53,
+     "segment_flags": []
+    },
+    {
+     "segment_id": "S15",
+     "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "confidence": "high",
+   "llm_status": "covered",
+   "needs_review": false,
+   "review_reason": "",
+   "label": "Order / replenishment opportunity",
+   "priority": "high"
+  }
+ ],
+ "questions": [
+  {
+   "question": "How is the store's overall business/sales going?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S01",
+    "quote": "Hello sir, how is the business?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 1.39,
+    "end": 3.13,
+    "segment_flags": []
+   },
+   "answer": "The retailer did not give a substantive answer about overall business performance; instead, they immediately shifted to stock not being an issue.",
+   "answer_evidence": [],
+   "checklist_item_id": "business_performance",
+   "verified": true
+  },
+  {
+   "question": "Which products or categories are patients/customers currently asking for?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "",
+    "quote": "",
+    "verified": false,
+    "match_score": 0.0,
+    "re_anchored": false
+   },
+   "answer": "",
+   "answer_evidence": [],
+   "checklist_item_id": "current_demand",
+   "verified": false
+  },
+  {
+   "question": "What is the current stock level of the company's products (shortages, overstock, expiry)?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S03",
+    "quote": "you haven't built an Omnigel for two weeks now. Why?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 7.15,
+    "end": 16.57,
+    "segment_flags": []
+   },
+   "answer": "The retailer said they are getting Omnigel from a local wholesaler at a cheaper rate, implying they are not ordering from the rep's company.",
+   "answer_evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "stock_availability",
+   "verified": true
+  },
+  {
+   "question": "Which competing brands are selling, gaining share or running offers?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S07",
+    "quote": "So which competition brands did you start selling?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 37.95,
+    "end": 42.59,
+    "segment_flags": []
+   },
+   "answer": "The retailer named Reem, Omnigel, and Nicotex as competition brands they started selling, and noted customers keep asking about these brands.",
+   "answer_evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Yeah mainly I start selling like Reem and Omnigel and customer also keep asking about these brands mainly.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "competitor_activity",
+   "verified": true
+  },
+  {
+   "question": "What is the total value of the competition stock currently held?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S11",
+    "quote": "what's the total value of that competition stock you hold right now?",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 67.41,
+    "end": 76.91,
+    "segment_flags": []
+   },
+   "answer": "The retailer holds around 4500 rupees worth of competition stock, with pack MRP around 110 rupees for 9 grams, and noted margins are decent.",
+   "answer_evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams so margins are decent.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "pricing_concerns",
+   "verified": true
+  },
+  {
+   "question": "What new products, SKUs or pack sizes does the retailer need or is being asked for?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "",
+    "quote": "",
+    "verified": false,
+    "match_score": 0.0,
+    "re_anchored": false
+   },
+   "answer": "",
+   "answer_evidence": [],
+   "checklist_item_id": "product_requirements",
+   "verified": false
+  },
+  {
+   "question": "What is the retailer's response to the current scheme/offer?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S13",
+    "quote": "Actually our company just dropped a new direct retailer scheme on on Nicotex.",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 90.49,
+    "end": 106.83,
+    "segment_flags": []
+   },
+   "answer": "The rep communicated the scheme and offered two boxes; the retailer agreed to take two boxes to check profit if it beats the wholesaler rate.",
+   "answer_evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "promotional_schemes",
+   "verified": true
+  },
+  {
+   "question": "Which of the company's products are moving fast or slow at this store?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "",
+    "quote": "",
+    "verified": false,
+    "match_score": 0.0,
+    "re_anchored": false
+   },
+   "answer": "",
+   "answer_evidence": [],
+   "checklist_item_id": "product_movement",
+   "verified": false
+  },
+  {
+   "question": "What are the retailer's objections and how did the rep respond?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "",
+    "quote": "",
+    "verified": false,
+    "match_score": 0.0,
+    "re_anchored": false
+   },
+   "answer": "",
+   "answer_evidence": [],
+   "checklist_item_id": "objection_handling",
+   "verified": false
+  },
+  {
+   "question": "Does the retailer give a commitment or clear answer for an order or replenishment?",
+   "asked_by": "sales_rep",
+   "question_evidence": {
+    "segment_id": "S14",
+    "quote": "If you want you can take a quick look at this slab dry. Just two boxes today.",
+    "verified": true,
+    "match_score": 100.0,
+    "re_anchored": false,
+    "speaker": "SPK_0",
+    "start": 107.37,
+    "end": 115.53,
+    "segment_flags": []
+   },
+   "answer": "The retailer agreed to take two boxes to check if the scheme beats the wholesaler rate and to evaluate profit.",
+   "answer_evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "checklist_item_id": "order_opportunity",
+   "verified": true
+  }
+ ],
+ "facts": [
+  {
+   "category": "product_mention",
+   "entity": "Omnigel",
+   "detail": "Rep notes retailer hasn't built/ordered Omnigel for two weeks.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S03",
+     "quote": "you haven't built an Omnigel for two weeks now. Why?",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 7.15,
+     "end": 16.57,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Reem",
+   "detail": "Retailer started selling Reem as a competitor brand.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Yeah mainly I start selling like Reem and Omnigel",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Omnigel",
+   "detail": "Retailer started selling Omnigel as a competitor brand.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S08",
+     "quote": "Yeah mainly I start selling like Reem and Omnigel",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 42.59,
+     "end": 50.91,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "competitor_mention",
+   "entity": "Nicotex",
+   "detail": "Retailer started selling Nicotex as a competitor brand and keeps it near the case drawer.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S10",
+     "quote": "I also keep a Nicotex near the case drawer.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 61.19,
+     "end": 66.53,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "stock_info",
+   "entity": "Omnigel",
+   "detail": "Retailer is getting Omnigel from a local wholesaler at a cheaper rate instead of from the rep's company.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S04",
+     "quote": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 16.73,
+     "end": 21.95,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "pricing",
+   "entity": "competition stock",
+   "detail": "Retailer holds around 4500 rupees worth of competition stock; pack MRP is around 110 rupees for 9 grams; margins are decent.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S12",
+     "quote": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams so margins are decent.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 77.17,
+     "end": 90.09,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "scheme",
+   "entity": "Nicotex",
+   "detail": "Rep's company dropped a new direct retailer scheme on Nicotex that beats the wholesaler margin.",
+   "speaker_role": "sales_rep",
+   "evidence": [
+    {
+     "segment_id": "S13",
+     "quote": "Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_0",
+     "start": 90.49,
+     "end": 106.83,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  },
+  {
+   "category": "commitment",
+   "entity": "Nicotex",
+   "detail": "Retailer committed to take two boxes to check profit if the scheme beats the wholesaler rate.",
+   "speaker_role": "retailer",
+   "evidence": [
+    {
+     "segment_id": "S15",
+     "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+     "verified": true,
+     "match_score": 100.0,
+     "re_anchored": false,
+     "speaker": "SPK_1",
+     "start": 116.39,
+     "end": 132.23,
+     "segment_flags": []
+    }
+   ],
+   "verified": true
+  }
+ ],
+ "grounding": {
+  "evidence_total": 32,
+  "evidence_verified": 28,
+  "evidence_re_anchored": 0,
+  "facts_unverified": 0
+ },
+ "coaching": {
+  "overall_feedback": "You did well in securing a concrete order commitment for Nicotex and gathering useful competitor pricing details. However, you missed opportunities to understand the retailer's overall business health and current customer demand trends, which are critical for long-term account planning. Next time, focus on probing deeper into their business performance and what specific products customers are actively requesting.",
+  "strengths": [
+   {
+    "text": "Successfully secured a replenishment order commitment by offering a direct retailer scheme on Nicotex that beats the local wholesaler margin.",
+    "evidence": [
+     {
+      "segment_id": "S13",
+      "quote": "Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 90.49,
+      "end": 106.83,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S15",
+      "quote": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 116.39,
+      "end": 132.23,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Gathered concrete competitor pricing and stock details, including the total value of competition stock (4500 rupees) and pack MRP (110 rupees for 9 grams).",
+    "evidence": [
+     {
+      "segment_id": "S12",
+      "quote": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams so margins are decent.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 77.17,
+      "end": 90.09,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   },
+   {
+    "text": "Proactively checked the retailer's stock levels of Omnigel and identified that they are sourcing from a local wholesaler at a cheaper rate.",
+    "evidence": [
+     {
+      "segment_id": "S04",
+      "quote": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 16.73,
+      "end": 21.95,
+      "segment_flags": []
+     }
+    ],
+    "verified": true
+   }
+  ],
+  "recommendations": [
+   {
+    "checklist_item_id": "business_performance",
+    "priority": "high",
+    "observation": "The rep asked how business is going, but the retailer immediately deflected by saying stock isn't the issue and never gave a substantive answer on overall business or sales.",
+    "recommendation": "On the next visit, re-ask about overall business performance in a way that goes beyond stock, such as asking about monthly sales trends or footfall, since the retailer only said 'stock isn't the issue' without elaborating.",
+    "suggested_question": "Sir, stock toh issue nahi hai, but overall sales this month kaisi chal rahi hai compared to last month?",
+    "suggested_question_en": "Sir, stock is not the issue, but how are overall sales this month compared to last month?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S01",
+      "quote": "Hello sir, how is the business?",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_0",
+      "start": 1.39,
+      "end": 3.13,
+      "segment_flags": []
+     },
+     {
+      "segment_id": "S02",
+      "quote": "No yaar, stock isn't the issue.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 4.39,
+      "end": 6.41,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "current_demand",
+    "priority": "high",
+    "observation": "The rep never asked which products or categories patients/customers are currently asking for, even though the retailer mentioned customers keep asking about Reem and Omnigel.",
+    "recommendation": "Ask the retailer to elaborate on the specific demand for Reem and Omnigel, and inquire if there are other products customers are asking for that the store does not currently stock.",
+    "suggested_question": "You mentioned customers keep asking about Reem and Omnigel, but kya aur bhi koi product hai jo customers specifically maang rahe hain?",
+    "suggested_question_en": "You mentioned customers keep asking about Reem and Omnigel, but is there any other product that customers are specifically asking for?",
+    "basis": "evidence",
+    "evidence": [
+     {
+      "segment_id": "S08",
+      "quote": "Yeah mainly I start selling like Reem and Omnigel and customer also keep asking about these brands mainly.",
+      "verified": true,
+      "match_score": 100.0,
+      "re_anchored": false,
+      "speaker": "SPK_1",
+      "start": 42.59,
+      "end": 50.91,
+      "segment_flags": []
+     }
+    ],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_requirements",
+    "priority": "medium",
+    "observation": "The rep never asked what new products, SKUs, or pack sizes the retailer needs or is being asked for.",
+    "recommendation": "Since the retailer is sourcing Omnigel from a local wholesaler at a cheaper rate and recently started keeping competitor brands, ask if they need any specific pack sizes or new SKUs from your range to compete better.",
+    "suggested_question": "Local wholesaler se aapko cheaper rate mil raha hai, toh kya aapko humare range mein koi specific pack size ya naya product chahiye jo aapko behtar margin de sake?",
+    "suggested_question_en": "You are getting a cheaper rate from the local wholesaler, so do you need any specific pack size or new product from our range that can give you a better margin?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   },
+   {
+    "checklist_item_id": "product_movement",
+    "priority": "medium",
+    "observation": "The rep never asked which of the company's products are moving fast or slow at this store.",
+    "recommendation": "Ask the retailer to rate the movement of your products, especially Nicotex and Omnigel, to understand which items are driving sales and which are stagnating.",
+    "suggested_question": "Sir, Nicotex aur Omnigel mein se kaunsa product aapke yahan zyada fast move ho raha hai aur kaunsa slow?",
+    "suggested_question_en": "Sir, between Nicotex and Omnigel, which product is moving faster at your store and which is slow?",
+    "basis": "omission",
+    "evidence": [],
+    "needs_review": false,
+    "review_reason": ""
+   }
+  ],
+  "next_visit_focus": [
+   "business_performance",
+   "current_demand",
+   "product_requirements",
+   "product_movement"
+  ],
+  "grounding": {
+   "recommendations": 4,
+   "recommendations_evidence_backed": 2,
+   "recommendations_needing_review": 0,
+   "evidence_total": 3,
+   "evidence_verified": 3
+  }
+ },
+ "metrics": {
+  "timings_s": {
+   "validate": 0.04,
+   "quality_check": 0.22,
+   "preprocess": 0.49,
+   "speech_to_text": 6.9,
+   "analysis": 11.83,
+   "evidence_verification": 0.02,
+   "coaching": 3.03
+  },
+  "audio_to_transcript_s": 7.390000000000001,
+  "end_to_end_s": 22.53,
+  "rtf_end_to_end": 0.163,
+  "rtf_stt": 0.05,
+  "llm_usage": [
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 6770,
+    "output_tokens": 7472,
+    "cost_usd": 0.002892045454545455,
+    "latency_s": 11.59,
+    "attempts": 2,
+    "dropped_invalid_items": []
+   },
+   {
+    "provider": "sarvam",
+    "model": "sarvam-105b",
+    "input_tokens": 3483,
+    "output_tokens": 1393,
+    "cost_usd": 0.0007915340909090909,
+    "latency_s": 2.79,
+    "attempts": 1,
+    "dropped_invalid_items": []
+   }
+  ],
+  "cost_usd": {
+   "stt": 0.01546,
+   "llm": 0.00368,
+   "total": 0.01915,
+   "per_audio_minute": 0.0083
+  }
+ }
+}

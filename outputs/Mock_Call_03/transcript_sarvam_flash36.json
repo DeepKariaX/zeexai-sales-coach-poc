@@ -1,0 +1,277 @@
+{
+ "engine": "sarvam",
+ "model": "saaras:v4/codemix",
+ "language_code": "en-IN",
+ "language_probability": 1.0,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 1.39,
+   "end": 3.13,
+   "text": "Hello sir, how is the business?",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 4.39,
+   "end": 6.41,
+   "text": "No yaar, stock isn't the issue.",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 7.15,
+   "end": 16.57,
+   "text": "Okay. Oh, because I was checking my app outside, uh you haven't replenished for two weeks now. Why? Is everything okay?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 16.73,
+   "end": 21.95,
+   "text": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 22.71,
+   "end": 28.43,
+   "text": "Okay. And is the stock still lying around your store or how is it?",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 29.01,
+   "end": 37.31,
+   "text": "Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 37.95,
+   "end": 42.59,
+   "text": "Okay okay. So which competition brands did you start selling?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 42.59,
+   "end": 50.91,
+   "text": "Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 51.61,
+   "end": 60.99,
+   "text": "Okay. Rise and Nicocip. But any other nicotine competition is present in the shop right now?",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 61.19,
+   "end": 66.53,
+   "text": "I also keep a Nicosip. Nikshit near the cash drawer.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 67.41,
+   "end": 76.91,
+   "text": "Okay, got it, got it. Now but roughly like, what's the total value of that competition stock you hold right now?",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 77.17,
+   "end": 90.09,
+   "text": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams. So margins are decent.",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 90.49,
+   "end": 106.83,
+   "text": "Okay okay sir. I think that would be fair enough. Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 107.37,
+   "end": 115.53,
+   "text": "If you want you can take a quick look at this uh slab dry. Uh just two boxes today.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 116.39,
+   "end": 132.23,
+   "text": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+   "flags": [],
+   "id": "S15"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 132.71,
+   "end": 133.43,
+   "text": "It's okay.",
+   "flags": [],
+   "id": "S16"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 132.89,
+   "end": 134.39,
+   "text": "It's okay. Let's meet.",
+   "flags": [],
+   "id": "S17"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 135.05,
+   "end": 136.59,
+   "text": "Okay okay sir, thank you.",
+   "flags": [],
+   "id": "S18"
+  }
+ ],
+ "latency_s": 6.43,
+ "raw": {
+  "request_id": "20261212_8dc28642-d873-4b09-8c6d-78272fa9d101",
+  "transcript": "Hello sir, how is the business? No yaar, stock isn't the issue. Okay. Oh, because I was checking my app outside, uh you haven't replenished for two weeks now. Why? Is everything okay? Honestly, I am getting some from my local wholesaler at a cheaper rate. Okay. And is the stock still lying around your store or how is it? Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently. Okay okay. So which competition brands did you start selling? Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly. Okay. Rise and Nicocip. But any other nicotine competition is present in the shop right now? I also keep a Nicosip. Nikshit near the cash drawer. Okay, got it, got it. Now but roughly like, what's the total value of that competition stock you hold right now? I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams. So margins are decent. Okay okay sir. I think that would be fair enough. Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin. If you want you can take a quick look at this uh slab dry. Uh just two boxes today. Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit. It's okay. It's okay. Let's meet. Okay okay sir, thank you.",
+  "timestamps": null,
+  "diarized_transcript": {
+   "entries": [
+    {
+     "transcript": "Hello sir, how is the business?",
+     "start_time_seconds": 1.39,
+     "end_time_seconds": 3.13,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "No yaar, stock isn't the issue.",
+     "start_time_seconds": 4.39,
+     "end_time_seconds": 6.41,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. Oh, because I was checking my app outside, uh you haven't replenished for two weeks now. Why? Is everything okay?",
+     "start_time_seconds": 7.15,
+     "end_time_seconds": 16.57,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Honestly, I am getting some from my local wholesaler at a cheaper rate.",
+     "start_time_seconds": 16.73,
+     "end_time_seconds": 21.95,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. And is the stock still lying around your store or how is it?",
+     "start_time_seconds": 22.71,
+     "end_time_seconds": 28.43,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Although I told that I got some cheaper rate from my local wholesaler as well as I started keeping other brands recently.",
+     "start_time_seconds": 29.01,
+     "end_time_seconds": 37.31,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay. So which competition brands did you start selling?",
+     "start_time_seconds": 37.95,
+     "end_time_seconds": 42.59,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Yeah mainly I start selling like Reach and Nicocip and customer also I keep asking about these brands mainly.",
+     "start_time_seconds": 42.59,
+     "end_time_seconds": 50.91,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay. Rise and Nicocip. But any other nicotine competition is present in the shop right now?",
+     "start_time_seconds": 51.61,
+     "end_time_seconds": 60.99,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I also keep a Nicosip. Nikshit near the cash drawer.",
+     "start_time_seconds": 61.19,
+     "end_time_seconds": 66.53,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay, got it, got it. Now but roughly like, what's the total value of that competition stock you hold right now?",
+     "start_time_seconds": 67.41,
+     "end_time_seconds": 76.91,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "I I hold around four thousand five hundred rupees worth and their pack MRP is around one hundred ten rupees for nine grams. So margins are decent.",
+     "start_time_seconds": 77.17,
+     "end_time_seconds": 90.09,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay sir. I think that would be fair enough. Actually our company just dropped a new direct retailer scheme on on Nicotex. So that beats your wholesaler margin.",
+     "start_time_seconds": 90.49,
+     "end_time_seconds": 106.83,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "If you want you can take a quick look at this uh slab dry. Uh just two boxes today.",
+     "start_time_seconds": 107.37,
+     "end_time_seconds": 115.53,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "Okay if it beats the wholesaler rate then I then please put two boxes so that I can check these things and I also I will also try to see what is my income or what is my profit.",
+     "start_time_seconds": 116.39,
+     "end_time_seconds": 132.23,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "It's okay.",
+     "start_time_seconds": 132.71,
+     "end_time_seconds": 133.43,
+     "speaker_id": "0"
+    },
+    {
+     "transcript": "It's okay. Let's meet.",
+     "start_time_seconds": 132.89,
+     "end_time_seconds": 134.39,
+     "speaker_id": "1"
+    },
+    {
+     "transcript": "Okay okay sir, thank you.",
+     "start_time_seconds": 135.05,
+     "end_time_seconds": 136.59,
+     "speaker_id": "0"
+    }
+   ]
+  },
+  "language_code": "en-IN",
+  "language_probability": 1.0,
+  "audio_hash": "eb3f44938e6fadd0be29325957cb542e",
+  "audio_mime": "audio/wav"
+ },
+ "cost_usd": 0.015464034090909089,
+ "audio_sha256": "726b63e74224826ea0403f02076601e4f9e3702c87bd7291438f626988a1f4a7"
+}

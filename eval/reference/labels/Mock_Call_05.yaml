@@ -1,0 +1,25 @@
+# DRAFT gold labels - verify against the audio before treating as ground truth.
+call: Mock_Call_05
+provenance: draft-ai-from-transcript
+method: Drafted by Claude Code from the Sarvam transcript (not the audio), applying config/checklist.yaml definitions strictly.
+  Change provenance to human-verified after checking against the audio.
+note: Endura Mass vanilla/chocolate stock and manufacturing dates; 500 g-only info and 'moving fast' volunteered; 4 jars ordered.
+checklist:
+  business_performance: missed
+  current_demand: incomplete
+  stock_availability: covered
+  competitor_activity: missed
+  pricing_concerns: missed
+  product_requirements: incomplete
+  promotional_schemes: missed
+  product_movement: incomplete
+  objection_handling: not_applicable
+  order_opportunity: covered
+entities:
+  products:
+  - Endura Mass
+  competitors: []
+fact_categories:
+- stock_info
+- commitment
+- demand_signal

@@ -1,0 +1,140 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "language_code": "en-IN",
+ "language_probability": null,
+ "language_source": "detected",
+ "segments": [
+  {
+   "speaker": "SPK_0",
+   "start": 0.0,
+   "end": 2.1,
+   "text": "Yeah, hi Satya, good morning.",
+   "flags": [],
+   "id": "S01"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 2.1,
+   "end": 4.18,
+   "text": "Hi Rajdeep, good morning. How are you?",
+   "flags": [],
+   "id": "S02"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 4.18,
+   "end": 5.92,
+   "text": "Yeah, I'm doing good, how are you?",
+   "flags": [],
+   "id": "S03"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 5.92,
+   "end": 6.84,
+   "text": "I'm fine.",
+   "flags": [],
+   "id": "S04"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 6.84,
+   "end": 21.94,
+   "text": "Yeah. So, today I have very tight schedule. I have to go to 30 stores and let's quickly do a checkup. So, how much Paracip 650 and Paracip 500 is there in stock right now?",
+   "flags": [],
+   "id": "S05"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 21.94,
+   "end": 32.26,
+   "text": "Uh yeah, I think uh Paracip 650 I am having 18 strips left and coming to Paracip 500, I think uh 25 strips is left.",
+   "flags": [],
+   "id": "S06"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 32.26,
+   "end": 40.56,
+   "text": "Okay, 18 and 25 is it? Okay. And what about this Omni spray? How many bottles of 55 ml are there?",
+   "flags": [],
+   "id": "S07"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 40.56,
+   "end": 45.96,
+   "text": "Omni spray 55 ml I'm having six bottles left and 35 ml four bottles are left.",
+   "flags": [],
+   "id": "S08"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 45.96,
+   "end": 48.06,
+   "text": "Okay, 35 ml four bottles.",
+   "flags": [],
+   "id": "S09"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 48.06,
+   "end": 59.4,
+   "text": "Better send me 10 more of 55 ml uh and moving to the pain spray, I also need fast relief in this week.",
+   "flags": [],
+   "id": "S10"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 59.4,
+   "end": 60.52,
+   "text": "Okay. Okay.",
+   "flags": [],
+   "id": "S11"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 61.16,
+   "end": 70.36,
+   "text": "Okay, then I will add 10 bottles of 55 ml. Uh so, roughly how many pieces will you sell in a month?",
+   "flags": [],
+   "id": "S12"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 70.36,
+   "end": 75.32,
+   "text": "I think around 120 pieces a month. I'll be selling.",
+   "flags": [],
+   "id": "S13"
+  },
+  {
+   "speaker": "SPK_0",
+   "start": 75.32,
+   "end": 80.96,
+   "text": "Okay, then I'll order that in the app and thank you Satya, thank you.",
+   "flags": [],
+   "id": "S14"
+  },
+  {
+   "speaker": "SPK_1",
+   "start": 80.96,
+   "end": 82.52,
+   "text": "Uh thank you Rajdeep, thank you.",
+   "flags": [],
+   "id": "S15"
+  }
+ ],
+ "latency_s": 34.68,
+ "usage": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash",
+  "input_tokens": 2362,
+  "output_tokens": 910,
+  "cost_usd": 0.005184,
+  "latency_s": 34.68
+ },
+ "cost_usd": 0.005184,
+ "audio_sha256": "a1d07182a471cf7499b4baabc50ab35f89267c906a9f76f47387064628a36fa6"
+}

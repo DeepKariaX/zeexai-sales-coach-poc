@@ -1,0 +1,25 @@
+# Reference transcript DRAFT for Mock_Call_02, generated from the sarvam output. Correct it while listening:
+# fix every misheard word, keep fillers (uh, okay) as spoken, one utterance per line, "SPK_n:" prefix optional.
+# Remove duplicated text from overlapping speech. Then save this file in eval/reference/transcripts/Mock_Call_02.txt
+SPK_0: Hey hi Lokesh, good afternoon.
+SPK_1: Yeah, hi, good afternoon. How are you?
+SPK_0: I'm doing it. How are you?
+SPK_1: Yeah, I am also great.
+SPK_0: Okay. I think the counter seems busy today, right?
+SPK_1: um Yeah, not much.
+SPK_0: Okay okay. So I'll before I put your order in, uh let's quickly check your Omni gel tubes. So how many thirty grams, twenty grams and ten grams packs are left?
+SPK_1: um, let me check. Just a second.
+SPK_0: Okay.
+SPK_1: Okay, so I just checked. So Omnigel thirty grams I have twelve tubes left and twenty grams twenty grams wala I have eight tubes left and ten grams I have fifteen tubes left.
+SPK_0: Okay, all right, all right. So twelve out of thirty grams, then eight out of twenty grams, and fifteen out of ten grams. So if I calculate, it puts your total current stock quantity.
+SPK_0: Around at 35 units in the store right now.
+SPK_1: Yeah, so there are thirty five units, all of the products, yeah.
+SPK_0: Okay, nice, nice. uh Also roughly how many pieces do you sell in a month for Omni Gel I'm asking. How many pieces do you sell in a month roughly?
+SPK_1: Uh maybe around 90 to 100 pieces a month.
+SPK_0: Okay, okay. So do you do you want any pieces?
+SPK_1: Okay, uh maybe you can send two boxes of thirty grams uh today. Is there any scheme uh right now on Omnigel?
+SPK_0: Uh yeah, yes Lokesh. There is a ten plus one free scheme active on Omnigel. Uh I mean Omnigel thirty gram this week. Uh shall I apply it to your order?
+SPK_1: Um yeah sure definitely and can you send it by tomorrow morning?
+SPK_0: Yeah, I will I I will make sure that I will send it by tomorrow morning.
+SPK_1: Yeah, that's great. Thank you.
+SPK_0: Thank you.
